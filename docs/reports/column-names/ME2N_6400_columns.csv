@@ -1,0 +1,84 @@
+list,position,source_heading,sap_technical_name,column_name,repeat_group,repeat_count,occurrence
+,1,Release indicator,FRGKZ,release_indicator1,release_indicator,2,1
+,2,Release State,FRGZU,release_state,,1,1
+,3,Purchasing Document,EBELN,purchasing_document,,1,1
+,4,Item,Item,item1,item,2,1
+,5,Purchasing Doc. Type,BSART,purchasing_doc_type,,1,1
+,6,Purch. Doc. Category,BSTYP,purch_doc_category,,1,1
+,7,Purchasing Group,EKGRP,purchasing_group,,1,1
+,8,PO history/release documentation,PO history/release documentation,po_history_release_documentation1,po_history_release_documentation,2,1
+,9,Document Date,BLDAT,document_date1,document_date,2,1
+,10,Supplier/Supplying Plant,Supplier/Supplying Plant,supplier_supplying_plant,,1,1
+,11,Purch. Organization,EKORG,purch_organization,,1,1
+,12,Material,Material,material1,material,2,1
+,13,Short Text,TXZ01,short_text,,1,1
+,14,Material Group,MATKL,material_group,,1,1
+,15,Deletion Indicator,LOEKZ,deletion_indicator,,1,1
+,16,Item Category,Item Category,item_category1,item_category,3,1
+,17,Acct Assignment Cat.,KNTTP,acct_assignment_cat,,1,1
+,18,Plant,WERKS,plant,,1,1
+,19,Storage Location,LGORT,storage_location,,1,1
+,20,Order Quantity,Order Quantity,order_quantity1,order_quantity,2,1
+,21,Order Unit,MEINS,order_unit,,1,1
+,22,Quantity in SKU,Quantity in SKU,quantity_in_sku1,quantity_in_sku,2,1
+,23,Stockkeeping unit,Stockkeeping unit,stockkeeping_unit1,stockkeeping_unit,2,1
+,24,Net Price,NETPR,net_price,,1,1
+,25,Currency,Currency,currency1,currency,2,1
+,26,Still to be invoiced (qty),Still to be invoiced (qty),still_to_be_invoiced_qty1,still_to_be_invoiced_qty,2,1
+,27,Still to be invoiced (val.),Still to be invoiced (val.),still_to_be_invoiced_val1,still_to_be_invoiced_val,2,1
+,28,Still to be delivered (qty),Still to be delivered (qty),still_to_be_delivered_qty1,still_to_be_delivered_qty,2,1
+,29,Still to be delivered (value),Still to be delivered (value),still_to_be_delivered_value1,still_to_be_delivered_value,2,1
+,30,Document Date,BEDAT,document_date2,document_date,2,2
+,31,Vendor/supplying plant,SUPERFIELD,vendor_supplying_plant,,1,1
+,32,Item,EBELP,item2,item,2,2
+,33,Material,EMATN,material2,material,2,2
+,34,Order Quantity,MENGE,order_quantity2,order_quantity,2,2
+,35,Still to be delivered (qty),MGLIEF,still_to_be_delivered_qty2,still_to_be_delivered_qty,2,2
+,36,Still to be invoiced (qty),MGINV,still_to_be_invoiced_qty2,still_to_be_invoiced_qty,2,2
+,37,Still to be delivered (value),WTLIEF,still_to_be_delivered_value2,still_to_be_delivered_value,2,2
+,38,Still to be invoiced (val.),WTINV,still_to_be_invoiced_val2,still_to_be_invoiced_val,2,2
+,39,Net Order Value,NETWR,net_order_value,,1,1
+,40,Currency,WAERS,currency2,currency,2,2
+,41,PO history/release documentation,ICON_PO_HIST,po_history_release_documentation2,po_history_release_documentation,2,2
+,42,Stock Segment,SGT_SCAT,stock_segment,,1,1
+,43,Release indicator,FRGKE,release_indicator2,release_indicator,2,2
+,44,Item Category,PSTYP,item_category2,item_category,3,2
+,45,Item Category,EPSTP,item_category3,item_category,3,3
+,46,Req. Tracking Number,BEDNR,req_tracking_number,,1,1
+,47,Quantity in SKU,LAGMG,quantity_in_sku2,quantity_in_sku,2,2
+,48,Stockkeeping unit,LMEIN,stockkeeping_unit2,stockkeeping_unit,2,2
+,49,Price Unit,PEINH,price_unit,,1,1
+,50,Outline Agreement,KONNR,outline_agreement,,1,1
+,51,Principal Agmt Item,KTPNR,principal_agmt_item,,1,1
+,52,Target Val. (Header),KTWRT,target_val_header,,1,1
+,53,Total open value,OFZWT,total_open_value,,1,1
+,54,Open value,KTWTO,open_value,,1,1
+,55,Released value,KTWTR,released_value,,1,1
+,56,Target Quantity,KTMNG,target_quantity,,1,1
+,57,Open Target Quantity,OFZMG,open_target_quantity,,1,1
+,58,Qty Released to Date,KTMGR,qty_released_to_date,,1,1
+,59,Validity Per. Start,KDATB,validity_per_start,,1,1
+,60,Validity Period End,KDATE,validity_period_end,,1,1
+,61,Quotation Deadline,AGDAT,quotation_deadline,,1,1
+,62,RFQ status,STATU,rfq_status,,1,1
+,63,Collective Number,SUBMI,collective_number,,1,1
+,64,No. of Positions,AZPOS,no_of_positions,,1,1
+,65,Control indicator,BSAKZ,control_indicator,,1,1
+,66,Purchasing Info Rec.,INFNR,purchasing_info_rec,,1,1
+,67,Package number,PACKNO,package_number,,1,1
+,68,Release group,FRGGR,release_group,,1,1
+,69,Release Strategy,FRGSX,release_strategy,,1,1
+,70,Issuing Storage Loc.,RESLO,issuing_storage_loc,,1,1
+,71,Name of Vendor,VENDOR_NAME,name_of_vendor,,1,1
+,72,Order Price Unit,BPRME,order_price_unit,,1,1
+,73,Tax code,MWSKZ,tax_code,,1,1
+,74,Tax Jurisdiction,TXJCD,tax_jurisdiction,,1,1
+,75,Incomplete,MEMORY,incomplete,,1,1
+,76,Notified Quantity,LAMNG,notified_quantity,,1,1
+,77,Requirement Segment,SGT_RCAT,requirement_segment,,1,1
+,78,Configurable Item Number,EXLIN,configurable_item_number,,1,1
+,79,External Sort Number,EXSNR,external_sort_number,,1,1
+,80,Ext.Hierarchy Category,EHTYP,ext_hierarchy_category,,1,1
+,81,Requirement Urgency,PRIO_URG,requirement_urgency,,1,1
+,82,Reqmt Priority,PRIO_REQ,reqmt_priority,,1,1
+,83,Smart Number,LONGNUM,smart_number,,1,1

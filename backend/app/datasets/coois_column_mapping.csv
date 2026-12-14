@@ -1,0 +1,247 @@
+output_position,english_column_name,postgres_type,nullable,sap_technical_name,source_header,transformation_rule
+1,order_number,varchar(20),NO,AUFNR,Order [AUFNR],"trim, sanitize CR/LF/TAB to space"
+2,plant_code,varchar(10),NO,WERKS,Plant [WERKS],"trim, sanitize CR/LF/TAB to space"
+3,actual_finish_date,date,YES,GLTRI,Actual finish date [GLTRI],DD.MM.YYYY -> YYYY-MM-DD
+4,wbs_element_code,text,YES,PROJN,WBS Element [PROJN],"trim, sanitize CR/LF/TAB to space"
+5,material_code,text,YES,MATNR,Material [MATNR],"trim, sanitize CR/LF/TAB to space"
+6,order_description,text,NO,KTEXT,Description [KTEXT],"trim, sanitize CR/LF/TAB to space"
+7,serial_number,text,YES,ZSERNR,Serial Number [ZSERNR],"trim, sanitize CR/LF/TAB to space"
+8,material_description,text,YES,MATXT,Material description [MATXT],"trim, sanitize CR/LF/TAB to space"
+9,delivered_quantity,"numeric(15,3)",NO,GWEMG,Delivered quantity [GWEMG],"strip commas, trailing-minus to leading"
+10,confirmed_quantity,"numeric(15,3)",NO,IGMNG,Confirmed quantity [IGMNG],"strip commas, trailing-minus to leading"
+11,order_type_code,varchar(10),NO,AUART,Order Type [AUART],"trim, sanitize CR/LF/TAB to space"
+12,user_status,text,YES,ASTTX,User Status [ASTTX],"trim, sanitize CR/LF/TAB to space"
+13,storage_location_code,varchar(10),YES,LGORT,Storage Location [LGORT],"trim, sanitize CR/LF/TAB to space"
+14,profit_center,varchar(20),YES,PRCTR,Profit Center [PRCTR],"trim, sanitize CR/LF/TAB to space"
+15,system_status,text,NO,STTXT,System Status [STTXT],"trim, sanitize CR/LF/TAB to space"
+16,cum_auto_estimated_costs,text,YES,/CUM/AUEST,Auto Estimated Costs [/CUM/AUEST],"trim, sanitize CR/LF/TAB to space"
+17,cum_operation_task_list_no,text,YES,/CUM/AUFPL_TMP,Opertn task list no. [/CUM/AUFPL_TMP],"trim, sanitize CR/LF/TAB to space"
+18,cum_construction_measure_no,text,YES,/CUM/CMNUM,Construction Measure Number [/CUM/CMNUM],"trim, sanitize CR/LF/TAB to space"
+19,cum_cu_uuid,text,YES,/CUM/CUGUID,UUID [/CUM/CUGUID],"trim, sanitize CR/LF/TAB to space"
+20,cum_design_guid,text,YES,/CUM/DESGUID,Design GUID [/CUM/DESGUID],"trim, sanitize CR/LF/TAB to space"
+21,cum_design_number,text,YES,/CUM/DESNUM,CU Design Number [/CUM/DESNUM],"trim, sanitize CR/LF/TAB to space"
+22,cum_cu_order_indicator,text,YES,/CUM/INDCU,CU Order [/CUM/INDCU],"trim, sanitize CR/LF/TAB to space"
+23,cum_internal_cu_number,text,YES,/CUM/INTCUNR,Internal CU Number [/CUM/INTCUNR],"trim, sanitize CR/LF/TAB to space"
+24,cum_planning_plant_code,varchar(10),YES,/CUM/IWERK_TLSEL,Planning plant [/CUM/IWERK_TLSEL],"trim, sanitize CR/LF/TAB to space"
+25,results_analysis_key,text,YES,ABGSL,Results Analysis Key [ABGSL],"trim, sanitize CR/LF/TAB to space"
+26,processing_group,varchar(10),YES,ABKRS,Processing group [ABKRS],"trim, sanitize CR/LF/TAB to space"
+27,requesting_company_code,varchar(10),YES,ABUKR,Requesting co. code [ABUKR],"trim, sanitize CR/LF/TAB to space"
+28,dip_profile,text,YES,AD01PROFNR,DIP Profile [AD01PROFNR],"trim, sanitize CR/LF/TAB to space"
+29,address_number,text,YES,ADRNRA,Address number [ADRNRA],"trim, sanitize CR/LF/TAB to space"
+30,changed_on_date,date,YES,AEDAT,Changed on [AEDAT],DD.MM.YYYY -> YYYY-MM-DD
+31,last_changed_by,text,YES,AENAM,Last changed by [AENAM],"trim, sanitize CR/LF/TAB to space"
+32,change_number,text,YES,AENNR,Change Number [AENNR],"trim, sanitize CR/LF/TAB to space"
+33,changed_at_time,time,NO,AEZEIT,Changed at [AEZEIT],HH:MM:SS (24:00:00 accepted by PostgreSQL time)
+34,requesting_cost_center,varchar(20),YES,AKSTL,Request. cost center [AKSTL],"trim, sanitize CR/LF/TAB to space"
+35,order_priority,varchar(4),YES,APRIO,Priority [APRIO],"trim, sanitize CR/LF/TAB to space"
+36,request_id,text,YES,ATRKZ,Request ID [ATRKZ],"trim, sanitize CR/LF/TAB to space"
+37,reservation_purchase_req_flag,varchar(4),YES,AUDISP,Reservation/Purc.req [AUDISP],"trim, sanitize CR/LF/TAB to space"
+38,firming_indicator,text,YES,AUFFX,Firming indicator [AUFFX],"trim, sanitize CR/LF/TAB to space"
+39,bom_routing_explosion_date,date,NO,AUFLD,Expl. date rtg/BOM [AUFLD],DD.MM.YYYY -> YYYY-MM-DD
+40,order_category,varchar(4),NO,AUTYP,Order category [AUTYP],"trim, sanitize CR/LF/TAB to space"
+41,variance_key,text,YES,AWSLS,Variance Key [AWSLS],"trim, sanitize CR/LF/TAB to space"
+42,accounting_indicator,text,YES,BEMOT,Accounting Indicator [BEMOT],"trim, sanitize CR/LF/TAB to space"
+43,mrp_area,varchar(10),YES,BERID,MRP Area [BERID],"trim, sanitize CR/LF/TAB to space"
+44,exact_break_times_flag,varchar(4),YES,BREAKS,Exact break times [BREAKS],"trim, sanitize CR/LF/TAB to space"
+45,availability_check_commit_diff,integer,YES,BSDIF,Av.chk: committ.diff. [BSDIF],"strip commas, strict integer"
+46,availability_check_commit_factor,"numeric(15,3)",YES,BSFAK,Av.chk: committ.fact. [BSFAK],"strip commas, trailing-minus to leading"
+47,company_code,varchar(10),NO,BUKRS,Company Code [BUKRS],"trim, sanitize CR/LF/TAB to space"
+48,factory_calendar_id,text,YES,CALID,Factory Calendar ID [CALID],"trim, sanitize CR/LF/TAB to space"
+49,cost_collector_key,text,YES,CCKEY,Cost collector key [CCKEY],"trim, sanitize CR/LF/TAB to space"
+50,additional_days,integer,YES,CFB_ADTDAYS,Additional Days [CFB_ADTDAYS],"strip commas, strict integer"
+51,best_before_date,date,YES,CFB_BBDPI,BBD/SLED [CFB_BBDPI],DD.MM.YYYY -> YYYY-MM-DD
+52,manufacture_date,date,YES,CFB_DATOFM,Date of Manufacture [CFB_DATOFM],DD.MM.YYYY -> YYYY-MM-DD
+53,shelf_life_time_unit,text,YES,CFB_LZEIH,Time unit [CFB_LZEIH],"trim, sanitize CR/LF/TAB to space"
+54,max_storage_period,integer,YES,CFB_MAXLZ,Max. Storage Period [CFB_MAXLZ],"strip commas, strict integer"
+55,batch_number,text,YES,CHARG,Batch [CHARG],"trim, sanitize CR/LF/TAB to space"
+56,claim_creation_control_indicator,text,YES,CLAIM_CONTROL,Claim Creation Control Indicator [CLAIM_CONTROL],"trim, sanitize CR/LF/TAB to space"
+57,co_order_processing_indicator,text,YES,COLORDPROC,CO processing [COLORDPROC],"trim, sanitize CR/LF/TAB to space"
+58,identical_object_key,text,YES,CONF_KEY,Identical object [CONF_KEY],"trim, sanitize CR/LF/TAB to space"
+59,yield_to_confirm_quantity,"numeric(15,3)",YES,CONF_QUANT,Yield to confirm [CONF_QUANT],"strip commas, trailing-minus to leading"
+60,confirmation_unit_of_measure,varchar(10),YES,CONF_UNIT,Confirmation unit [CONF_UNIT],"trim, sanitize CR/LF/TAB to space"
+61,update_costs_indicator,text,YES,COSTUPD,Update costs [COSTUPD],"trim, sanitize CR/LF/TAB to space"
+62,apportionment_structure,text,YES,CSPLIT,Apportionment Struct [CSPLIT],"trim, sanitize CR/LF/TAB to space"
+63,capacity_sequence_number,text,YES,CY_SEQNR,Sequence number [CY_SEQNR],"trim, sanitize CR/LF/TAB to space"
+64,windfarm_description,text,YES,DESC_PARQUE,Description [DESC_PARQUE],"trim, sanitize CR/LF/TAB to space"
+65,mrp_controller,varchar(10),YES,DISPO,MRP controller [DISPO],"trim, sanitize CR/LF/TAB to space"
+66,created_on_date,date,NO,ERDAT,Created on [ERDAT],DD.MM.YYYY -> YYYY-MM-DD
+67,created_at_time,time,NO,ERFZEIT,Time created [ERFZEIT],HH:MM:SS (24:00:00 accepted by PostgreSQL time)
+68,created_by_username,text,NO,ERNAM,Entered by [ERNAM],"trim, sanitize CR/LF/TAB to space"
+69,equity_type,text,YES,ETYPE,Equity Type [ETYPE],"trim, sanitize CR/LF/TAB to space"
+70,production_supervisor,varchar(10),YES,FEVOR,Prodn Supervisor [FEVOR],"trim, sanitize CR/LF/TAB to space"
+71,scheduling_margin_key,varchar(10),YES,FHORI,SchedMargin key [FHORI],"trim, sanitize CR/LF/TAB to space"
+72,release_period_days,varchar(10),YES,FREIZ,Release period [FREIZ],"trim, sanitize CR/LF/TAB to space"
+73,actual_release_date,date,YES,FTRMI,Release date (actual) [FTRMI],DD.MM.YYYY -> YYYY-MM-DD
+74,planned_release_date,date,YES,FTRMP,Release date plan. [FTRMP],DD.MM.YYYY -> YYYY-MM-DD
+75,scheduled_release_date,date,NO,FTRMS,Release date (scheduled) [FTRMS],DD.MM.YYYY -> YYYY-MM-DD
+76,programmed_release_date,date,YES,FTRPS,Prog. release [FTRPS],DD.MM.YYYY -> YYYY-MM-DD
+77,functional_area,varchar(20),YES,FUNC_AREA,Functional Area [FUNC_AREA],"trim, sanitize CR/LF/TAB to space"
+78,order_quantity,"numeric(15,3)",NO,GAMNG,Order quantity [GAMNG],"strip commas, trailing-minus to leading"
+79,total_scrap_quantity,"numeric(15,3)",NO,GASMG,Total scrap [GASMG],"strip commas, trailing-minus to leading"
+80,confirmed_finish_date,date,YES,GETRI,Confirmed finish date [GETRI],DD.MM.YYYY -> YYYY-MM-DD
+81,actual_finish_time,time,NO,GEUZI,Actual finish [GEUZI],HH:MM:SS (24:00:00 accepted by PostgreSQL time)
+82,expected_yield_variance_qty,"numeric(15,3)",NO,GIAMG,Expected variance [GIAMG],"strip commas, trailing-minus to leading"
+83,forecast_finish_date,date,YES,GLTPP,Forecast finish date [GLTPP],DD.MM.YYYY -> YYYY-MM-DD
+84,programmed_finish_date,date,YES,GLTPS,Prog.finish sched. [GLTPS],DD.MM.YYYY -> YYYY-MM-DD
+85,basic_finish_date,date,NO,GLTRP,Basic finish date [GLTRP],DD.MM.YYYY -> YYYY-MM-DD
+86,scheduled_finish_date,date,NO,GLTRS,Scheduled finish date [GLTRS],DD.MM.YYYY -> YYYY-MM-DD
+87,basic_finish_time,time,NO,GLUZP,Basic finish time [GLUZP],HH:MM:SS (24:00:00 accepted by PostgreSQL time)
+88,scheduled_finish_time,time,NO,GLUZS,Scheduled fin. time [GLUZS],HH:MM:SS (24:00:00 accepted by PostgreSQL time)
+89,unit_of_measure,varchar(10),NO,GMEIN,Unit of measure [GMEIN],"trim, sanitize CR/LF/TAB to space"
+90,business_area,varchar(10),YES,GSBER,Business Area [GSBER],"trim, sanitize CR/LF/TAB to space"
+91,committed_date,date,YES,GSBTR,Committed date [GSBTR],DD.MM.YYYY -> YYYY-MM-DD
+92,forecast_start_time,time,YES,GSTPP,Forecast start date [GSTPP],"HH:MM:SS (24:00:00 accepted by PostgreSQL time) | CORRECTED 2026-12-09: EMPTY in every row. The raw SAP column labelled 'Start' (a time in all 277,296 raw rows) had been attributed to GSTPP (SAP title 'Forecast start date', a date) in 110 of 111 files; it is PNETSTARTT (outline start time), as the extraction itself resolved it for COOIS_20230401_20230430.txt and as its twin 'Finish' resolves to PNETENDT. 274,990 values moved to outline_start_time; no value changed. GSTPP is not in the SAP export."
+93,programmed_start_date,date,YES,GSTPS,Prog.start date [GSTPS],DD.MM.YYYY -> YYYY-MM-DD
+94,actual_start_date,date,YES,GSTRI,Actual start time [GSTRI],DD.MM.YYYY -> YYYY-MM-DD
+95,basic_start_date,date,NO,GSTRP,Basic start date [GSTRP],DD.MM.YYYY -> YYYY-MM-DD
+96,scheduled_start_date,date,NO,GSTRS,Start date (sched) [GSTRS],DD.MM.YYYY -> YYYY-MM-DD
+97,actual_start_time,time,NO,GSUZI,ActualStartTime [GSUZI],HH:MM:SS (24:00:00 accepted by PostgreSQL time)
+98,basic_start_time,time,NO,GSUZP,Basic start time [GSUZP],HH:MM:SS (24:00:00 accepted by PostgreSQL time)
+99,scheduled_start_time,time,NO,GSUZS,Scheduled start time [GSUZS],HH:MM:SS (24:00:00 accepted by PostgreSQL time)
+100,confirmed_scrap_quantity,"numeric(15,3)",NO,IASMG,Confirmed scrap [IASMG],"strip commas, trailing-minus to leading"
+101,message_type_icon,text,YES,ICON_MSGTY,Message Type [ICON_MSGTY],"trim, sanitize CR/LF/TAB to space"
+102,order_kind_icon,text,YES,ICON_ORDER_KIND,Categorie (Icon) [ICON_ORDER_KIND],"trim, sanitize CR/LF/TAB to space"
+103,non_activable_amount,"numeric(23,2)",YES,IMP_NO_ACTIVABLE,Non activable amount [IMP_NO_ACTIVABLE],"strip commas, trailing-minus to leading"
+104,investment_profile,text,YES,IVPRO,Investment profile [IVPRO],"trim, sanitize CR/LF/TAB to space"
+105,investment_reason,text,YES,IZWEK,Investment reason [IZWEK],"trim, sanitize CR/LF/TAB to space"
+106,jib_class,text,YES,JV_JIBCL,JIB/JIBE Class [JV_JIBCL],"trim, sanitize CR/LF/TAB to space"
+107,jib_subclass_a,text,YES,JV_JIBSA,JIB/JIBE Subclass A [JV_JIBSA],"trim, sanitize CR/LF/TAB to space"
+108,costing_sheet,varchar(20),YES,KALSM,Costing Sheet [KALSM],"trim, sanitize CR/LF/TAB to space"
+109,calendar_selection,varchar(10),YES,KALSN,Calendar Selection [KALSN],"trim, sanitize CR/LF/TAB to space"
+110,capacity_version,varchar(10),YES,KAPVERSA,Version [KAPVERSA],"trim, sanitize CR/LF/TAB to space"
+111,sales_order_number,text,YES,KDAUF_AUFK,Sales Order [KDAUF_AUFK],"trim, sanitize CR/LF/TAB to space"
+112,sales_order_item,text,YES,KDPOS_AUFK,Sales Order Item [KDPOS_AUFK],"trim, sanitize CR/LF/TAB to space"
+113,actual_costing_variant,varchar(10),YES,KLVARI,Cstg variant actual [KLVARI],"trim, sanitize CR/LF/TAB to space"
+114,planned_costing_variant,varchar(10),YES,KLVARP,Cstg variant planned [KLVARP],"trim, sanitize CR/LF/TAB to space"
+115,controlling_area_code,varchar(10),NO,KOKRS,Controlling Area [KOKRS],"trim, sanitize CR/LF/TAB to space"
+116,responsible_cost_center,varchar(20),YES,KOSTV,Responsible CCtr [KOSTV],"trim, sanitize CR/LF/TAB to space"
+117,settlement_cost_element,varchar(20),YES,KSTAR,Settlement cost elem [KSTAR],"trim, sanitize CR/LF/TAB to space"
+118,cost_collector_indicator,text,YES,KSTEMPF,Cost collector [KSTEMPF],"trim, sanitize CR/LF/TAB to space"
+119,availability_check_type,varchar(4),YES,KZAVC,AV.chk.type [KZAVC],"trim, sanitize CR/LF/TAB to space"
+120,project_summary_master_flag,text,YES,KZERB,Proj. summ. MastData [KZERB],"trim, sanitize CR/LF/TAB to space"
+121,leading_order_number,text,YES,LEAD_AUFNR,Leading order [LEAD_AUFNR],"trim, sanitize CR/LF/TAB to space"
+122,deletion_flag,varchar(4),YES,LOEKZ,Deletion flag [LOEKZ],"trim, sanitize CR/LF/TAB to space"
+123,long_text_indicator,varchar(4),YES,LTEXT,Long text [LTEXT],"trim, sanitize CR/LF/TAB to space"
+124,superior_order_number,text,YES,MAUFNR,Superior order [MAUFNR],"trim, sanitize CR/LF/TAB to space"
+125,maximum_order_quantity,"numeric(15,3)",YES,MAX_GAMNG,Maximum Quantity [MAX_GAMNG],"strip commas, trailing-minus to leading"
+126,production_line_1,text,YES,MDV01,Production line [MDV01],"trim, sanitize CR/LF/TAB to space"
+127,production_line_2,text,YES,MDV02,Planning ID 2 [MDV02],"trim, sanitize CR/LF/TAB to space"
+128,mes_routing_id,text,YES,MES_ROUTINGID,MES Routing [MES_ROUTINGID],"trim, sanitize CR/LF/TAB to space"
+129,mill_combination_indicator,text,YES,MILL_OC_ZUSKZ,Combination Indicator [MILL_OC_ZUSKZ],"trim, sanitize CR/LF/TAB to space"
+130,mill_settlement_ratio,"numeric(15,3)",YES,MILL_RATIO,Adjustment Factor for Settlement Rules [MILL_RATIO],"strip commas, trailing-minus to leading"
+131,yield_variance_quantity,"numeric(15,3)",YES,MIMEZ,ExpectYieldVariance [MIMEZ],"strip commas, trailing-minus to leading"
+132,availability_check_message,text,YES,MSGTY,Av.chk.messages [MSGTY],"trim, sanitize CR/LF/TAB to space"
+133,no_planned_costs_flag,text,YES,NOPCOST,No planned costs [NOPCOST],"trim, sanitize CR/LF/TAB to space"
+134,change_object_type,text,YES,OBJTYPE,Change indicator [OBJTYPE],"trim, sanitize CR/LF/TAB to space"
+135,joint_venture_object_type,text,YES,OTYPE,Joint Venture Object Type [OTYPE],"trim, sanitize CR/LF/TAB to space"
+136,routing_change_number,text,YES,PAENR,Routing change number [PAENR],"trim, sanitize CR/LF/TAB to space"
+137,routing_valid_from_date,date,YES,PDATV,Routing valid from [PDATV],DD.MM.YYYY -> YYYY-MM-DD
+138,planned_opening_date,date,YES,PERTR,Planned opening date [PERTR],DD.MM.YYYY -> YYYY-MM-DD
+139,product_cost_collector,text,YES,PKOSA,Cost collector [PKOSA],"trim, sanitize CR/LF/TAB to space"
+140,order_explosion_date,date,NO,PLAUF,Explosion date [PLAUF],DD.MM.YYYY -> YYYY-MM-DD
+141,planner_group,text,YES,PLGRP,Planner group [PLGRP],"trim, sanitize CR/LF/TAB to space"
+142,routing_group_counter,varchar(10),YES,PLNAL,Routing group cnt. [PLNAL],"trim, sanitize CR/LF/TAB to space"
+143,routing_application,varchar(4),YES,PLNAW,Routing appl. [PLNAW],"trim, sanitize CR/LF/TAB to space"
+144,routing_material_code,text,YES,PLNBEZ,Routing material [PLNBEZ],"trim, sanitize CR/LF/TAB to space"
+145,task_list_unit_of_measure,varchar(10),YES,PLNME,Task list unit [PLNME],"trim, sanitize CR/LF/TAB to space"
+146,routing_group_key,text,YES,PLNNR,Routing group [PLNNR],"trim, sanitize CR/LF/TAB to space"
+147,routing_type,varchar(4),YES,PLNTY,Routing type [PLNTY],"trim, sanitize CR/LF/TAB to space"
+148,routing_lot_size_to,"numeric(15,3)",YES,PLSVB,Routing lot size to [PLSVB],"strip commas, trailing-minus to leading"
+149,routing_lot_size_from,"numeric(15,3)",YES,PLSVN,Routing lot size frm [PLSVN],"strip commas, trailing-minus to leading"
+150,planning_plant_code,varchar(10),YES,PLWRK,Planning plant [PLWRK],"trim, sanitize CR/LF/TAB to space"
+151,outline_finish_date,date,YES,PNETENDD,Outline finish date [PNETENDD],DD.MM.YYYY -> YYYY-MM-DD
+152,outline_finish_time,time,YES,PNETENDT,Finish [PNETENDT],HH:MM:SS (24:00:00 accepted by PostgreSQL time)
+153,outline_start_date,date,YES,PNETSTARTD,Outline start date [PNETSTARTD],DD.MM.YYYY -> YYYY-MM-DD
+154,outline_start_time,time,YES,PNETSTARTT,Start [PNETSTARTT],"HH:MM:SS (24:00:00 accepted by PostgreSQL time) | CORRECTED 2026-12-09: now carries the raw 'Start' time for all 277,296 rows (274,990 moved from forecast_start_time)."
+155,rma_sales_order_item,text,YES,POSNR_RMA,Item (SD) [POSNR_RMA],"trim, sanitize CR/LF/TAB to space"
+156,rma_reference_item,text,YES,POSNV_RMA,Item (SD) [POSNV_RMA],"trim, sanitize CR/LF/TAB to space"
+157,max_problem_class,text,YES,PROBCLASS,Max. problem class [PROBCLASS],"trim, sanitize CR/LF/TAB to space"
+158,production_process_number,text,YES,PROCNR,Production Process No [PROCNR],"trim, sanitize CR/LF/TAB to space"
+159,collective_order_indicator,text,YES,PRODNET,Collective order [PRODNET],"trim, sanitize CR/LF/TAB to space"
+160,process_category,text,YES,PROTY,Process category [PROTY],"trim, sanitize CR/LF/TAB to space"
+161,percentage_sign,varchar(4),YES,PROZENT,Percent [PROZENT],"trim, sanitize CR/LF/TAB to space"
+162,inspection_lot_number,text,YES,PRUEFLOS,Inspection Lot [PRUEFLOS],"trim, sanitize CR/LF/TAB to space"
+163,wbs_external_identification,text,YES,PSPEX,Identification [PSPEX],"trim, sanitize CR/LF/TAB to space"
+164,recovery_indicator,text,YES,RECID,Recovery Indicator [RECID],"trim, sanitize CR/LF/TAB to space"
+165,reduction_indicator,text,YES,REDKZ,Reduction indicator [REDKZ],"trim, sanitize CR/LF/TAB to space"
+166,reference_order_number,text,YES,REFNR,Reference order [REFNR],"trim, sanitize CR/LF/TAB to space"
+167,availability_check_result,text,YES,RETCODE,Av.chk.result [RETCODE],"trim, sanitize CR/LF/TAB to space"
+168,revision_level,text,YES,REVLV,Revision Level [REVLV],"trim, sanitize CR/LF/TAB to space"
+169,rma_sales_document,text,YES,RMANR,Sales Document [RMANR],"trim, sanitize CR/LF/TAB to space"
+170,rework_quantity,"numeric(15,3)",YES,RMNGA,Rework qty [RMNGA],"strip commas, trailing-minus to leading"
+171,reservation_number,text,YES,RSNUM,Reservation [RSNUM],"trim, sanitize CR/LF/TAB to space"
+172,refurbishment_order_flag,text,YES,RSORD,Refurbishment order [RSORD],"trim, sanitize CR/LF/TAB to space"
+173,confirmation_number,text,YES,RUECK,Confirmation number [RUECK],"trim, sanitize CR/LF/TAB to space"
+174,bom_change_number,text,YES,SAENR,BOM change number [SAENR],"trim, sanitize CR/LF/TAB to space"
+175,run_schedule_header,text,YES,SAUFNR,Run schedule header [SAUFNR],"trim, sanitize CR/LF/TAB to space"
+176,bom_base_unit_of_measure,varchar(10),YES,SBMEH,Base Unit of Measure [SBMEH],"trim, sanitize CR/LF/TAB to space"
+177,bom_base_quantity,"numeric(15,3)",YES,SBMNG,BOM base quantity [SBMNG],"strip commas, trailing-minus to leading"
+178,controlling_area_scope,varchar(20),YES,SCOPE,Controlling area [SCOPE],"trim, sanitize CR/LF/TAB to space"
+179,bom_valid_from_date,date,YES,SDATV,BOM valid from [SDATV],DD.MM.YYYY -> YYYY-MM-DD
+180,production_scheduling_profile,varchar(20),YES,SFCPF,Prod.Sched.Profile [SFCPF],"trim, sanitize CR/LF/TAB to space"
+181,requirement_segment,text,YES,SGT_RCAT,Requirement Segment [SGT_RCAT],"trim, sanitize CR/LF/TAB to space"
+182,float_after_production_days,varchar(10),YES,SICHZ,Float after prod. [SICHZ],"trim, sanitize CR/LF/TAB to space"
+183,scheduled_float_after_prod,"numeric(15,3)",YES,SICHZ_TRM,SchedFloatAfterProd. [SICHZ_TRM],"strip commas, trailing-minus to leading"
+184,scale_indicator,text,YES,SIZECL,Scale [SIZECL],"trim, sanitize CR/LF/TAB to space"
+185,bom_lot_size_to,"numeric(15,3)",YES,SLSBS,BOM lot size to [SLSBS],"strip commas, trailing-minus to leading"
+186,bom_lot_size_from,"numeric(15,3)",YES,SLSVN,BOM lot size from [SLSVN],"strip commas, trailing-minus to leading"
+187,special_stock_indicator,varchar(4),YES,SOBKZ,Special Stock [SOBKZ],"trim, sanitize CR/LF/TAB to space"
+188,location_plant_code,varchar(10),YES,SOWRK,Location plant [SOWRK],"trim, sanitize CR/LF/TAB to space"
+189,split_status,text,YES,SPLSTAT,Split status [SPLSTAT],"trim, sanitize CR/LF/TAB to space"
+190,status_profile,varchar(20),YES,STATS,Status Profile [STATS],"trim, sanitize CR/LF/TAB to space"
+191,bom_alternative,varchar(10),YES,STLAL,BOM alternative [STLAL],"trim, sanitize CR/LF/TAB to space"
+192,bom_usage,varchar(4),YES,STLAN,BOM usage [STLAN],"trim, sanitize CR/LF/TAB to space"
+193,bom_material_code,text,YES,STLBEZ,BOM material [STLBEZ],"trim, sanitize CR/LF/TAB to space"
+194,bom_number,text,YES,STLNR,BOM number [STLNR],"trim, sanitize CR/LF/TAB to space"
+195,bom_status,varchar(10),YES,STLST,BOM status [STLST],"trim, sanitize CR/LF/TAB to space"
+196,bom_category,varchar(4),YES,STLTY,BOM category [STLTY],"trim, sanitize CR/LF/TAB to space"
+197,work_center_object_id,text,YES,ST_ARBID,Object ID [ST_ARBID],"trim, sanitize CR/LF/TAB to space"
+198,scheduling_note,varchar(10),YES,TERHW,Scheduling note [TERHW],"trim, sanitize CR/LF/TAB to space"
+199,scheduling_type,varchar(4),YES,TERKZ,Scheduling type [TERKZ],"trim, sanitize CR/LF/TAB to space"
+200,scheduled_on_date,date,YES,TRMDT,Scheduled on [TRMDT],DD.MM.YYYY -> YYYY-MM-DD
+201,environmental_investment,text,YES,UMWKZ,Envir. investment [UMWKZ],"trim, sanitize CR/LF/TAB to space"
+202,claim_update_trigger,text,YES,UPDATE_CONTROL,Claim Update Trigger [UPDATE_CONTROL],"trim, sanitize CR/LF/TAB to space"
+203,claim_inconsistent_with_order,text,YES,UPDATE_NEEDED,Claim inconsistent with order [UPDATE_NEEDED],"trim, sanitize CR/LF/TAB to space"
+204,estimated_costs_amount,"numeric(23,2)",YES,USER4,Estimated costs [USER4],"strip commas, trailing-minus to leading"
+205,production_version,varchar(10),YES,VERID,Production Version [VERID],"trim, sanitize CR/LF/TAB to space"
+206,committed_quantity,"numeric(15,3)",YES,VFMNG,Committed qty [VFMNG],"strip commas, trailing-minus to leading"
+207,joint_venture_code,text,YES,VNAME,Joint Venture [VNAME],"trim, sanitize CR/LF/TAB to space"
+208,float_before_production_days,varchar(10),YES,VORGZ,Float before prod. [VORGZ],"trim, sanitize CR/LF/TAB to space"
+209,scheduled_float_before_prod,"numeric(15,3)",YES,VORGZ_TRM,SchedFloatBeforeProd. [VORGZ_TRM],"strip commas, trailing-minus to leading"
+210,sales_document_version,text,YES,VSNMR_V,Version [VSNMR_V],"trim, sanitize CR/LF/TAB to space"
+211,currency_code,varchar(3),NO,WAERS,Currency [WAERS],"trim, sanitize CR/LF/TAB to space"
+212,overhead_key,text,YES,ZSCHL,Overhead key [ZSCHL],"trim, sanitize CR/LF/TAB to space"
+213,custom_ofsc_code,text,YES,ZZCODCOGA_OFSC, [ZZCODCOGA_OFSC],"trim, sanitize CR/LF/TAB to space"
+214,custom_windfarm_code,text,YES,ZZCODPARQUE,Windfarm code [ZZCODPARQUE],"trim, sanitize CR/LF/TAB to space"
+215,custom_text_code,text,YES,ZZCODTEXTO, [ZZCODTEXTO],"trim, sanitize CR/LF/TAB to space"
+216,custom_wo_acceptation_date,date,YES,ZZFECHA_ACEP,WO Acceptation Date [ZZFECHA_ACEP],DD.MM.YYYY -> YYYY-MM-DD
+217,custom_project_start_date,date,YES,ZZFECHA_INI_PRO, [ZZFECHA_INI_PRO],DD.MM.YYYY -> YYYY-MM-DD
+218,custom_functional_area,text,YES,ZZFUNC_AREA,Functional Area [ZZFUNC_AREA],"trim, sanitize CR/LF/TAB to space"
+219,custom_guard_end_date,date,YES,ZZF_FIN_GUARDIA,End date guard [ZZF_FIN_GUARDIA],DD.MM.YYYY -> YYYY-MM-DD
+220,custom_wo_acceptation_time,time,YES,ZZHORA_ACEP,WO Acceptation Time [ZZHORA_ACEP],HH:MM:SS (24:00:00 accepted by PostgreSQL time)
+221,custom_guard_end_time,time,YES,ZZH_FIN_GUARDIA,End time guard [ZZH_FIN_GUARDIA],HH:MM:SS (24:00:00 accepted by PostgreSQL time)
+222,custom_windone_wo_number,text,YES,ZZIDWINDONE,Windone WO Number [ZZIDWINDONE],"trim, sanitize CR/LF/TAB to space"
+223,custom_xone_wo_number,text,YES,ZZIDXONE,Xone WO [ZZIDXONE],"trim, sanitize CR/LF/TAB to space"
+224,custom_line_number,text,YES,ZZLINEA,Line [ZZLINEA],"trim, sanitize CR/LF/TAB to space"
+225,custom_memory_id,text,YES,ZZMEMORY_ID,Memory ID [ZZMEMORY_ID],"trim, sanitize CR/LF/TAB to space"
+226,custom_wind_turbine_model,text,YES,ZZMODELOAERO,Wind Turbine Model [ZZMODELOAERO],"trim, sanitize CR/LF/TAB to space"
+227,custom_reason_code,text,YES,ZZMOTIVO, [ZZMOTIVO],"trim, sanitize CR/LF/TAB to space"
+228,custom_reason_no_finish_work,text,YES,ZZMOTNOFIN_TRAB,Reason no finish work [ZZMOTNOFIN_TRAB],"trim, sanitize CR/LF/TAB to space"
+229,custom_running_number,text,YES,ZZNUMMAQUINA,Running number [ZZNUMMAQUINA],"trim, sanitize CR/LF/TAB to space"
+230,custom_father_order_no,text,YES,ZZOF_PADRE,Father PO [ZZOF_PADRE],"trim, sanitize CR/LF/TAB to space"
+231,custom_acceptation_technician,text,YES,ZZPERNR_ACEP,Acceptation technician [ZZPERNR_ACEP],"trim, sanitize CR/LF/TAB to space"
+232,custom_special_project,text,YES,ZZPROY_ESP,Special Project [ZZPROY_ESP],"trim, sanitize CR/LF/TAB to space"
+233,custom_notification_number,text,YES,ZZQMNUM,Notification [ZZQMNUM],"trim, sanitize CR/LF/TAB to space"
+234,custom_cost_responsible_person,text,YES,ZZRESPONS_COSTE,Personnel Number [ZZRESPONS_COSTE],"trim, sanitize CR/LF/TAB to space"
+235,custom_deviation_responsible,text,YES,ZZRESPONS_DESV, [ZZRESPONS_DESV],"trim, sanitize CR/LF/TAB to space"
+236,custom_created_by_user_id,text,YES,ZZUSUARIO,Created by [ZZUSUARIO],"trim, sanitize CR/LF/TAB to space"
+237,custom_wo_stop_start_date,date,YES,ZZWO_F_INI_PA,WO Stop Start Date [ZZWO_F_INI_PA],DD.MM.YYYY -> YYYY-MM-DD
+238,custom_wo_stop_start_time,time,YES,ZZWO_H_INI_PA,WO Stop Start Time [ZZWO_H_INI_PA],HH:MM:SS (24:00:00 accepted by PostgreSQL time)
+239,custom_sen_ns_sb_number,text,YES,ZZ_SEN_NS_SB,Number SEN NS SB [ZZ_SEN_NS_SB],"trim, sanitize CR/LF/TAB to space"
+240,source_extract_file,text,NO,-,Provenance,Per-period raw SAP text extract filename carried in COOIS_final_dataset.csv
+241,source_system,varchar(32),NO,-,Provenance,Originating SAP system (SAP_GEP)
+242,t_code,varchar(16),NO,-,Provenance,SAP transaction code (COOIS)
+243,dataset_id,varchar(32),NO,-,Provenance,Logical dataset identifier (COOIS_6400)
+244,extraction_run_id,varchar(32),NO,-,Provenance,Extraction run window (Jul2009-Mar2024)
+245,source_file,text,NO,-,Provenance,Deliverable CSV filename (COOIS_final_dataset.csv)
+246,source_row_no,integer,NO,-,Provenance,1-based data row index within COOIS_final_dataset.csv

@@ -1,0 +1,140 @@
+list,position,source_heading,sap_technical_name,column_name,repeat_group,repeat_count,occurrence
+,1,Fiscal Year (GJAHR),GJAHR,fiscal_year_gjahr,,1,1
+,2,From Period (PERAB),PERAB,from_period_perab,,1,1
+,3,Posting Date (BUDAT),BUDAT,posting_date_budat,,1,1
+,4,Company Code (BUKRS),BUKRS,company_code_bukrs,,1,1
+,5,Cost Center (KOSTL),KOSTL,cost_center_kostl,,1,1
+,6,Cost Element (KSTAR),KSTAR,cost_element_kstar,,1,1
+,7,Cost element descr. (CEL_LTXT),CEL_LTXT,cost_element_descr_cel_ltxt,,1,1
+,8,Cost element name (CEL_KTXT),CEL_KTXT,cost_element_name_cel_ktxt,,1,1
+,9,Value TranCurr (WTGBTR),WTGBTR,value_trancurr_wtgbtr,,1,1
+,10,Transaction Currency (TWAER),TWAER,transaction_currency_twaer,,1,1
+,11,Document Date (BLDAT),BLDAT,document_date_bldat,,1,1
+,12,Name (SGTXT),SGTXT,name_sgtxt,,1,1
+,13,CO partner object name (POB_TXT),POB_TXT,co_partner_object_name_pob_txt,,1,1
+,14,Partner object (POBID),POBID,partner_object_pobid,,1,1
+,15,Object (OBJID),OBJID,object_objid,,1,1
+,16,CO object name (OBJ_TXT),OBJ_TXT,co_object_name_obj_txt,,1,1
+,17,Value in Obj. Crcy (WOGBTR),WOGBTR,value_in_obj_crcy_wogbtr,,1,1
+,18,Object Currency (OWAER),OWAER,object_currency_owaer,,1,1
+,19,Posting row (BUZEI),BUZEI,posting_row_buzei,,1,1
+,20,Document Number (BELNR),BELNR,document_number_belnr,,1,1
+,21,To Period (PERBI),PERBI,to_period_perbi,,1,1
+,22,Row in op. version (BW_REFBZ),BW_REFBZ,row_in_op_version_bw_refbz,,1,1
+,23,Partner Func. Area (PFKBER),PFKBER,partner_func_area_pfkber,,1,1
+,24,Partner object type (POBART),POBART,partner_object_type_pobart,,1,1
+,25,Object type (OBART),OBART,object_type_obart,,1,1
+,26,Object type (OBJART_TXT),OBJART_TXT,object_type_objart_txt,,1,1
+,27,Partner Object Class (PSCOPE),PSCOPE,partner_object_class_pscope,,1,1
+,28,Partner object type (POBART_TXT),POBART_TXT,partner_object_type_pobart_txt,,1,1
+,29,Created on (CPUDT),CPUDT,created_on_cpudt,,1,1
+,30,Value date (WSDAT),WSDAT,value_date_wsdat,,1,1
+,31,Time created (TIMESTMP),TIMESTMP,time_created_timestmp,,1,1
+,32,Time of Entry (CPUTM),CPUTM,time_of_entry_cputm,,1,1
+,33,Dr/Cr indicator (BEKNZ),BEKNZ,dr_cr_indicator_beknz,,1,1
+,34,Ledger (LEDNR),LEDNR,ledger_lednr,,1,1
+,35,Plant (WERKS),WERKS,plant_werks,,1,1
+,36,CO area currency (KWAER),KWAER,co_area_currency_kwaer,,1,1
+,37,Business Transaction (VRGNG),VRGNG,business_transaction_vrgng,,1,1
+,38,Val.in rep.cur. (WRGBTR),WRGBTR,val_in_rep_cur_wrgbtr,,1,1
+,39,Reference Transact. (AWTYP),AWTYP,reference_transact_awtyp,,1,1
+,40,Report currency (RWAER),RWAER,report_currency_rwaer,,1,1
+,41,Partner order no. (PRTAU),PRTAU,partner_order_no_prtau,,1,1
+,42,Document Header Text (BLTXT),BLTXT,document_header_text_bltxt,,1,1
+,43,Period (PERIO),PERIO,period_perio,,1,1
+,44,Material (MATNR),MATNR,material_matnr,,1,1
+,45,Partner CoCode (PBUKRS),PBUKRS,partner_cocode_pbukrs,,1,1
+,46,Material Description (MAT_TXT),MAT_TXT,material_description_mat_txt,,1,1
+,47,Exchange Rate Type (KURST),KURST,exchange_rate_type_kurst,,1,1
+,48,Offsetting acct no. (GKONT),GKONT,offsetting_acct_no_gkont,,1,1
+,49,Value Type (WRTTP),WRTTP,value_type_wrttp,,1,1
+,50,Name of offsetting account (GKONT_LTXT),GKONT_LTXT,name_of_offsetting_account_gkont_ltxt,,1,1
+,51,Ref.document type (REFBT),REFBT,ref_document_type_refbt,,1,1
+,52,User Name (USNAM),USNAM,user_name_usnam,,1,1
+,53,FixValue COCurr (WKFBTR),WKFBTR,fixvalue_cocurr_wkfbtr,,1,1
+,54,Purchasing Document (EBELN),EBELN,purchasing_document_ebeln,,1,1
+,55,Fix. val./rep. curr. (WRFBTR),WRFBTR,fix_val_rep_curr_wrfbtr,,1,1
+,56,Ref Document Number (REFBN),REFBN,ref_document_number_refbn,,1,1
+,57,Val/COArea Crcy (WKGBTR),WKGBTR,val_coarea_crcy_wkgbtr,,1,1
+,58,Functional Area (FKBER),FKBER,functional_area_fkber,,1,1
+,59,Fixed value/ObjCurr (WOFBTR),WOFBTR,fixed_value_objcurr_wofbtr,,1,1
+,60,Fixed value/TCurr (WTFBTR),WTFBTR,fixed_value_tcurr_wtfbtr,,1,1
+,61,Vbl.Val./COCrcy (WKVBTR),WKVBTR,vbl_val_cocrcy_wkvbtr,,1,1
+,62,Var.val.in rep.cur. (WRVBTR),WRVBTR,var_val_in_rep_cur_wrvbtr,,1,1
+,63,Vbl. value/Obj. curr (WOVBTR),WOVBTR,vbl_value_obj_curr_wovbtr,,1,1
+,64,Vbl. value/TranCurr. (WTVBTR),WTVBTR,vbl_value_trancurr_wtvbtr,,1,1
+,65,Version (VERSN),VERSN,version_versn,,1,1
+,66,Reversal document (STFLG),STFLG,reversal_document_stflg,,1,1
+,67,Ref. company code (REFBK),REFBK,ref_company_code_refbk,,1,1
+,68,Reversed (STOKZ),STOKZ,reversed_stokz,,1,1
+,69,Ref. fiscal year (REFGJ),REFGJ,ref_fiscal_year_refgj,,1,1
+,70,Document type (BLART),BLART,document_type_blart,,1,1
+,71,Original bus. trans (ORGVG),ORGVG,original_bus_trans_orgvg,,1,1
+,72,Reference Org Unit (AWORG),AWORG,reference_org_unit_aworg,,1,1
+,73,Posting row (REFBZ),REFBZ,posting_row_refbz,,1,1
+,74,Debit type (BELTP),BELTP,debit_type_beltp,,1,1
+,75,FI Posting Item (REFBZ_FI),REFBZ_FI,fi_posting_item_refbz_fi,,1,1
+,76,Reversal referen.no. (AWREF_REV),AWREF_REV,reversal_referen_no_awref_rev,,1,1
+,77,Offsetting account type (GKOAR),GKOAR,offsetting_account_type_gkoar,,1,1
+,78,Reversal organizatn (AWORG_REV),AWORG_REV,reversal_organizatn_aworg_rev,,1,1
+,79,Name of offsetting account (GKONT_KTXT),GKONT_KTXT,name_of_offsetting_account_gkont_ktxt,,1,1
+,80,Item (EBELP),EBELP,item_ebelp,,1,1
+,81,Purchase order text (EBTXT),EBTXT,purchase_order_text_ebtxt,,1,1
+,82,Posted unit of meas. (MEINB),MEINB,posted_unit_of_meas_meinb,,1,1
+,83,Total quantity (MBGBTR),MBGBTR,total_quantity_mbgbtr,,1,1
+,84,Logical System (LOGSYSTEM),LOGSYSTEM,logical_system_logsystem,,1,1
+,85,Log. system source (AWSYS),AWSYS,log_system_source_awsys,,1,1
+,86,Business Area (GSBER),GSBER,business_area_gsber,,1,1
+,87,Trading Part.BA (PARGB),PARGB,trading_part_ba_pargb,,1,1
+,88,Source Object (UOBID),UOBID,source_object_uobid,,1,1
+,89,Source object name (UOB_TXT),UOB_TXT,source_object_name_uob_txt,,1,1
+,90,Origin-obj. type (UOBART),UOBART,origin_obj_type_uobart,,1,1
+,91,Source object type (UOBART_TXT),UOBART_TXT,source_object_type_uobart_txt,,1,1
+,92,Personnel Number (PERNR),PERNR,personnel_number_pernr,,1,1
+,93,Partner-CCtr (PRTKO),PRTKO,partner_cctr_prtko,,1,1
+,94,Trading Partner (VBUND),VBUND,trading_partner_vbund,,1,1
+,95,Total Quantity (MEGBTR),MEGBTR,total_quantity_megbtr,,1,1
+,96,Unit of Measure (MEINH),MEINH,unit_of_measure_meinh,,1,1
+,97,Partner object of reposting (POBID_UMB),POBID_UMB,partner_object_of_reposting_pobid_umb,,1,1
+,98,Name of reposting partner object (POB_UMB_TXT),POB_UMB_TXT,name_of_reposting_partner_object_pob_umb_txt,,1,1
+,99,Object type of reposting partner (POBART_UMB),POBART_UMB,object_type_of_reposting_partner_pobart_umb,,1,1
+,100,Text: Type of reposting partner (POBART_TXT_UMB),POBART_TXT_UMB,text_type_of_reposting_partner_pobart_txt_umb,,1,1
+,101,Activity Type (LSTAR),LSTAR,activity_type_lstar,,1,1
+,102,Aux. acct assignment_1 (OBJNR_N1),OBJNR_N1,aux_acct_assignment_1_objnr_n1,,1,1
+,103,PVar. in COArCurrency (PAGBTR),PAGBTR,pvar_in_coarcurrency_pagbtr,,1,1
+,104,Price Var. Fixed (PAFBTR),PAFBTR,price_var_fixed_pafbtr,,1,1
+,105,COEP-KOKRS,KOKRS,coep_kokrs,,1,1
+,106,COEP-MEFBTR,MEFBTR,coep_mefbtr,,1,1
+,107,COEP-MBFBTR,MBFBTR,coep_mbfbtr,,1,1
+,108,COEP-OBJNR,OBJNR,coep_objnr,,1,1
+,109,COEP-HRKFT,HRKFT,coep_hrkft,,1,1
+,110,COEP-PAROB,PAROB,coep_parob,,1,1
+,111,COEP-PAROB1,PAROB1,coep_parob1,,1,1
+,112,COEP-USPOB,USPOB,coep_uspob,,1,1
+,113,COEP-MVFLG,MVFLG,coep_mvflg,,1,1
+,114,COEP-ZLENR,ZLENR,coep_zlenr,,1,1
+,115,COEP-RBEST,RBEST,coep_rbest,,1,1
+,116,COEP-ZEKKN,ZEKKN,coep_zekkn,,1,1
+,117,COEP-ERLKZ,ERLKZ,coep_erlkz,,1,1
+,118,COEP-BTRKL,BTRKL,coep_btrkl,,1,1
+,119,COEP-OBJNR_N2,OBJNR_N2,coep_objnr_n2,,1,1
+,120,COEP-OBJNR_N3,OBJNR_N3,coep_objnr_n3,,1,1
+,121,COEP-PAOBJNR,PAOBJNR,coep_paobjnr,,1,1
+,122,COEP-SCOPE,SCOPE,coep_scope,,1,1
+,123,COEP-LOGSYSO,LOGSYSO,coep_logsyso,,1,1
+,124,COEP-PKSTAR,PKSTAR,coep_pkstar,,1,1
+,125,COEP-LOGSYSP,LOGSYSP,coep_logsysp,,1,1
+,126,COEP-DABRZ,DABRZ,coep_dabrz,,1,1
+,127,COEP-BWSTRAT,BWSTRAT,coep_bwstrat,,1,1
+,128,COEP-OBJNR_HK,OBJNR_HK,coep_objnr_hk,,1,1
+,129,COEP-QMNUM,QMNUM,coep_qmnum,,1,1
+,130,COEP-GEBER,GEBER,coep_geber,,1,1
+,131,COEP-PGEBER,PGEBER,coep_pgeber,,1,1
+,132,COEP-GRANT_NBR,GRANT_NBR,coep_grant_nbr,,1,1
+,133,COEP-PGRANT_NBR,PGRANT_NBR,coep_pgrant_nbr,,1,1
+,134,COEP-SEGMENT,SEGMENT,coep_segment,,1,1
+,135,COEP-PSEGMENT,PSEGMENT,coep_psegment,,1,1
+,136,COEP-BUDGET_PD,BUDGET_PD,coep_budget_pd,,1,1
+,137,COEP-PBUDGET_PD,PBUDGET_PD,coep_pbudget_pd,,1,1
+,138,COEP-PRODPER,PRODPER,coep_prodper,,1,1
+,139,COEP-TIP_TRAB,TIP_TRAB,coep_tip_trab,,1,1

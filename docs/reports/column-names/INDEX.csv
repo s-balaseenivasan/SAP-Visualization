@@ -1,0 +1,16 @@
+t_code,source_map_file,columns,lists,repeated_heading_groups,suffixed_columns,output_file
+KSB1_1885,KSB1_1885/column_names.csv,130,1,1,2,KSB1_1885_columns.csv
+KSB1_6400,KSB1_6400/KSB1_6400_column_names.csv,139,1,0,0,KSB1_6400_columns.csv
+MB51_1885,MB51_1885/column_names.csv,1246,5,222,1246,MB51_1885_columns.csv
+ME2J_1885,ME2J_1885/Columns.xlsx,123,1,11,25,ME2J_1885_columns.csv
+ME2K_1885,ME2K_1885/column_names.csv,733,1,1,2,ME2K_1885_columns.csv
+ME2K_6400,ME2K_6400/Columns.xlsx,122,1,1,2,ME2K_6400_columns.csv
+ME2M_1885,ME2M_1885/column_names.csv,695,2,0,0,ME2M_1885_columns.csv
+ME2M_6400,ME2M_6400/column_names.csv,695,2,0,0,ME2M_6400_columns.csv
+ME2N_6400,ME2N_6400/Columns.xlsx,83,1,14,29,ME2N_6400_columns.csv
+ME80FN_6400,ME80FN_6400/column_names.csv,645,3,43,88,ME80FN_6400_columns.csv
+MKVZ_6400,MKVZ_6400/MKVZ_6400_column_names.csv,360,4,38,85,MKVZ_6400_columns.csv
+QM03_DR509,QM03_DR509/DR509_QMEL_all_fields.csv,294,1,19,55,QM03_DR509_columns.csv
+VA05_6400,VA05_6400/column_names.csv,1302,5,553,1302,VA05_6400_columns.csv
+VCUST_6400,VCUST_6400/VCUST_6400_column_names.csv,471,5,54,129,VCUST_6400_columns.csv
+ZQM36_6400,ZQM36_6400/column_names.csv,44,1,0,0,ZQM36_6400_columns.csv

@@ -1,0 +1,124 @@
+list,position,source_heading,sap_technical_name,column_name,repeat_group,repeat_count,occurrence
+Purchasing_documents_per_project,1,Column 2,_COLUMN_2,column_2,,1,1
+Purchasing_documents_per_project,2,Doc. Date,BEDAT,doc_date,,1,1
+Purchasing_documents_per_project,3,Purch.Doc.,EBELN,purch_doc,,1,1
+Purchasing_documents_per_project,4,On,AEDAT,on,,1,1
+Purchasing_documents_per_project,5,Vendor/supplying plant,SUPERFIELD,vendor_supplying_plant,,1,1
+Purchasing_documents_per_project,6,Asset,ANLN1,asset,,1,1
+Purchasing_documents_per_project,7,SNo.,ANLN2,sno,,1,1
+Purchasing_documents_per_project,8,Short Text,TXZ01,short_text,,1,1
+Purchasing_documents_per_project,9,Quantity,MENGE,quantity1,quantity,3,1
+Purchasing_documents_per_project,10,OUn,MEINS,oun,,1,1
+Purchasing_documents_per_project,11,OPU,BPRME,opu,,1,1
+Purchasing_documents_per_project,12,Per,PEINH,per,,1,1
+Purchasing_documents_per_project,13,Net price,NETPR,net_price,,1,1
+Purchasing_documents_per_project,14,Net Value,NETWR,net_value,,1,1
+Purchasing_documents_per_project,15,Crcy,WAERS,crcy,,1,1
+Purchasing_documents_per_project,16,TotOpenVal,OFZWT,totopenval,,1,1
+Purchasing_documents_per_project,17,To be del.,MGLIEF,to_be_del1,to_be_del,2,1
+Purchasing_documents_per_project,18,To be del.,WTLIEF,to_be_del2,to_be_del,2,2
+Purchasing_documents_per_project,19,To be inv.,MGINV,to_be_inv1,to_be_inv,2,1
+Purchasing_documents_per_project,20,To be inv.,WTINV,to_be_inv2,to_be_inv,2,2
+Purchasing_documents_per_project,21,Item,EBELP,item1,item,3,1
+Purchasing_documents_per_project,22,Order,AUFNR,order,,1,1
+Purchasing_documents_per_project,23,WBS Element,PS_PSP_PNR,wbs_element1,wbs_element,2,1
+Purchasing_documents_per_project,24,POrg,EKORG,porg,,1,1
+Purchasing_documents_per_project,25,PGr,EKGRP,pgr,,1,1
+Purchasing_documents_per_project,26,Material,EMATN,material,,1,1
+Purchasing_documents_per_project,27,Matl Group,MATKL,matl_group,,1,1
+Purchasing_documents_per_project,28,POH,ICON_PO_HIST,poh,,1,1
+Purchasing_documents_per_project,29,D,LOEKZ,d1,d,2,1
+Purchasing_documents_per_project,30,Recipient,WEMPF,recipient,,1,1
+Purchasing_documents_per_project,31,Unl. Point,ABLAD,unl_point,,1,1
+Purchasing_documents_per_project,32,Profit Ctr,PRCTR,profit_ctr,,1,1
+Purchasing_documents_per_project,33,Land,SGRNR,land,,1,1
+Purchasing_documents_per_project,34,RU,SMENR,ru1,ru,2,1
+Purchasing_documents_per_project,35,Cost Ctr,KOSTL,cost_ctr,,1,1
+Purchasing_documents_per_project,36,Lease-Out,SMIVE,lease_out,,1,1
+Purchasing_documents_per_project,37,Type,BSART,type,,1,1
+Purchasing_documents_per_project,38,Cat,BSTYP,cat,,1,1
+Purchasing_documents_per_project,39,I,PSTYP,i1,i,3,1
+Purchasing_documents_per_project,40,I,EPSTP,i2,i,3,2
+Purchasing_documents_per_project,41,A,KNTTP,a,,1,1
+Purchasing_documents_per_project,42,TrackingNo,BEDNR,trackingno,,1,1
+Purchasing_documents_per_project,43,Plnt,WERKS,plnt,,1,1
+Purchasing_documents_per_project,44,SLoc,LGORT,sloc,,1,1
+Purchasing_documents_per_project,45,Quantity,LAGMG,quantity2,quantity,3,2
+Purchasing_documents_per_project,46,SKU,LMEIN,sku,,1,1
+Purchasing_documents_per_project,47,Agmt,KONNR,agmt,,1,1
+Purchasing_documents_per_project,48,Item,KTPNR,item2,item,3,2
+Purchasing_documents_per_project,49,Targ. Val.,KTWRT,targ_val,,1,1
+Purchasing_documents_per_project,50,Open value,KTWTO,open_value,,1,1
+Purchasing_documents_per_project,51,Rel. value,KTWTR,rel_value,,1,1
+Purchasing_documents_per_project,52,Quantity,KTMNG,quantity3,quantity,3,3
+Purchasing_documents_per_project,53,OpenTgtQty,OFZMG,opentgtqty,,1,1
+Purchasing_documents_per_project,54,Rel. Qty,KTMGR,rel_qty,,1,1
+Purchasing_documents_per_project,55,VP Start,KDATB,vp_start,,1,1
+Purchasing_documents_per_project,56,VPer.End,KDATE,vper_end,,1,1
+Purchasing_documents_per_project,57,QuotDdln,AGDAT,quotddln,,1,1
+Purchasing_documents_per_project,58,S,STATU,s,,1,1
+Purchasing_documents_per_project,59,Coll. No.,SUBMI,coll_no,,1,1
+Purchasing_documents_per_project,60,Number,AZPOS,number1,number,2,1
+Purchasing_documents_per_project,61,Ctl,BSAKZ,ctl,,1,1
+Purchasing_documents_per_project,62,Info Rec.,INFNR,info_rec,,1,1
+Purchasing_documents_per_project,63,Number,PACKNO,number2,number,2,2
+Purchasing_documents_per_project,64,Grp,FRGGR,grp,,1,1
+Purchasing_documents_per_project,65,Strat,FRGSX,strat,,1,1
+Purchasing_documents_per_project,66,Rel.stat,FRGZU,rel_stat,,1,1
+Purchasing_documents_per_project,67,Rel,FRGKE,rel,,1,1
+Purchasing_documents_per_project,68,IStLoc,RESLO,istloc,,1,1
+Purchasing_documents_per_project,69,Name of Vendor,VENDOR_NAME,name_of_vendor,,1,1
+Purchasing_documents_per_project,70,Tx,MWSKZ,tx,,1,1
+Purchasing_documents_per_project,71,Tax Jur.,TXJCD,tax_jur,,1,1
+Purchasing_documents_per_project,72,I,MEMORY,i3,i,3,3
+Purchasing_documents_per_project,73,Notified,LAMNG,notified,,1,1
+Purchasing_documents_per_project,74,Stk Seg.,SGT_SCAT,stk_seg,,1,1
+Purchasing_documents_per_project,75,Req. Seg.,SGT_RCAT,req_seg,,1,1
+Purchasing_documents_per_project,76,ConfItemNo,EXLIN,confitemno,,1,1
+Purchasing_documents_per_project,77,Sort No.,EXSNR,sort_no,,1,1
+Purchasing_documents_per_project,78,Ext.H Cat.,EHTYP,ext_h_cat,,1,1
+Purchasing_documents_per_project,79,RU,PRIO_URG,ru2,ru,2,2
+Purchasing_documents_per_project,80,ReqmtPrio.,PRIO_REQ,reqmtprio,,1,1
+Purchasing_documents_per_project,81,Smart No.,LONGNUM,smart_no,,1,1
+Purchasing_documents_per_project,82,SAA,ZEKKN,saa,,1,1
+Purchasing_documents_per_project,83,AA qty,KNTMG,aa_qty,,1,1
+Purchasing_documents_per_project,84,SD Doc.,VBELN,sd_doc,,1,1
+Purchasing_documents_per_project,85,Item,VBELP,item3,item,3,3
+Purchasing_documents_per_project,86,SLNo,VETEN,slno,,1,1
+Purchasing_documents_per_project,87,Network,NPLNR,network,,1,1
+Purchasing_documents_per_project,88,OpAc,VORNR,opac,,1,1
+Purchasing_documents_per_project,89,D,LOEKZ_K,d2,d,2,2
+Purchasing_documents_per_project,90,Percent,VPROZ,percent,,1,1
+Purchasing_documents_per_project,91,G/L Acct,SAKTO,g_l_acct,,1,1
+Purchasing_documents_per_project,92,BusA,GSBER,busa,,1,1
+Purchasing_documents_per_project,93,COAr,KOKRS,coar,,1,1
+Purchasing_documents_per_project,94,Prof. Seg.,PAOBJNR,prof_seg,,1,1
+Purchasing_documents_per_project,95,Plan no.,AUFPL,plan_no1,plan_no,2,1
+Purchasing_documents_per_project,96,RE Key,IMKEY,re_key,,1,1
+Purchasing_documents_per_project,97,Counter,APLZL,counter1,counter,2,1
+Purchasing_documents_per_project,98,Partner,VPTNR,partner,,1,1
+Purchasing_documents_per_project,99,Cmmt Item,FIPOS,cmmt_item,,1,1
+Purchasing_documents_per_project,100,RI,RECID,ri,,1,1
+Purchasing_documents_per_project,101,Funds Ctr,FISTL,funds_ctr,,1,1
+Purchasing_documents_per_project,102,Fund,GEBER,fund,,1,1
+Purchasing_documents_per_project,103,Grant,GRANT_NBR,grant,,1,1
+Purchasing_documents_per_project,104,Func. Area,FKBER,func_area,,1,1
+Purchasing_documents_per_project,105,Ref. Date,DABRZ,ref_date,,1,1
+Purchasing_documents_per_project,106,Plan no.,AUFPL_ORD,plan_no2,plan_no,2,2
+Purchasing_documents_per_project,107,Counter,APLZL_ORD,counter2,counter,2,2
+Purchasing_documents_per_project,108,Non-deductible,NAVNW,non_deductible,,1,1
+Purchasing_documents_per_project,109,ActTyp,LSTAR,acttyp,,1,1
+Purchasing_documents_per_project,110,BusProcess,PRZNR,busprocess,,1,1
+Purchasing_documents_per_project,111,Earm. Fnds,KBLNR,earm_fnds,,1,1
+Purchasing_documents_per_project,112,Itm,KBLPOS,itm,,1,1
+Purchasing_documents_per_project,113,BE,SWENR,be,,1,1
+Purchasing_documents_per_project,114,Building,SGENR,building,,1,1
+Purchasing_documents_per_project,115,SCK,SNKSL,sck,,1,1
+Purchasing_documents_per_project,116,SU,SEMPSL,su,,1,1
+Purchasing_documents_per_project,117,Mgmt Cntr.,SVWNR,mgmt_cntr,,1,1
+Purchasing_documents_per_project,118,Contr. No.,RECNNR,contr_no,,1,1
+Purchasing_documents_per_project,119,CorrItms,SBERI,corritms,,1,1
+Purchasing_documents_per_project,120,Corr.Obj.,TCNO,corr_obj,,1,1
+Purchasing_documents_per_project,121,WBS element,PSP_PNR,wbs_element2,wbs_element,2,2
+Purchasing_documents_per_project,122,Change ID,SRV_UPDKZ,change_id,,1,1
+Purchasing_documents_per_project,123,BP,BUDGET_PD,bp,,1,1

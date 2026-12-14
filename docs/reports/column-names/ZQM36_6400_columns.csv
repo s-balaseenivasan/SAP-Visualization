@@ -1,0 +1,45 @@
+list,position,source_heading,sap_technical_name,column_name,repeat_group,repeat_count,occurrence
+Part n,1,Level,NIVEL,level,,1,1
+Part n,2,Component,MATNR,component,,1,1
+Part n,3,Final S/N,SERNR_FINAL,final_s_n,,1,1
+Part n,4,Vendor name,LIFNR_NAME,vendor_name,,1,1
+Part n,5,Description (MAKTX),MAKTX,description_maktx,,1,1
+Part n,6,Struc.Elem.,ZZPMCODELEM,struc_elem,,1,1
+Part n,7,Description (KURZTEXT),KURZTEXT,description_kurztext,,1,1
+Part n,8,Serial number,SERNR,serial_number,,1,1
+Part n,9,Batch,LOTE,batch,,1,1
+Part n,10,Status,ESTADO,status,,1,1
+Part n,11,Functional loc.,UT,functional_loc,,1,1
+Part n,12,Stock plant,WERKS_STOCK,stock_plant,,1,1
+Part n,13,Stock warehouse,LGORT_STOCK,stock_warehouse,,1,1
+Part n,14,Movement Type,MOV_SM,movement_type,,1,1
+Part n,15,Plant out,WERKS_SM,plant_out,,1,1
+Part n,16,Plant name out,WERKS_DESC_SM,plant_name_out,,1,1
+Part n,17,Sales Order,KDAUF,sales_order,,1,1
+Part n,18,Sales Ord. Item,KDPOS,sales_ord_item,,1,1
+Part n,19,Windfarm name: (ZZCOD_PARQUE),ZZCOD_PARQUE,windfarm_name_zzcod_parque,,1,1
+Part n,20,Windfarm name: (DESC_PARQUE),DESC_PARQUE,windfarm_name_desc_parque,,1,1
+Part n,21,Quan. Out,MENGE_SM,quan_out,,1,1
+Part n,22,Base Unit (MEINS_SM),MEINS_SM,base_unit_meins_sm,,1,1
+Part n,23,Date out,BUDAT_SM,date_out,,1,1
+Part n,24,Plant in,WERKS_EM,plant_in,,1,1
+Part n,25,Plant name in,WERKS_DESC_EM,plant_name_in,,1,1
+Part n,26,Order In,OF_EM,order_in,,1,1
+Part n,27,Purchasing Doc.,EBELN,purchasing_doc,,1,1
+Part n,28,Item,EBELP,item,,1,1
+Part n,29,Vendor,LIFNR,vendor,,1,1
+Part n,30,Base Unit (MEINS_EM),MEINS_EM,base_unit_meins_em,,1,1
+Part n,31,Date in,BUDAT_EM,date_in,,1,1
+Part n,32,Shipping date,FECHA_EXP,shipping_date,,1,1
+Part n,33,Traceability type,TIPO_TRAZABILIDAD,traceability_type,,1,1
+Part n,34,Remarks,SUSTITUCION,remarks,,1,1
+Part n,35,External manuf.,EMNFR,external_manuf,,1,1
+Part n,36,Org. ID,TLX_NUMBER,org_id,,1,1
+Part n,37,ID.,ID_CP,id,,1,1
+Part n,38,Reference plant,CENTRO_REF,reference_plant,,1,1
+Part n,39,Production plant,CENTRO_PROD,production_plant,,1,1
+Part n,40,Prod. plant name,PROYECTO,prod_plant_name,,1,1
+Part n,41,Final,MAT_FINAL,final,,1,1
+Part n,42,Windturbine,UT_AERO,windturbine,,1,1
+Part n,43,Company code (plants of this line),(derived),company_code_plants_of_this_line,,1,1
+Part n,44,Company code (top order of the tree),(derived),company_code_top_order_of_the_tree,,1,1

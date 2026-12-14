@@ -1,0 +1,131 @@
+list,position,source_heading,sap_technical_name,column_name,repeat_group,repeat_count,occurrence
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,1,Fiscal Year,GJAHR,fiscal_year,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,2,From Period,PERAB,from_period,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,3,Posting Date,BUDAT,posting_date,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,4,Company Code,BUKRS,company_code,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,5,Cost Center,KOSTL,cost_center,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,6,Cost Element,KSTAR,cost_element,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,7,Cost el. descr.,CEL_LTXT,cost_el_descr,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,8,Cost elem.name,CEL_KTXT,cost_elem_name,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,9,Value TranCurr,WTGBTR,value_trancurr,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,10,Trans. Currency,TWAER,trans_currency,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,11,Document Date,BLDAT,document_date,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,12,Name,SGTXT,name,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,13,Prtnr obj. name,POB_TXT,prtnr_obj_name,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,14,Partner object,POBID,partner_object,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,15,Object,OBJID,object,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,16,Object name,OBJ_TXT,object_name,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,17,Value/Obj. Crcy,WOGBTR,value_obj_crcy,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,18,Object Currency,OWAER,object_currency,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,19,Posting row (BUZEI),BUZEI,posting_row_buzei,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,20,Document Number,BELNR,document_number,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,21,to,PERBI,to,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,22,Row in op. ver.,BW_REFBZ,row_in_op_ver,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,23,Partner FArea,PFKBER,partner_farea,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,24,Partner type,POBART,partner_type,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,25,Object type (OBART),OBART,object_type_obart,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,26,Object type (OBJART_TXT),OBJART_TXT,object_type_objart_txt,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,27,PartnerObjClass,PSCOPE,partnerobjclass,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,28,Prtnr obj.type,POBART_TXT,prtnr_obj_type,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,29,Created on,CPUDT,created_on,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,30,Value date,WSDAT,value_date,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,31,Time created,TIMESTMP,time_created,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,32,Entered at,CPUTM,entered_at,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,33,Dr/Cr indicator,BEKNZ,dr_cr_indicator,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,34,Ledger,LEDNR,ledger,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,35,Plant,WERKS,plant,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,36,COarea currency,KWAER,coarea_currency,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,37,Bus.Transaction,VRGNG,bus_transaction,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,38,Val.in rep.cur.,WRGBTR,val_in_rep_cur,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,39,Ref. Transactn,AWTYP,ref_transactn,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,40,Report currency,RWAER,report_currency,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,41,Doc.Header Text,BLTXT,doc_header_text,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,42,Period,PERIO,period,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,43,Material,MATNR,material,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,44,Partner CoCode,PBUKRS,partner_cocode,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,45,Description,MAT_TXT,description,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,46,Exch. Rate Type,KURST,exch_rate_type,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,47,Offsetting acct,GKONT,offsetting_acct,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,48,Value Type,WRTTP,value_type,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,49,Offset. account name,GKONT_LTXT,offset_account_name,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,50,RefDocType,REFBT,refdoctype,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,51,User Name,USNAM,user_name,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,52,Purchasing Doc.,EBELN,purchasing_doc,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,53,Ref Document No,REFBN,ref_document_no,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,54,Val/COArea Crcy,WKGBTR,val_coarea_crcy,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,55,Functional Area,FKBER,functional_area,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,56,Vbl.Val./COCrcy,WKVBTR,vbl_val_cocrcy,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,57,Var.val./RCurr.,WRVBTR,var_val_rcurr,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,58,Vbl.value/ObjC,WOVBTR,vbl_value_objc,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,59,Vbl.value/TrCur,WTVBTR,vbl_value_trcur,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,60,Version,VERSN,version,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,61,Reversal doc.,STFLG,reversal_doc,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,62,RefCompanyCode,REFBK,refcompanycode,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,63,Reversed,STOKZ,reversed,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,64,RefFiscalYear,REFGJ,reffiscalyear,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,65,Document type,BLART,document_type,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,66,Original BTran.,ORGVG,original_btran,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,67,Referenc Org.Un,AWORG,referenc_org_un,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,68,Posting row (REFBZ),REFBZ,posting_row_refbz,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,69,Debit type,BELTP,debit_type,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,70,FI Posting Item,REFBZ_FI,fi_posting_item,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,71,Rvrsl ref.,AWREF_REV,rvrsl_ref,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,72,Offst.acct type,GKOAR,offst_acct_type,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,73,Rvrsl org.,AWORG_REV,rvrsl_org,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,74,Offset. acct name,GKONT_KTXT,offset_acct_name,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,75,Item,EBELP,item,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,76,PO text,EBTXT,po_text,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,77,Posted UofMeas.,MEINB,posted_uofmeas,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,78,Total quantity,MBGBTR,total_quantity,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,79,Logical System,LOGSYSTEM,logical_system1,logical_system,2,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,80,Logical system,AWSYS,logical_system2,logical_system,2,2
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,81,Business Area,GSBER,business_area,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,82,Origin object,UOBID,origin_object,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,83,Source obj.name,UOB_TXT,source_obj_name,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,84,OrigType,UOBART,origtype,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,85,Source obj.type,UOBART_TXT,source_obj_type,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,86,ParCost.,PRTKO,parcost,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,87,Trading Partner,VBUND,trading_partner,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,88,COEP-KOKRS,KOKRS,coep_kokrs,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,89,COEP-WKFBTR,WKFBTR,coep_wkfbtr,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,90,COEP-PAGBTR,PAGBTR,coep_pagbtr,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,91,COEP-PAFBTR,PAFBTR,coep_pafbtr,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,92,COEP-MEGBTR,MEGBTR,coep_megbtr,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,93,COEP-MEFBTR,MEFBTR,coep_mefbtr,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,94,COEP-MBFBTR,MBFBTR,coep_mbfbtr,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,95,COEP-OBJNR,OBJNR,coep_objnr,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,96,COEP-HRKFT,HRKFT,coep_hrkft,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,97,COEP-PAROB,PAROB,coep_parob,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,98,COEP-PAROB1,PAROB1,coep_parob1,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,99,COEP-USPOB,USPOB,coep_uspob,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,100,COEP-PARGB,PARGB,coep_pargb,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,101,COEP-MEINH,MEINH,coep_meinh,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,102,COEP-MVFLG,MVFLG,coep_mvflg,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,103,COEP-ZLENR,ZLENR,coep_zlenr,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,104,COEP-RBEST,RBEST,coep_rbest,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,105,COEP-ZEKKN,ZEKKN,coep_zekkn,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,106,COEP-ERLKZ,ERLKZ,coep_erlkz,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,107,COEP-PERNR,PERNR,coep_pernr,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,108,COEP-BTRKL,BTRKL,coep_btrkl,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,109,COEP-OBJNR_N1,OBJNR_N1,coep_objnr_n1,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,110,COEP-OBJNR_N2,OBJNR_N2,coep_objnr_n2,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,111,COEP-OBJNR_N3,OBJNR_N3,coep_objnr_n3,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,112,COEP-PAOBJNR,PAOBJNR,coep_paobjnr,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,113,COEP-SCOPE,SCOPE,coep_scope,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,114,COEP-LOGSYSO,LOGSYSO,coep_logsyso,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,115,COEP-PKSTAR,PKSTAR,coep_pkstar,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,116,COEP-LOGSYSP,LOGSYSP,coep_logsysp,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,117,COEP-DABRZ,DABRZ,coep_dabrz,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,118,COEP-BWSTRAT,BWSTRAT,coep_bwstrat,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,119,COEP-OBJNR_HK,OBJNR_HK,coep_objnr_hk,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,120,COEP-QMNUM,QMNUM,coep_qmnum,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,121,COEP-GEBER,GEBER,coep_geber,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,122,COEP-PGEBER,PGEBER,coep_pgeber,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,123,COEP-GRANT_NBR,GRANT_NBR,coep_grant_nbr,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,124,COEP-PGRANT_NBR,PGRANT_NBR,coep_pgrant_nbr,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,125,COEP-SEGMENT,SEGMENT,coep_segment,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,126,COEP-PSEGMENT,PSEGMENT,coep_psegment,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,127,COEP-BUDGET_PD,BUDGET_PD,coep_budget_pd,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,128,COEP-PBUDGET_PD,PBUDGET_PD,coep_pbudget_pd,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,129,COEP-PRODPER,PRODPER,coep_prodper,,1,1
+KSB1_1885_Apr2019-Mar2024.csv / .xlsx,130,COEP-TIP_TRAB,TIP_TRAB,coep_tip_trab,,1,1

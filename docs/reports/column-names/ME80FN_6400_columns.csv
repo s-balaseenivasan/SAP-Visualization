@@ -1,0 +1,646 @@
+list,position,source_heading,sap_technical_name,column_name,repeat_group,repeat_count,occurrence
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,1,Purchasing Document,EBELN,purchasing_document1,purchasing_document,3,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,2,Company Code,BUKRS,company_code1,company_code,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,3,Purch. Doc. Category,BSTYP,purch_doc_category1,purch_doc_category,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,4,Purchasing Doc. Type,BSART,purchasing_doc_type,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,5,Control indicator,BSAKZ,control_indicator,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,6,Deletion Indicator,LOEKZ,deletion_indicator1,deletion_indicator,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,7,Status,STATU,status,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,8,Created on,AEDAT,created_on,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,9,Created by,ERNAM,created_by1,created_by,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,10,Item Number Interval,PINCR,item_number_interval,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,11,Last Item,LPONR,last_item,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,12,Vendor,LIFNR,vendor1,vendor,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,13,Language Key,SPRAS,language_key,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,14,Terms of Payment,ZTERM,terms_of_payment,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,15,Payment in (ZBD1T),ZBD1T,payment_in_zbd1t,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,16,Payment in (ZBD2T),ZBD2T,payment_in_zbd2t,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,17,Payment in (ZBD3T),ZBD3T,payment_in_zbd3t,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,18,Discount Percent 1,ZBD1P,discount_percent_1,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,19,Discount Percent 2,ZBD2P,discount_percent_2,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,20,Purch. Organization,EKORG,purch_organization,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,21,Purchasing Group,EKGRP,purchasing_group,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,22,Currency,WAERS,currency1,currency,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,23,Exchange Rate,WKURS,exchange_rate1,exchange_rate,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,24,Exchange Rate Fixed,KUFIX,exchange_rate_fixed,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,25,Document Date,BEDAT,document_date1,document_date,3,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,26,Validity Per. Start,KDATB,validity_per_start1,validity_per_start,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,27,Validity Period End,KDATE,validity_period_end1,validity_period_end,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,28,Application Close,BWBDT,application_close,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,29,Quotation Deadline,ANGDT,quotation_deadline1,quotation_deadline,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,30,Binding Period,BNDDT,binding_period,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,31,Warr. Date,GWLDT,warr_date,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,32,Bid invitation,AUSNR,bid_invitation,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,33,Quotation,ANGNR,quotation1,quotation,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,34,Quotation Date,IHRAN,quotation_date,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,35,Your Reference,IHREZ,your_reference,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,36,Salesperson,VERKF,salesperson,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,37,Telephone,TELF1,telephone,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,38,Supplying Vendor,LLIEF,supplying_vendor,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,39,Customer,KUNNR,customer,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,40,Outline Agreement,KONNR,outline_agreement1,outline_agreement,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,41,Field Not Used,ABGRU,field_not_used,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,42,Complete Delivery,AUTLF,complete_delivery1,complete_delivery,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,43,GR Message,WEAKT,gr_message,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,44,Supplying Plant,RESWK,supplying_plant,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,45,Receiving vendor,LBLIF,receiving_vendor,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,46,Incoterms,INCO1,incoterms1,incoterms,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,47,Incoterms (Part 2),INCO2,incoterms_part_21,incoterms_part_2,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,48,Target Val. (Header),KTWRT,target_val_header,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,49,Collective Number,SUBMI,collective_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,50,Doc. condition no.,KNUMV,doc_condition_no1,doc_condition_no,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,51,Procedure,KALSM,procedure,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,52,Update group (stats),STAFO,update_group_stats1,update_group_stats,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,53,Invoicing Party,LIFRE,invoicing_party,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,54,Number of foreign trade data,EXNUM,number_of_foreign_trade_data,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,55,Our Reference,UNSEZ,our_reference,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,56,Logical System,LOGSY,logical_system1,logical_system,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,57,Subitem Interval,UPINC,subitem_interval,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,58,Time-dep. conditions,STAKO,time_dep_conditions,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,59,Release group,FRGGR,release_group,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,60,Release Strategy,FRGSX,release_strategy,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,61,Release indicator,FRGKE,release_indicator,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,62,Release status,FRGZU,release_status,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,63,Subject to release,FRGRL,subject_to_release,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,64,Cntry for tax return,LANDS,cntry_for_tax_return,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,65,Rel. documentation,LPHIS,rel_documentation,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,66,Address number,ADRNR,address_number1,address_number,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,67,Country sls.tax no.,STCEG_L,country_sls_tax_no,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,68,VAT Registration No.,STCEG,vat_registration_no,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,69,Reason for Canc.,ABSGR,reason_for_canc,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,70,Document number,ADDNR,document_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,71,Corr. misc. provis.,KORNR,corr_misc_provis,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,72,Incomplete,MEMORY,incomplete,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,73,Purchasing doc. processing state,PROCSTAT,purchasing_doc_processing_state,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,74,Total val. upon release,RLWRT,total_val_upon_release,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,75,Version,REVNO,version,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,76,SCMPROC,SCMPROC,scmproc,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,77,Reason Code,REASON_CODE,reason_code1,reason_code,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,78,Category of Incompleteness,MEMORYTYPE,category_of_incompleteness,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,79,Retention,RETTP,retention,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,80,Retention in Percent,RETPC,retention_in_percent1,retention_in_percent,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,81,Down Payment,DPTYP,down_payment1,down_payment,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,82,Down Payt Percentage,DPPCT,down_payt_percentage1,down_payt_percentage,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,83,Down Payment Amount,DPAMT,down_payment_amount1,down_payment_amount,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,84,Due Date for Down Payment,DPDAT,due_date_for_down_payment1,due_date_for_down_payment,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,85,Process ID No.,MSR_ID,process_id_no,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,86,Part of a Contract Hierarchy,HIERARCHY_EXISTS,part_of_a_contract_hierarchy,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,87,Threshold Value for Exchange Rates,THRESHOLD_EXISTS,threshold_value_for_exchange_rates,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,88,Legal Contract Number,LEGAL_CONTRACT,legal_contract_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,89,Contract Name,DESCRIPTION,contract_name,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,90,Release Date of Contract,RELEASE_DATE,release_date_of_contract,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,91,Shipping type,VSART,shipping_type1,shipping_type,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,92,Handover Location,HANDOVERLOC,handover_location1,handover_location,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,93,Shipping Conditions,SHIPCOND,shipping_conditions,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,94,Incoterms Version,INCOV,incoterms_version,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,95,Incoterms Location 1,INCO2_L,incoterms_location_11,incoterms_location_1,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,96,Incoterms Location 2,INCO3_L,incoterms_location_21,incoterms_location_2,2,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,97,GUID 32,FORCE_ID,guid_32,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,98,Counter,FORCE_CNT,counter,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,99,Relocation ID,RELOC_ID,relocation_id,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,100,Relocation Step ID,RELOC_SEQ_ID,relocation_step_id,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,101,Packaging Level Code,PLC,packaging_level_code,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,102,Supply Management Branch Indicator,SMB,supply_management_branch_indicator,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,103,Evidence Control Code,ECC,evidence_control_code,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,104,Initial Provisioning Project Number,IPP,initial_provisioning_project_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,105,Currency Code,CUR,currency_code,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,106,Economic Conditions,ECO,economic_conditions,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,107,Price Condition,PCO,price_condition,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,108,Delivery Point,DPT,delivery_point,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,109,Type of Price,TOP,type_of_price,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,110,Supplier,SUS,supplier,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,111,Prime Contract Number,PCN,prime_contract_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,112,Customer Tax Registration Number,TRU,customer_tax_registration_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,113,Provisioning Category,PCY,provisioning_category,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,114,Procurement Code,PCD,procurement_code,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,115,Procurement Budget Number,PBN,procurement_budget_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,116,Amendment Number,AMN,amendment_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,117,Diversion Number,DNO,diversion_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,118,S1POSTAT Check,POSTAT,s1postat_check,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,119,Document Category,POHF_TYPE,document_category,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,120,Same Delivery Date,EQ_EINDT,same_delivery_date,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,121,Same Plant,EQ_WERKS,same_plant,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,122,Firm Deal Indicator,FIXPO,firm_deal_indicator,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,123,Take Account of Purch. Group,EKGRP_ALLOW,take_account_of_purch_group,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,124,Take Account of Plnt,WERKS_ALLOW,take_account_of_plnt,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,125,Take Account of Contract,CONTRACT_ALLOW,take_account_of_contract,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,126,Take Account of Item Categ.,PSTYP_ALLOW,take_account_of_item_categ,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,127,Take Account of Fixed-Date Purchases,FIXPO_ALLOW,take_account_of_fixed_date_purchases,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,128,Consider Budget,KEY_ID_ALLOW,consider_budget,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,129,Take Account of Alloc. Table Relevance,AUREL_ALLOW,take_account_of_alloc_table_relevance,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,130,Take Account of Dlvy Period,DELPER_ALLOW,take_account_of_dlvy_period,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,131,Take Account of Delivery Date,EINDT_ALLOW,take_account_of_delivery_date,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,132,OTB Check Level,OTB_LEVEL,otb_check_level,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,133,OTB Condition Type,OTB_COND_TYPE,otb_condition_type,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,134,Budget Number,KEY_ID,budget_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,135,Required Budget,OTB_VALUE,required_budget,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,136,OTB Currency,OTB_CURR,otb_currency,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,137,Reserved Budget,OTB_RES_VALUE,reserved_budget,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,138,Special Release Budget,OTB_SPEC_VALUE,special_release_budget,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,139,OTB Reason Profile for Special Release,SPR_RSN_PROFILE,otb_reason_profile_for_special_release,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,140,Budget Type,BUDG_TYPE,budget_type,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,141,OTB Check Status,OTB_STATUS,otb_check_status,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,142,Reason OTB Status,OTB_REASON,reason_otb_status,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,143,Type of OTB Check,CHECK_TYPE,type_of_otb_check,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,144,OTB-Relevant Contract,CON_OTB_REQ,otb_relevant_contract,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,145,Indicator Level for Contracts,CON_PREBOOK_LEV,indicator_level_for_contracts,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,146,Distrib. Using Target Value or Item Data,CON_DISTR_LEV,distrib_using_target_value_or_item_data,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,147,Conditions confirmation date,FECHCONF_COND,conditions_confirmation_date,,1,1
+ME80FN_6400_Jul2009-Mar2024_headers_EKKO.csv,148,Purchase order confirmation date,FECHCONF_PED,purchase_order_confirmation_date,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,1,Purchasing Document,EBELN,purchasing_document2,purchasing_document,3,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,2,Item (EBELP),EBELP,item_ebelp1,item_ebelp,2,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,3,Deletion Indicator,LOEKZ,deletion_indicator2,deletion_indicator,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,4,RFQ status,STATU,rfq_status,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,5,Last Changed on,AEDAT,last_changed_on,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,6,Short Text,TXZ01,short_text,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,7,Material (MATNR),MATNR,material_matnr1,material_matnr,2,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,8,Material (EMATN),EMATN,material_ematn1,material_ematn,2,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,9,Company Code,BUKRS,company_code2,company_code,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,10,Plant,WERKS,plant1,plant,2,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,11,Storage Location,LGORT,storage_location,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,12,Req. Tracking Number,BEDNR,req_tracking_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,13,Material Group,MATKL,material_group,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,14,Purchasing Info Rec.,INFNR,purchasing_info_rec,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,15,Vendor Material Number,IDNLF,vendor_material_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,16,Target Quantity,KTMNG,target_quantity,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,17,Order Quantity,MENGE,order_quantity,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,18,Order Unit,MEINS,order_unit,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,19,Order Price Unit,BPRME,order_price_unit,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,20,Quantity Conversion (BPUMZ),BPUMZ,quantity_conversion_bpumz,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,21,Quantity Conversion (BPUMN),BPUMN,quantity_conversion_bpumn,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,22,Equal To,UMREZ,equal_to,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,23,Denominator,UMREN,denominator,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,24,Net Order Price,NETPR,net_order_price,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,25,Price Unit,PEINH,price_unit,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,26,Net Order Value,NETWR,net_order_value1,net_order_value,2,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,27,Gross order value,BRTWR,gross_order_value,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,28,Quotation Deadline,AGDAT,quotation_deadline2,quotation_deadline,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,29,GR Processing Time,WEBAZ,gr_processing_time,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,30,Tax code,MWSKZ,tax_code1,tax_code,2,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,31,Settlement Group 1,BONUS,settlement_group_1,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,32,Stock Type,INSMK,stock_type,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,33,Info Record Update,SPINF,info_record_update,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,34,Print Price,PRSDR,print_price,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,35,Estimated Price,SCHPR,estimated_price,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,36,No. Rem./Expediters,MAHNZ,no_rem_expediters,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,37,1st Reminder/Exped.,MAHN1,1st_reminder_exped,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,38,2nd Reminder/Exped.,MAHN2,2nd_reminder_exped,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,39,3rd Reminder/Exped.,MAHN3,3rd_reminder_exped,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,40,Overdeliv. Tolerance,UEBTO,overdeliv_tolerance,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,41,Unltd Overdelivery,UEBTK,unltd_overdelivery,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,42,Underdel. Tolerance,UNTTO,underdel_tolerance,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,43,Valuation Type,BWTAR,valuation_type1,valuation_type,2,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,44,Valuation Category,BWTTY,valuation_category,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,45,Rejection Indicator,ABSKZ,rejection_indicator,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,46,Quotation Comment,AGMEM,quotation_comment,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,47,Delivery Completed,ELIKZ,delivery_completed1,delivery_completed,2,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,48,Final Invoice,EREKZ,final_invoice,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,49,Item Category,PSTYP,item_category,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,50,Acct Assignment Cat.,KNTTP,acct_assignment_cat,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,51,Consumption,KZVBR,consumption,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,52,Distribut. indicator,VRTKZ,distribut_indicator,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,53,Partial Invoice,TWRKZ,partial_invoice,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,54,Goods Receipt,WEPOS,goods_receipt,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,55,GR non-valuated,WEUNB,gr_non_valuated,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,56,Invoice Receipt,REPOS,invoice_receipt,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,57,GR-Based Inv. Verif.,WEBRE,gr_based_inv_verif,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,58,Acknowledgment Reqd,KZABS,acknowledgment_reqd,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,59,Order Acknowledgment,LABNR,order_acknowledgment,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,60,Outline Agreement,KONNR,outline_agreement2,outline_agreement,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,61,Principal Agmt Item,KTPNR,principal_agmt_item,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,62,Reconciliation Date,ABDAT,reconciliation_date,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,63,Agr. Cumulative Qty,ABFTZ,agr_cumulative_qty,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,64,Firm Zone,ETFZ1,firm_zone,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,65,Trade-Off Zone,ETFZ2,trade_off_zone,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,66,Binding on MRP,KZSTU,binding_on_mrp,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,67,Exclusion Indicator,NOTKZ,exclusion_indicator,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,68,Base Unit of Measure (LMEIN),LMEIN,base_unit_of_measure_lmein,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,69,Shipping Instr.,EVERS,shipping_instr,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,70,OA Target Value,ZWERT,oa_target_value,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,71,Non-deductible,NAVNW,non_deductible,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,72,Stand.rel.order.qty.,ABMNG,stand_rel_order_qty,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,73,Price Date,PRDAT,price_date,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,74,Purch. Doc. Category,BSTYP,purch_doc_category2,purch_doc_category,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,75,Effective value,EFFWR,effective_value,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,76,Affects commitments,XOBLR,affects_commitments,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,77,Customer (KUNNR),KUNNR,customer_kunnr,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,78,Address (ADRNR),ADRNR,address_adrnr,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,79,Condition Group,EKKOL,condition_group,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,80,No Cash Discount,SKTOF,no_cash_discount,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,81,Update group (stats),STAFO,update_group_stats2,update_group_stats,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,82,Planned Deliv. Time,PLIFZ,planned_deliv_time,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,83,Net Weight,NTGEW,net_weight,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,84,Unit of Weight,GEWEI,unit_of_weight,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,85,Tax Jurisdiction,TXJCD,tax_jurisdiction,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,86,Print-relevant,ETDRK,print_relevant,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,87,Special Stock,SOBKZ,special_stock1,special_stock,2,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,88,Settlement res. no.,ARSNR,settlement_res_no,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,89,Item settlem.reser.,ARSPS,item_settlem_reser,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,90,Not changeable,INSNC,not_changeable,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,91,QM Control Key,SSQSS,qm_control_key,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,92,Certificate type,ZGTYP,certificate_type,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,93,EAN/UPC,EAN11,ean_upc,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,94,Confirmation Control,BSTAE,confirmation_control,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,95,Revision Level,REVLV,revision_level,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,96,Fund,GEBER,fund,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,97,Funds Center,FISTL,funds_center,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,98,Commitment Item,FIPOS,commitment_item,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,99,Bus.area reported to partner,KO_GSBER,bus_area_reported_to_partner,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,100,Partner's assumed bus.area,KO_PARGB,partner_s_assumed_bus_area,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,101,Profit Center,KO_PRCTR,profit_center,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,102,Partner Profit Ctr,KO_PPRCTR,partner_profit_ctr,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,103,Pricing Date Control,MEPRF,pricing_date_control,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,104,Gross Weight,BRGEW,gross_weight,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,105,Volume,VOLUM,volume,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,106,Volume unit,VOLEH,volume_unit,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,107,Incoterms,INCO1,incoterms2,incoterms,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,108,Incoterms (Part 2),INCO2,incoterms_part_22,incoterms_part_2,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,109,Advance procurement,VORAB,advance_procurement,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,110,Prior Vendor,KOLIF,prior_vendor,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,111,Vendor Subrange,LTSNR,vendor_subrange,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,112,Package number,PACKNO,package_number1,package_number,2,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,113,Invoicing plan no.,FPLNR,invoicing_plan_no,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,114,Net order value,GNETWR,net_order_value2,net_order_value,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,115,Statistical,STAPO,statistical,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,116,Higher-Level Item,UEBPO,higher_level_item,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,117,Latest GR Date,LEWED,latest_gr_date,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,118,Vendor,EMLIF,vendor2,vendor,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,119,SC vendor,LBLKZ,sc_vendor,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,120,Cross-plant CM,SATNR,cross_plant_cm,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,121,Material Category,ATTYP,material_category,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,122,Shipping type,VSART,shipping_type2,shipping_type,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,123,Handover Location,HANDOVERLOC,handover_location2,handover_location,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,124,Kanban Indicator,KANBA,kanban_indicator,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,125,Address (ADRN2),ADRN2,address_adrn2,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,126,Internal object no.,CUOBJ,internal_object_no,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,127,Eval. receipt sett.,XERSY,eval_receipt_sett,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,128,GR-B.Settlement from,EILDT,gr_b_settlement_from,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,129,Date of Last Transmitted Change,DRDAT,date_of_last_transmitted_change,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,130,Time of Transmission,DRUHR,time_of_transmission,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,131,Next Transmission Number,DRUNR,next_transmission_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,132,Promotion,AKTNR,promotion,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,133,Allocation Table,ABELN,allocation_table,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,134,Item (ABELP),ABELP,item_abelp,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,135,Points,ANZPU,points,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,136,Points unit,PUNEI,points_unit,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,137,Season,SAISO,season,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,138,Season Year,SAISJ,season_year,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,139,Settlement Group 2,EBON2,settlement_group_2,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,140,Settlement Group 3,EBON3,settlement_group_3,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,141,Subseq. Settlement,EBONF,subseq_settlement,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,142,Mat. ledger active,MLMAA,mat_ledger_active,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,143,Min. Rem. Shelf Life,MHDRZ,min_rem_shelf_life,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,144,RFQ,ANFNR,rfq,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,145,Item (ANFPS),ANFPS,item_anfps,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,146,Origin of configuratn,KZKFG,origin_of_configuratn,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,147,Quota arr. usage,USEQU,quota_arr_usage,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,148,Spec. Ind. Stock Tfr,UMSOK,spec_ind_stock_tfr,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,149,Purchase Requisition,BANFN,purchase_requisition,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,150,Item of Requisition,BNFPO,item_of_requisition,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,151,Material Type,MTART,material_type,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,152,Subitem Category,UPTYP,subitem_category,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,153,Sub-items,UPVOR,sub_items,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,154,Subtotal 1,KZWI1,subtotal_1,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,155,Subtotal 2,KZWI2,subtotal_2,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,156,Subtotal 3,KZWI3,subtotal_3,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,157,Subtotal 4,KZWI4,subtotal_4,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,158,Subtotal 5,KZWI5,subtotal_5,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,159,Subtotal 6,KZWI6,subtotal_6,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,160,Processing key,SIKGR,processing_key,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,161,Maximum CMG Quantity,MFZHI,maximum_cmg_quantity,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,162,Maximum Cum. PGQ,FFZHI,maximum_cum_pgq,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,163,Returns Item,RETPO,returns_item,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,164,Alloc.-Tab.-Relevant,AUREL,alloc_tab_relevant,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,165,Reason for Ordering,BSGRU,reason_for_ordering,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,166,Del. Type f. Returns,LFRET,del_type_f_returns,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,167,Material freight grp,MFRGR,material_freight_grp,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,168,Qual.f.FreeGoodsDis.,NRFHG,qual_f_freegoodsdis,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,169,NCM Code,J_1BNBM,ncm_code,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,170,Material usage,J_1BMATUSE,material_usage,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,171,Material origin,J_1BMATORG,material_origin,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,172,Produced in-house,J_1BOWNPRO,produced_in_house,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,173,Mat. CFOP category,J_1BINDUST,mat_cfop_category,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,174,Release Creation Profile,ABUEB,release_creation_profile,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,175,Next Forecast Delivery Schedule Transm.,NLABD,next_forecast_delivery_schedule_transm,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,176,Next JIT Delivery Schedule Transmission,NFABD,next_jit_delivery_schedule_transmission,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,177,Spec. Stk Valuation,KZBWS,spec_stk_valuation,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,178,Rebate basis,BONBA,rebate_basis,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,179,JIT Sched. Indicator,FABKZ,jit_sched_indicator,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,180,Inflation Index,J_1AINDXP,inflation_index,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,181,Inflation index date,J_1AIDATEP,inflation_index_date,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,182,Mfr Part Profile,MPROF,mfr_part_profile,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,183,Final Delivery,EGLKZ,final_delivery,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,184,Partial Deliv./Item,KZTLF,partial_deliv_item,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,185,Units of meas. usage,KZFME,units_of_meas_usage,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,186,Rounding Profile,RDPRF,rounding_profile,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,187,Standard Variant,TECHS,standard_variant,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,188,Configuration changed,CHG_SRV,configuration_changed,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,189,No invoice for this item although not fr,CHG_FPLNR,no_invoice_for_this_item_although_not_fr,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,190,Manufacturer Part No.,MFRPN,manufacturer_part_no,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,191,Manufacturer,MFRNR,manufacturer,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,192,Ext. manufacturer,EMNFR,ext_manufacturer,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,193,Shipping block,NOVET,shipping_block,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,194,Requisitioner,AFNAM,requisitioner,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,195,Rec. loc. time zone,TZONRC,rec_loc_time_zone,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,196,Period Ind. for SLED,IPRKZ,period_ind_for_sled,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,197,Service-Based Invoice Verification,LEBRE,service_based_invoice_verification,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,198,MRP Area,BERID,mrp_area,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,199,Conditions for item although no invoice,XCONDITIONS,conditions_for_item_although_no_invoice,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,200,External Planning,APOMS,external_planning,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,201,Stock transfer cat.,CCOMP,stock_transfer_cat,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,202,Grant,GRANT_NBR,grant,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,203,Functional Area,FKBER,functional_area,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,204,Status of purchasing doc. item,STATUS,status_of_purchasing_doc_item,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,205,Issuing Storage Loc.,RESLO,issuing_storage_loc,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,206,Earmarked Funds,KBLNR,earmarked_funds,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,207,Document item,KBLPOS,document_item,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,208,Origin Acceptance,WEORA,origin_acceptance1,origin_acceptance,2,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,209,Service-Based Commitment,SRV_BAS_COM,service_based_commitment,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,210,Requirement Urgency,PRIO_URG,requirement_urgency,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,211,Requirement Priority,PRIO_REQ,requirement_priority,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,212,Receiving point,EMPST,receiving_point,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,213,Differential Invoicing,DIFF_INVOICE,differential_invoicing,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,214,Risk Relevancy,TRMRISK_RELEVANT,risk_relevancy,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,215,Reason for rejection,SPE_ABGRU,reason_for_rejection,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,216,CRM Sales Order Number for TPOP Process,SPE_CRM_SO,crm_sales_order_number_for_tpop_process,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,217,CRM Sales Order Item Number in TPOP Proc,SPE_CRM_SO_ITEM,crm_sales_order_item_number_in_tpop_proc,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,218,CRM Ref  Order Number for TPOP Process,SPE_CRM_REF_SO,crm_ref_order_number_for_tpop_process,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,219,CRM Reference  Item Number in TPOP Proc,SPE_CRM_REF_ITEM,crm_reference_item_number_in_tpop_proc,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,220,Billing Relevance CRM,SPE_CRM_FKREL,billing_relevance_crm,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,221,Last Changer's System Type,SPE_CHNG_SYS,last_changer_s_system_type,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,222,Source Stor. Loc. Stock Type,SPE_INSMK_SRC,source_stor_loc_stock_type,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,223,Control Type,SPE_CQ_CTRLTYPE,control_type,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,224,No Transmission of CQs in SA Release,SPE_CQ_NOCQ,no_transmission_of_cqs_in_sa_release,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,225,Reason Code,REASON_CODE,reason_code2,reason_code,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,226,Cumulative GRs from Redirected POs,CQU_SAR,cumulative_grs_from_redirected_pos,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,227,No.serial numbers,ANZSN,no_serial_numbers,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,228,EWM Delivery Based Tolerance Check,SPE_EWM_DTC,ewm_delivery_based_tolerance_check,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,229,Configurable Item Number,EXLIN,configurable_item_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,230,External Sort Number,EXSNR,external_sort_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,231,Ext.Hierarchy Category,EHTYP,ext_hierarchy_category,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,232,Retention in Percent,RETPC,retention_in_percent2,retention_in_percent,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,233,Down Payment,DPTYP,down_payment2,down_payment,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,234,Down Payt Percentage,DPPCT,down_payt_percentage2,down_payt_percentage,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,235,Down Payment Amount,DPAMT,down_payment_amount2,down_payment_amount,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,236,Due Date for Down Payment,DPDAT,due_date_for_down_payment2,due_date_for_down_payment,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,237,Enh. Store Return,FLS_RSTO,enh_store_return,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,238,Document Number of External Document,EXT_RFX_NUMBER,document_number_of_external_document,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,239,Item Number of External Document,EXT_RFX_ITEM,item_number_of_external_document,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,240,Logical System,EXT_RFX_SYSTEM,logical_system2,logical_system,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,241,Central Contract,SRM_CONTRACT_ID,central_contract,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,242,Central Contract Item,SRM_CONTRACT_ITM,central_contract_item,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,243,Blocking Reason - ID,BLK_REASON_ID,blocking_reason_id,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,244,Blocking Reason - Text,BLK_REASON_TXT,blocking_reason_text,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,245,Real-Time Cons.Post.,ITCONS,real_time_cons_post,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,246,Fixed Date and Qty,FIXMG,fixed_date_and_qty,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,247,GI-based goods rcpt,WABWE,gi_based_goods_rcpt,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,248,Complete Delivery,CMPL_DLV_ITM,complete_delivery2,complete_delivery,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,249,Incoterms Location 1,INCO2_L,incoterms_location_12,incoterms_location_1,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,250,Incoterms Location 2,INCO3_L,incoterms_location_22,incoterms_location_2,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,251,Tax Code Automatically Determined,TC_AUT_DET,tax_code_automatically_determined,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,252,Manual Tax Code Reason,MANUAL_TC_REASON,manual_tax_code_reason,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,253,Tax Incentive Type,FISCAL_INCENTIVE,tax_incentive_type,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,254,Tax Subject to Substituição Tributária,TAX_SUBJECT_ST,tax_subject_to_substitui_o_tribut_ria,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,255,Incentive ID,FISCAL_INCENTIVE_ID,incentive_id,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,256,Jurisdiction Code of the Point of Origin,SF_TXJCD,jurisdiction_code_of_the_point_of_origin,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,257,Item Generated,/BEV1/NEGEN_ITEM,item_generated,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,258,Dependent Items Free,/BEV1/NEDEPFREE,dependent_items_free,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,259,Structure Category,/BEV1/NESTRUCCAT,structure_category,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,260,Advice Code,ADVCODE,advice_code,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,261,Budget Period,BUDGET_PD,budget_period,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,262,Acceptance Period,EXCPE,acceptance_period,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,263,US Government Fields,FMFGUS_KEY,us_government_fields,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,264,IUID-Relevant,IUID_RELEVANT,iuid_relevant,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,265,Max Retail Price  Relevance,MRPIND,max_retail_price_relevance,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,266,Stock Segment,SGT_SCAT,stock_segment1,stock_segment,2,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,267,Requirement Segment,SGT_RCAT,requirement_segment,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,268,Material Status (ZZESTADO),ZZESTADO,material_status_zzestado,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,269,SAP Version (ZZVERSION),ZZVERSION,sap_version_zzversion,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,270,Manual / No manual (ZZMANUAL),ZZMANUAL,manual_no_manual_zzmanual,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,271,Project definition (ZZPROYECTO),ZZPROYECTO,project_definition_zzproyecto,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,272,Printout required (ZZIND_PLANO1),ZZIND_PLANO1,printout_required_zzind_plano1,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,273,Código del plano (ZZPLANO1),ZZPLANO1,c_digo_del_plano_zzplano1,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,274,Versión de plano (ZZVERPLANO1),ZZVERPLANO1,versi_n_de_plano_zzverplano1,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,275,Printout required (ZZIND_PLANO2),ZZIND_PLANO2,printout_required_zzind_plano2,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,276,Código del plano (ZZPLANO2),ZZPLANO2,c_digo_del_plano_zzplano2,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,277,Versión de plano (ZZVERPLANO2),ZZVERPLANO2,versi_n_de_plano_zzverplano2,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,278,Printout required (ZZIND_ESPEC1),ZZIND_ESPEC1,printout_required_zzind_espec1,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,279,Especificación (ZZESPECIFICA1),ZZESPECIFICA1,especificaci_n_zzespecifica1,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,280,Specification Version (ZZVERSESP1),ZZVERSESP1,specification_version_zzversesp1,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,281,Printout required (ZZIND_ESPEC2),ZZIND_ESPEC2,printout_required_zzind_espec2,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,282,Especificación (ZZESPECIFICA2),ZZESPECIFICA2,especificaci_n_zzespecifica2,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,283,Specification Version (ZZVERSESP2),ZZVERSESP2,specification_version_zzversesp2,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,284,Printout required (ZZIND_ESPEC3),ZZIND_ESPEC3,printout_required_zzind_espec3,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,285,Especificación (ZZESPECIFICA3),ZZESPECIFICA3,especificaci_n_zzespecifica3,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,286,Specification Version (ZZVERSESP3),ZZVERSESP3,specification_version_zzversesp3,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,287,Printout required (ZZIND_ESPEC4),ZZIND_ESPEC4,printout_required_zzind_espec4,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,288,Especificación (ZZESPECIFICA4),ZZESPECIFICA4,especificaci_n_zzespecifica4,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,289,Specification Version (ZZVERSESP4),ZZVERSESP4,specification_version_zzversesp4,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,290,Printout required (ZZIND_ESPEC5),ZZIND_ESPEC5,printout_required_zzind_espec5,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,291,Especificación (ZZESPECIFICA5),ZZESPECIFICA5,especificaci_n_zzespecifica5,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,292,Specification Version (ZZVERSESP5),ZZVERSESP5,specification_version_zzversesp5,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,293,Printout required (ZZIND_ESPEC6),ZZIND_ESPEC6,printout_required_zzind_espec6,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,294,Especificación (ZZESPECIFICA6),ZZESPECIFICA6,especificaci_n_zzespecifica6,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,295,Specification Version (ZZVERSESP6),ZZVERSESP6,specification_version_zzversesp6,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,296,Printout required (ZZIND_ESPEC7),ZZIND_ESPEC7,printout_required_zzind_espec7,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,297,Especificación (ZZESPECIFICA7),ZZESPECIFICA7,especificaci_n_zzespecifica7,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,298,Specification Version (ZZVERSESP7),ZZVERSESP7,specification_version_zzversesp7,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,299,Printout required (ZZIND_ESPEC8),ZZIND_ESPEC8,printout_required_zzind_espec8,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,300,Especificación (ZZESPECIFICA8),ZZESPECIFICA8,especificaci_n_zzespecifica8,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,301,Specification Version (ZZVERSESP8),ZZVERSESP8,specification_version_zzversesp8,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,302,Printout required (ZZIND_ESPEC9),ZZIND_ESPEC9,printout_required_zzind_espec9,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,303,Especificación (ZZESPECIFICA9),ZZESPECIFICA9,especificaci_n_zzespecifica9,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,304,Specification Version (ZZVERSESP9),ZZVERSESP9,specification_version_zzversesp9,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,305,Printout required (ZZIND_ESPEC10),ZZIND_ESPEC10,printout_required_zzind_espec10,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,306,Especificación (ZZESPECIFICA10),ZZESPECIFICA10,especificaci_n_zzespecifica10,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,307,Specification Version (ZZVERSESP10),ZZVERSESP10,specification_version_zzversesp10,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,308,Fecha de modificación de la versión (ZZFECHA),ZZFECHA,fecha_de_modificaci_n_de_la_versi_n_zzfecha,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,309,Hora de modificación de la versión (ZZHORA),ZZHORA,hora_de_modificaci_n_de_la_versi_n_zzhora,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,310,Usuario que modifica la versión (ZZUSUARIO),ZZUSUARIO,usuario_que_modifica_la_versi_n_zzusuario,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,311,Material Status (ESTADO),ESTADO,material_status_estado,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,312,SAP Version (VERSION),VERSION,sap_version_version,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,313,Manual / No manual (MANUAL),MANUAL,manual_no_manual_manual,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,314,Project definition (PROYECTO),PROYECTO,project_definition_proyecto,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,315,Printout required (IND_PLANO1),IND_PLANO1,printout_required_ind_plano1,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,316,Código del plano (PLANO1),PLANO1,c_digo_del_plano_plano1,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,317,Versión de plano (VERPLANO1),VERPLANO1,versi_n_de_plano_verplano1,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,318,Printout required (IND_PLANO2),IND_PLANO2,printout_required_ind_plano2,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,319,Código del plano (PLANO2),PLANO2,c_digo_del_plano_plano2,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,320,Versión de plano (VERPLANO2),VERPLANO2,versi_n_de_plano_verplano2,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,321,Printout required (IND_ESPECIFICA1),IND_ESPECIFICA1,printout_required_ind_especifica1,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,322,Especificación (ESPECIFICA1),ESPECIFICA1,especificaci_n_especifica1,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,323,Specification Version (VERSESP1),VERSESP1,specification_version_versesp1,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,324,Printout required (IND_ESPECIFICA2),IND_ESPECIFICA2,printout_required_ind_especifica2,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,325,Especificación (ESPECIFICA2),ESPECIFICA2,especificaci_n_especifica2,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,326,Specification Version (VERSESP2),VERSESP2,specification_version_versesp2,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,327,Printout required (IND_ESPECIFICA3),IND_ESPECIFICA3,printout_required_ind_especifica3,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,328,Especificación (ESPECIFICA3),ESPECIFICA3,especificaci_n_especifica3,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,329,Specification Version (VERSESP3),VERSESP3,specification_version_versesp3,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,330,Printout required (IND_ESPECIFICA4),IND_ESPECIFICA4,printout_required_ind_especifica4,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,331,Especificación (ESPECIFICA4),ESPECIFICA4,especificaci_n_especifica4,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,332,Specification Version (VERSESP4),VERSESP4,specification_version_versesp4,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,333,Printout required (IND_ESPECIFICA5),IND_ESPECIFICA5,printout_required_ind_especifica5,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,334,Especificación (ESPECIFICA5),ESPECIFICA5,especificaci_n_especifica5,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,335,Specification Version (VERSESP5),VERSESP5,specification_version_versesp5,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,336,Printout required (IND_ESPECIFICA6),IND_ESPECIFICA6,printout_required_ind_especifica6,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,337,Especificación (ESPECIFICA6),ESPECIFICA6,especificaci_n_especifica6,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,338,Specification Version (VERSESP6),VERSESP6,specification_version_versesp6,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,339,Printout required (IND_ESPECIFICA7),IND_ESPECIFICA7,printout_required_ind_especifica7,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,340,Especificación (ESPECIFICA7),ESPECIFICA7,especificaci_n_especifica7,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,341,Specification Version (VERSESP7),VERSESP7,specification_version_versesp7,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,342,Printout required (IND_ESPECIFICA8),IND_ESPECIFICA8,printout_required_ind_especifica8,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,343,Especificación (ESPECIFICA8),ESPECIFICA8,especificaci_n_especifica8,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,344,Specification Version (VERSESP8),VERSESP8,specification_version_versesp8,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,345,Printout required (IND_ESPECIFICA9),IND_ESPECIFICA9,printout_required_ind_especifica9,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,346,Especificación (ESPECIFICA9),ESPECIFICA9,especificaci_n_especifica9,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,347,Specification Version (VERSESP9),VERSESP9,specification_version_versesp9,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,348,Printout required (IND_ESPECIFICA10),IND_ESPECIFICA10,printout_required_ind_especifica10,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,349,Especificación (ESPECIFICA10),ESPECIFICA10,especificaci_n_especifica10,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,350,Specification Version (VERSESP10),VERSESP10,specification_version_versesp10,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,351,Fecha de modificación de la versión (FECHA),FECHA,fecha_de_modificaci_n_de_la_versi_n_fecha,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,352,Hora de modificación de la versión (HORA),HORA,hora_de_modificaci_n_de_la_versi_n_hora,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,353,Usuario que modifica la versión (USUARIO),USUARIO,usuario_que_modifica_la_versi_n_usuario,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,354,Project Definition,ZZPARQUE,project_definition,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,355,Storage Bin,ZZLGPLA,storage_bin,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,356,Order,ZZAUFNR,order,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,357,Request reason,ZZMOT_PET,request_reason,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,358,Notification,ZZQMNUM,notification,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,359,Special proc. indicator,ZZSDABW,special_proc_indicator,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,360,Class,ZZKLASSE_D,class,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,361,Machine Type,ZZTIPO_MAQUINA,machine_type,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,362,Height,ZZALTURA_MAT,height,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,363,Section Position,ZZPOS_TRAMO,section_position,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,364,Origin & Destination ID (ZZORIGEN),ZZORIGEN,origin_destination_id_zzorigen,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,365,Origin & Destination ID (ZZDESTINO),ZZDESTINO,origin_destination_id_zzdestino,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,366,Submission number,ZZEMISION,submission_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,367,Submission status,ZZESTADO_EMISION,submission_status,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,368,SAP Version (ZZVERS_MAT_EMI),ZZVERS_MAT_EMI,sap_version_zzvers_mat_emi,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,369,Manual / No manual (ZZEMI_MANUAL),ZZEMI_MANUAL,manual_no_manual_zzemi_manual,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,370,ZZFECHA_MOD_EMI,ZZFECHA_MOD_EMI,zzfecha_mod_emi,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,371,ZZHORA_MOD_EMI,ZZHORA_MOD_EMI,zzhora_mod_emi,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,372,ZZUSUARIO_EMI,ZZUSUARIO_EMI,zzusuario_emi,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,373,Validity Per. Start,ZZFEC_INI_POS,validity_per_start2,validity_per_start,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,374,Validity Period End,ZZFEC_FIN_POS,validity_period_end2,validity_period_end,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,375,Budget Requisition,ZZBANFN,budget_requisition,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,376,Item of Budg.Req,ZZBNFPO,item_of_budg_req,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,377,ZZUNIDAD_DIST,ZZUNIDAD_DIST,zzunidad_dist,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,378,Non-updatable price through massive upd.,ZZNOACT_PRECIO,non_updatable_price_through_massive_upd,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,379,Industry Std Desc.,ZZNORMT,industry_std_desc,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,380,Receiver EMail,ZZMAIL,receiver_email,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,381,Observations,ZZOBSERV_EMISION,observations,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,382,ZZFL_NO_LOTE,ZZFL_NO_LOTE,zzfl_no_lote,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,383,Purchasing Reference Site,REFSITE,purchasing_reference_site,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,384,Global Item Number,/SAPMP/GPOSE,global_item_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,385,Quotation Item Number,ANGPN,quotation_item_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,386,Model ID code,ADMOI,model_id_code,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,387,Order priority,ADPRI,order_priority,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,388,Delivery Priority,LPRIO,delivery_priority,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,389,Aircraft registration number,ADACN,aircraft_registration_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,390,Sales Document Item,AFPNR,sales_document_item,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,391,Confirmation type,BSARK,confirmation_type,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,392,Document Date,AUDAT,document_date2,document_date,3,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,393,Quotation,ANGNR,quotation2,quotation,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,394,S1PNSTAT message,PNSTAT,s1pnstat_message,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,395,DoNotSubstitute,ADDNS,donotsubstitute,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,396,Subcontracting type,SERRU,subcontracting_type,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,397,Serial no. profile,SERNP,serial_no_profile,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,398,Special stock,DISUB_SOBKZ,special_stock2,special_stock,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,399,WBS Element,DISUB_PSPNR,wbs_element,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,400,Customer (DISUB_KUNNR),DISUB_KUNNR,customer_disub_kunnr,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,401,Sales Document,DISUB_VBELN,sales_document,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,402,Item (SD),DISUB_POSNR,item_sd,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,403,Owner of stock,DISUB_OWNER,owner_of_stock,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,404,Activate Stop,STPAC,activate_stop,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,405,(Auto) Unloading Point (LGBZO),LGBZO,auto_unloading_point_lgbzo,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,406,(Auto) Unloading Point (LGBZO_B),LGBZO_B,auto_unloading_point_lgbzo_b,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,407,Address number,ADDRNUM,address_number2,address_number,2,2
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,408,Sequence Number,CONSNUM,sequence_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,409,Info at Registration,BORGR_MISS,info_at_registration,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,410,Reference Item,REF_ITEM,reference_item,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,411,Origin Profile,SOURCE_ID,origin_profile,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,412,Key in Source System,SOURCE_KEY,key_in_source_system,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,413,Put-Back Indicator,PUT_BACK,put_back_indicator,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,414,Order List Item Number,POL_ID,order_list_item_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,415,Consignment Preferred?,CONS_ORDER,consignment_preferred,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,416,Aerogeneradores equivalentes,AERO_EQUI,aerogeneradores_equivalentes,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,417,Distance,ZZDISTANCIA,distance,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,418,Quantity,ZZCANTIDAD,quantity,,1,1
+ME80FN_6400_Jul2009-Mar2024_items_EKPO_<year>.csv,419,Base Unit of Measure (ZZUNIDAD),ZZUNIDAD,base_unit_of_measure_zzunidad,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,1,Purchasing Document,EBELN,purchasing_document3,purchasing_document,3,3
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,2,Item (EBELP),EBELP,item_ebelp2,item_ebelp,2,2
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,3,Seq. No. of Account Assgt,ZEKKN,seq_no_of_account_assgt,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,4,Trans./event type,VGABE,trans_event_type,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,5,Material Doc. Year,GJAHR,material_doc_year,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,6,Material Document,BELNR,material_document,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,7,Material Doc.Item,BUZEI,material_doc_item,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,8,PO History Category,BEWTP,po_history_category,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,9,Movement Type,BWART,movement_type,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,10,Posting Date,BUDAT,posting_date,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,11,Quantity (MENGE),MENGE,quantity_menge,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,12,Quantity in OPUn (BPMNG),BPMNG,quantity_in_opun_bpmng,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,13,Amount in LC (DMBTR),DMBTR,amount_in_lc_dmbtr,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,14,Amount (WRBTR),WRBTR,amount_wrbtr,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,15,Currency,WAERS,currency2,currency,2,2
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,16,GR/IR clearing value in local currency (AREWR),AREWR,gr_ir_clearing_value_in_local_currency_arewr,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,17,GR Blck.Stock in OUn,WESBS,gr_blck_stock_in_oun,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,18,GR blocked stck.OPUn,BPWES,gr_blocked_stck_opun,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,19,Debit/Credit Ind.,SHKZG,debit_credit_ind,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,20,Valuation Type,BWTAR,valuation_type2,valuation_type,2,2
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,21,Delivery Completed,ELIKZ,delivery_completed2,delivery_completed,2,2
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,22,Reference,XBLNR,reference,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,23,Fisc. Year Ref. Doc.,LFGJA,fisc_year_ref_doc,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,24,Reference Document,LFBNR,reference_document,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,25,Reference Doc. Item,LFPOS,reference_doc_item,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,26,Reason for Movement,GRUND,reason_for_movement,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,27,Entry Date,CPUDT,entry_date,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,28,Time of Entry,CPUTM,time_of_entry,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,29,Invoice Value,REEWR,invoice_value,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,30,Compliance with Shipping Instr.,EVERE,compliance_with_shipping_instr,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,31,Invoice Value in FC,REFWR,invoice_value_in_fc,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,32,Material (MATNR),MATNR,material_matnr2,material_matnr,2,2
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,33,Plant,WERKS,plant2,plant,2,2
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,34,RevGR despite IR,XWSBR,revgr_despite_ir,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,35,Sequential Number,ETENS,sequential_number,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,36,Doc. condition no.,KNUMV,doc_condition_no2,doc_condition_no,2,2
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,37,Tax code,MWSKZ,tax_code2,tax_code,2,2
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,38,Del. Note Quantity,LSMNG,del_note_quantity,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,39,Delivery Note Unit,LSMEH,delivery_note_unit,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,40,Material (EMATN),EMATN,material_ematn2,material_ematn,2,2
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,41,GR/IR clearing value in FC (AREWW),AREWW,gr_ir_clearing_value_in_fc_areww,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,42,Local currency,HSWAE,local_currency,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,43,Quantity (BAMNG),BAMNG,quantity_bamng,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,44,Batch,CHARG,batch,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,45,Document Date,BLDAT,document_date3,document_date,3,3
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,46,Calcn of value open,XWOFF,calcn_of_value_open,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,47,Unplanned Acct Assgmt: Inv. Verification,XUNPL,unplanned_acct_assgmt_inv_verification,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,48,Created by,ERNAM,created_by2,created_by,2,2
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,49,Service,SRVPOS,service,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,50,Package Number,PACKNO,package_number2,package_number,2,2
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,51,Service line,INTROW,service_line,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,52,Seq. No. of PO Acc. Assignment,BEKKN,seq_no_of_po_acc_assignment,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,53,SRV Returns Indicator,LEMIN,srv_returns_indicator,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,54,GR/IR clearing value in FC (AREWB),AREWB,gr_ir_clearing_value_in_fc_arewb,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,55,FC invoice amount,REWRB,fc_invoice_amount,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,56,SAP Release,SAPRL,sap_release,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,57,Quantity (MENGE_POP),MENGE_POP,quantity_menge_pop,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,58,Quantity in OPUn (BPMNG_POP),BPMNG_POP,quantity_in_opun_bpmng_pop,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,59,Amount in LC (DMBTR_POP),DMBTR_POP,amount_in_lc_dmbtr_pop,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,60,Amount (WRBTR_POP),WRBTR_POP,amount_wrbtr_pop,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,61,Val. GR Blocked Stock in OUn,WESBB,val_gr_blocked_stock_in_oun,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,62,Valuated GR Blocked Stock in OPUn,BPWEB,valuated_gr_blocked_stock_in_opun,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,63,Origin Acceptance,WEORA,origin_acceptance2,origin_acceptance,2,2
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,64,GR/IR clearing value in local currency (AREWR_POP),AREWR_POP,gr_ir_clearing_value_in_local_currency_arewr_pop,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,65,Exch. Rate Diff. Amt,KUDIF,exch_rate_diff_amt,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,66,Retention in Document Currency,RETAMT_FC,retention_in_document_currency,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,67,Retention in Company Code Currency,RETAMT_LC,retention_in_company_code_currency,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,68,Posted Retention in Document Currency,RETAMTP_FC,posted_retention_in_document_currency,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,69,Posted Security Retention in CC Crcy,RETAMTP_LC,posted_security_retention_in_cc_crcy,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,70,Multiple Account Assignment,XMACC,multiple_account_assignment,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,71,Exchange Rate,WKURS,exchange_rate2,exchange_rate,2,2
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,72,Origin of an Invoice Item,INV_ITEM_ORIGIN,origin_of_an_invoice_item,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,73,Delivery,VBELN_ST,delivery,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,74,Item (VBELP_ST),VBELP_ST,item_vbelp_st,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,75,Stock Segment,SGT_SCAT,stock_segment2,stock_segment,2,2
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,76,SLQUpd.,ET_UPD,slqupd,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,77,Die complete flag,J_SC_DIE_COMP_F,die_complete_flag,,1,1
+ME80FN_6400_Jul2009-Mar2024_po_history_EKBE_<year>.csv,78,Quantity (QTY_DIFF),QTY_DIFF,quantity_qty_diff,,1,1

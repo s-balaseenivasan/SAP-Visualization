@@ -1,0 +1,1247 @@
+list,position,source_heading,sap_technical_name,column_name,repeat_group,repeat_count,occurrence
+Flat list (MSEG+MKPF),1,Material Document,MBLNR,material_document1,material_document,6,1
+Flat list (MSEG+MKPF),2,Material Doc. Year,MJAHR,material_doc_year1,material_doc_year,6,1
+Flat list (MSEG+MKPF),3,Material Doc.Item,ZEILE,material_doc_item1,material_doc_item,6,1
+Flat list (MSEG+MKPF),4,Line ID,LINE_ID,line_id1,line_id,6,1
+Flat list (MSEG+MKPF),5,Parent ID,PARENT_ID,parent_id1,parent_id,6,1
+Flat list (MSEG+MKPF),6,Level,LINE_DEPTH,level1,level,6,1
+Flat list (MSEG+MKPF),7,Original Line Item,MAA_URZEI,original_line_item1,original_line_item,6,1
+Flat list (MSEG+MKPF),8,Movement Type,BWART,movement_type1,movement_type,6,1
+Flat list (MSEG+MKPF),9,Auto. created,XAUTO,auto_created1,auto_created,6,1
+Flat list (MSEG+MKPF),10,Material,MATNR,material1,material,6,1
+Flat list (MSEG+MKPF),11,Plant,WERKS,plant1,plant,6,1
+Flat list (MSEG+MKPF),12,Stor. Location,LGORT,stor_location1,stor_location,6,1
+Flat list (MSEG+MKPF),13,Batch,CHARG,batch1,batch,6,1
+Flat list (MSEG+MKPF),14,Stock Type,INSMK,stock_type1,stock_type,6,1
+Flat list (MSEG+MKPF),15,Status key,ZUSCH,status_key1,status_key,6,1
+Flat list (MSEG+MKPF),16,Batch restr.,ZUSTD,batch_restr1,batch_restr,6,1
+Flat list (MSEG+MKPF),17,Special Stock,SOBKZ,special_stock1,special_stock,6,1
+Flat list (MSEG+MKPF),18,Vendor,LIFNR,vendor1,vendor,6,1
+Flat list (MSEG+MKPF),19,Customer,KUNNR,customer1,customer,6,1
+Flat list (MSEG+MKPF),20,Sales Order,KDAUF,sales_order1,sales_order,6,1
+Flat list (MSEG+MKPF),21,Sales Order Item,KDPOS,sales_order_item1,sales_order_item,6,1
+Flat list (MSEG+MKPF),22,SOrder Schedule,KDEIN,sorder_schedule1,sorder_schedule,6,1
+Flat list (MSEG+MKPF),23,Distribution,PLPLA,distribution1,distribution,6,1
+Flat list (MSEG+MKPF),24,Debit/Credit,SHKZG,debit_credit1,debit_credit,6,1
+Flat list (MSEG+MKPF),25,Currency,WAERS,currency1,currency,6,1
+Flat list (MSEG+MKPF),26,Amount in LC,DMBTR,amount_in_lc1,amount_in_lc,6,1
+Flat list (MSEG+MKPF),27,Delivery costs,BNBTR,delivery_costs1,delivery_costs,6,1
+Flat list (MSEG+MKPF),28,Amount,BUALT,amount1,amount,6,1
+Flat list (MSEG+MKPF),29,D/C ind. reval.,SHKUM,d_c_ind_reval1,d_c_ind_reval,6,1
+Flat list (MSEG+MKPF),30,Revaluation,DMBUM,revaluation1,revaluation,6,1
+Flat list (MSEG+MKPF),31,Valuation Type,BWTAR,valuation_type1,valuation_type,6,1
+Flat list (MSEG+MKPF),32,Quantity,MENGE,quantity1,quantity,6,1
+Flat list (MSEG+MKPF),33,Base Unit,MEINS,base_unit1,base_unit,6,1
+Flat list (MSEG+MKPF),34,Quantity in UnE,ERFMG,quantity_in_une1,quantity_in_une,6,1
+Flat list (MSEG+MKPF),35,Unit of Entry,ERFME,unit_of_entry1,unit_of_entry,6,1
+Flat list (MSEG+MKPF),36,Qty in OPUn,BPMNG,qty_in_opun1,qty_in_opun,6,1
+Flat list (MSEG+MKPF),37,Order Price Un.,BPRME,order_price_un1,order_price_un,6,1
+Flat list (MSEG+MKPF),38,Purchase Order,EBELN,purchase_order1,purchase_order,6,1
+Flat list (MSEG+MKPF),39,Item,EBELP,item1,item,6,1
+Flat list (MSEG+MKPF),40,Fisc.yr.ref.doc,LFBJA,fisc_yr_ref_doc1,fisc_yr_ref_doc,6,1
+Flat list (MSEG+MKPF),41,Reference Doc.,LFBNR,reference_doc1,reference_doc,6,1
+Flat list (MSEG+MKPF),42,Ref. Doc. Item,LFPOS,ref_doc_item1,ref_doc_item,6,1
+Flat list (MSEG+MKPF),43,Material Doc. Year (2),SJAHR,material_doc_year_21,material_doc_year_2,6,1
+Flat list (MSEG+MKPF),44,Material Document (2),SMBLN,material_document_21,material_document_2,6,1
+Flat list (MSEG+MKPF),45,Material Doc.Item (2),SMBLP,material_doc_item_21,material_doc_item_2,6,1
+Flat list (MSEG+MKPF),46,Deliv. Compl.,ELIKZ,deliv_compl1,deliv_compl,6,1
+Flat list (MSEG+MKPF),47,Text,SGTXT,text1,text,6,1
+Flat list (MSEG+MKPF),48,Equipment,EQUNR,equipment1,equipment,6,1
+Flat list (MSEG+MKPF),49,Recipient,WEMPF,recipient1,recipient,6,1
+Flat list (MSEG+MKPF),50,Unloading Point,ABLAD,unloading_point1,unloading_point,6,1
+Flat list (MSEG+MKPF),51,Business Area,GSBER,business_area1,business_area,6,1
+Flat list (MSEG+MKPF),52,CO Area,KOKRS,co_area1,co_area,6,1
+Flat list (MSEG+MKPF),53,Trdg Part.BA,PARGB,trdg_part_ba1,trdg_part_ba,6,1
+Flat list (MSEG+MKPF),54,Clearing CoCode,PARBU,clearing_cocode1,clearing_cocode,6,1
+Flat list (MSEG+MKPF),55,Cost Center,KOSTL,cost_center1,cost_center,6,1
+Flat list (MSEG+MKPF),56,not in use,PROJN,not_in_use1,not_in_use,6,1
+Flat list (MSEG+MKPF),57,Order,AUFNR,order1,order,6,1
+Flat list (MSEG+MKPF),58,Asset,ANLN1,asset1,asset,6,1
+Flat list (MSEG+MKPF),59,Subnumber,ANLN2,subnumber1,subnumber,6,1
+Flat list (MSEG+MKPF),60,CCtPosting Stat,XSKST,cctposting_stat1,cctposting_stat,6,1
+Flat list (MSEG+MKPF),61,Ord.Post.Stat.,XSAUF,ord_post_stat1,ord_post_stat,6,1
+Flat list (MSEG+MKPF),62,ProjPost. Stat,XSPRO,projpost_stat1,projpost_stat,6,1
+Flat list (MSEG+MKPF),63,PA Post. Stat.,XSERG,pa_post_stat1,pa_post_stat,6,1
+Flat list (MSEG+MKPF),64,Fiscal Year,GJAHR,fiscal_year1,fiscal_year,6,1
+Flat list (MSEG+MKPF),65,Post prev. per.,XRUEM,post_prev_per1,post_prev_per,6,1
+Flat list (MSEG+MKPF),66,Pst.to pr. year,XRUEJ,pst_to_pr_year1,pst_to_pr_year,6,1
+Flat list (MSEG+MKPF),67,Company Code,BUKRS,company_code1,company_code,6,1
+Flat list (MSEG+MKPF),68,Document Number,BELNR,document_number1,document_number,6,1
+Flat list (MSEG+MKPF),69,Line item,BUZEI,line_item1,line_item,6,1
+Flat list (MSEG+MKPF),70,Document Number (2),BELUM,document_number_21,document_number_2,6,1
+Flat list (MSEG+MKPF),71,Line item (2),BUZUM,line_item_21,line_item_2,6,1
+Flat list (MSEG+MKPF),72,Reservation,RSNUM,reservation1,reservation,6,1
+Flat list (MSEG+MKPF),73,Item No.Stock Transfer Reserv.,RSPOS,item_no_stock_transfer_reserv1,item_no_stock_transfer_reserv,6,1
+Flat list (MSEG+MKPF),74,Final Issue,KZEAR,final_issue1,final_issue,6,1
+Flat list (MSEG+MKPF),75,Quantity (2),PBAMG,quantity_21,quantity_2,6,1
+Flat list (MSEG+MKPF),76,Stat. relevant,KZSTR,stat_relevant1,stat_relevant,6,1
+Flat list (MSEG+MKPF),77,Receiving Material,UMMAT,receiving_material1,receiving_material,6,1
+Flat list (MSEG+MKPF),78,Receiving Plant,UMWRK,receiving_plant1,receiving_plant,6,1
+Flat list (MSEG+MKPF),79,Receiving SLoc.,UMLGO,receiving_sloc1,receiving_sloc,6,1
+Flat list (MSEG+MKPF),80,Receiving Batch,UMCHA,receiving_batch1,receiving_batch,6,1
+Flat list (MSEG+MKPF),81,Restricted-Use,UMZST,restricted_use1,restricted_use,6,1
+Flat list (MSEG+MKPF),82,StKeyTferBatch,UMZUS,stkeytferbatch1,stkeytferbatch,6,1
+Flat list (MSEG+MKPF),83,Val. Type Tfr.,UMBAR,val_type_tfr1,val_type_tfr,6,1
+Flat list (MSEG+MKPF),84,SpInd. Stck Tfr,UMSOK,spind_stck_tfr1,spind_stck_tfr,6,1
+Flat list (MSEG+MKPF),85,Movement ind.,KZBEW,movement_ind1,movement_ind,6,1
+Flat list (MSEG+MKPF),86,Consumption,KZVBR,consumption1,consumption,6,1
+Flat list (MSEG+MKPF),87,Receipt Ind.,KZZUG,receipt_ind1,receipt_ind,6,1
+Flat list (MSEG+MKPF),88,GR non-valuated,WEUNB,gr_non_valuated1,gr_non_valuated,6,1
+Flat list (MSEG+MKPF),89,No. of pallets,PALAN,no_of_pallets1,no_of_pallets,6,1
+Flat list (MSEG+MKPF),90,Warehouse No.,LGNUM,warehouse_no1,warehouse_no,6,1
+Flat list (MSEG+MKPF),91,Storage Type,LGTYP,storage_type1,storage_type,6,1
+Flat list (MSEG+MKPF),92,Storage Bin,LGPLA,storage_bin1,storage_bin,6,1
+Flat list (MSEG+MKPF),93,Stock Category,BESTQ,stock_category1,stock_category,6,1
+Flat list (MSEG+MKPF),94,Movement Type (2),BWLVS,movement_type_21,movement_type_2,6,1
+Flat list (MSEG+MKPF),95,TR Number,TBNUM,tr_number1,tr_number,6,1
+Flat list (MSEG+MKPF),96,TR Item,TBPOS,tr_item1,tr_item,6,1
+Flat list (MSEG+MKPF),97,Posting in WM,XBLVS,posting_in_wm1,posting_in_wm,6,1
+Flat list (MSEG+MKPF),98,Int.st.pst.src.,VSCHN,int_st_pst_src1,int_st_pst_src,6,1
+Flat list (MSEG+MKPF),99,Inter.post.dest,NSCHN,inter_post_dest1,inter_post_dest,6,1
+Flat list (MSEG+MKPF),100,Dynamic bin,DYPLA,dynamic_bin1,dynamic_bin,6,1
+Flat list (MSEG+MKPF),101,Posting Chge No,UBNUM,posting_chge_no1,posting_chge_no,6,1
+Flat list (MSEG+MKPF),102,Trnsfr Priority,TBPRI,trnsfr_priority1,trnsfr_priority,6,1
+Flat list (MSEG+MKPF),103,TO Number,TANUM,to_number1,to_number,6,1
+Flat list (MSEG+MKPF),104,No. of GR Slips,WEANZ,no_of_gr_slips1,no_of_gr_slips,6,1
+Flat list (MSEG+MKPF),105,Reason for Mvmt,GRUND,reason_for_mvmt1,reason_for_mvmt,6,1
+Flat list (MSEG+MKPF),106,Shipping Instr.,EVERS,shipping_instr1,shipping_instr,6,1
+Flat list (MSEG+MKPF),107,Compliance,EVERE,compliance1,compliance,6,1
+Flat list (MSEG+MKPF),108,Real Estate Key,IMKEY,real_estate_key1,real_estate_key,6,1
+Flat list (MSEG+MKPF),109,Cost Object,KSTRG,cost_object1,cost_object,6,1
+Flat list (MSEG+MKPF),110,Profit. segment,PAOBJNR,profit_segment1,profit_segment,6,1
+Flat list (MSEG+MKPF),111,Profit Center,PRCTR,profit_center1,profit_center,6,1
+Flat list (MSEG+MKPF),112,WBS Element,PS_PSP_PNR,wbs_element1,wbs_element,6,1
+Flat list (MSEG+MKPF),113,Network,NPLNR,network1,network,6,1
+Flat list (MSEG+MKPF),114,Plan no.f.oper.,AUFPL,plan_no_f_oper1,plan_no_f_oper,6,1
+Flat list (MSEG+MKPF),115,Counter,APLZL,counter1,counter,6,1
+Flat list (MSEG+MKPF),116,Item Number,AUFPS,item_number1,item_number,6,1
+Flat list (MSEG+MKPF),117,Partner,VPTNR,partner1,partner,6,1
+Flat list (MSEG+MKPF),118,Commitment Item,FIPOS,commitment_item1,commitment_item,6,1
+Flat list (MSEG+MKPF),119,G/L Account,SAKTO,g_l_account1,g_l_account,6,1
+Flat list (MSEG+MKPF),120,Qty in OUn,BSTMG,qty_in_oun1,qty_in_oun,6,1
+Flat list (MSEG+MKPF),121,Order Unit,BSTME,order_unit1,order_unit,6,1
+Flat list (MSEG+MKPF),122,RevGR desp. IR,XWSBR,revgr_desp_ir1,revgr_desp_ir,6,1
+Flat list (MSEG+MKPF),123,Vendor (2),EMLIF,vendor_21,vendor_2,6,1
+Flat list (MSEG+MKPF),124,TIP_TRAB,TIP_TRAB,tip_trab1,tip_trab,6,1
+Flat list (MSEG+MKPF),125,Ext. Amount LC,EXBWR,ext_amount_lc1,ext_amount_lc,6,1
+Flat list (MSEG+MKPF),126,SalVal inc. VAT,VKWRT,salval_inc_vat1,salval_inc_vat,6,1
+Flat list (MSEG+MKPF),127,Promotion,AKTNR,promotion1,promotion,6,1
+Flat list (MSEG+MKPF),128,Seq.No.Acc.Ass.,ZEKKN,seq_no_acc_ass1,seq_no_acc_ass,6,1
+Flat list (MSEG+MKPF),129,SLED/BBD,VFDAT,sled_bbd1,sled_bbd,6,1
+Flat list (MSEG+MKPF),130,Int.object no.,CUOBJ_CH,int_object_no1,int_object_no,6,1
+Flat list (MSEG+MKPF),131,Sales Value,EXVKW,sales_value1,sales_value,6,1
+Flat list (MSEG+MKPF),132,Partner PC,PPRCTR,partner_pc1,partner_pc,6,1
+Flat list (MSEG+MKPF),133,Record type,RSART,record_type1,record_type,6,1
+Flat list (MSEG+MKPF),134,Fund,GEBER,fund1,fund,6,1
+Flat list (MSEG+MKPF),135,Funds Center,FISTL,funds_center1,funds_center,6,1
+Flat list (MSEG+MKPF),136,Stock Mat.,MATBF,stock_mat1,stock_mat,6,1
+Flat list (MSEG+MKPF),137,Receiving Material (2),UMMAB,receiving_material_21,receiving_material_2,6,1
+Flat list (MSEG+MKPF),138,Quantity string,BUSTM,quantity_string1,quantity_string,6,1
+Flat list (MSEG+MKPF),139,Value String,BUSTW,value_string1,value_string,6,1
+Flat list (MSEG+MKPF),140,Qty updating,MENGU,qty_updating1,qty_updating,6,1
+Flat list (MSEG+MKPF),141,Value Update,WERTU,value_update1,value_update,6,1
+Flat list (MSEG+MKPF),142,Valuated stock,LBKUM,valuated_stock1,valuated_stock,6,1
+Flat list (MSEG+MKPF),143,Total value,SALK3,total_value1,total_value,6,1
+Flat list (MSEG+MKPF),144,Price Control,VPRSV,price_control1,price_control,6,1
+Flat list (MSEG+MKPF),145,Functional Area,FKBER,functional_area1,functional_area,6,1
+Flat list (MSEG+MKPF),146,Reference Date,DABRBZ,reference_date1,reference_date,6,1
+Flat list (MSEG+MKPF),147,SalVal w/o VAT,VKWRA,salval_w_o_vat1,salval_w_o_vat,6,1
+Flat list (MSEG+MKPF),148,Reference Date (2),DABRZ,reference_date_21,reference_date_2,6,1
+Flat list (MSEG+MKPF),149,Automatic PO,XBEAU,automatic_po1,automatic_po,6,1
+Flat list (MSEG+MKPF),150,Del. Note Qty,LSMNG,del_note_qty1,del_note_qty,6,1
+Flat list (MSEG+MKPF),151,Del. Note Unit,LSMEH,del_note_unit1,del_note_unit,6,1
+Flat list (MSEG+MKPF),152,Valuation,KZBWS,valuation1,valuation,6,1
+Flat list (MSEG+MKPF),153,Status GR Doc.,QINSPST,status_gr_doc1,status_gr_doc,6,1
+Flat list (MSEG+MKPF),154,Original line item (2),URZEI,original_line_item_21,original_line_item_2,6,1
+Flat list (MSEG+MKPF),155,Alt. base amnt.,J_1BEXBASE,alt_base_amnt1,alt_base_amnt,6,1
+Flat list (MSEG+MKPF),156,Tax code,MWSKZ,tax_code1,tax_code,6,1
+Flat list (MSEG+MKPF),157,Tax Jur.,TXJCD,tax_jur1,tax_jur,6,1
+Flat list (MSEG+MKPF),158,MPN Material,EMATN,mpn_material1,mpn_material,6,1
+Flat list (MSEG+MKPF),159,GI-reval. o.k.,J_1AGIRUPD,gi_reval_o_k1,gi_reval_o_k,6,1
+Flat list (MSEG+MKPF),160,Tax code (2),VKMWS,tax_code_21,tax_code_2,6,1
+Flat list (MSEG+MKPF),161,Date of Manuf.,HSDAT,date_of_manuf1,date_of_manuf,6,1
+Flat list (MSEG+MKPF),162,Staging Ind.,BERKZ,staging_ind1,staging_ind,6,1
+Flat list (MSEG+MKPF),163,Sales Order (2),MAT_KDAUF,sales_order_21,sales_order_2,6,1
+Flat list (MSEG+MKPF),164,Sales order item (2),MAT_KDPOS,sales_order_item_21,sales_order_item_2,6,1
+Flat list (MSEG+MKPF),165,WBS Element (2),MAT_PSPNR,wbs_element_21,wbs_element_2,6,1
+Flat list (MSEG+MKPF),166,Calcn of val.Open,XWOFF,calcn_of_val_open1,calcn_of_val_open,6,1
+Flat list (MSEG+MKPF),167,Acctg Indicator,BEMOT,acctg_indicator1,acctg_indicator,6,1
+Flat list (MSEG+MKPF),168,Business Proc.,PRZNR,business_proc1,business_proc,6,1
+Flat list (MSEG+MKPF),169,Suppl. Vendor,LLIEF,suppl_vendor1,suppl_vendor,6,1
+Flat list (MSEG+MKPF),170,Activity Type,LSTAR,activity_type1,activity_type,6,1
+Flat list (MSEG+MKPF),171,Vendor stk val.,XOBEW,vendor_stk_val1,vendor_stk_val,6,1
+Flat list (MSEG+MKPF),172,Grant,GRANT_NBR,grant1,grant,6,1
+Flat list (MSEG+MKPF),173,Stock Type Mod.,ZUSTD_T156M,stock_type_mod1,stock_type_mod,6,1
+Flat list (MSEG+MKPF),174,GTS Stock Type,SPE_GTS_STOCK_TY,gts_stock_type1,gts_stock_type,6,1
+Flat list (MSEG+MKPF),175,Earmarked Funds,KBLNR,earmarked_funds1,earmarked_funds,6,1
+Flat list (MSEG+MKPF),176,Document item,KBLPOS,document_item1,document_item,6,1
+Flat list (MSEG+MKPF),177,Multi Acct Assgt,XMACC,multi_acct_assgt1,multi_acct_assgt,6,1
+Flat list (MSEG+MKPF),178,Trans./Ev. Type,VGART_MKPF,trans_ev_type1,trans_ev_type,4,1
+Flat list (MSEG+MKPF),179,Posting Date,BUDAT_MKPF,posting_date1,posting_date,8,1
+Flat list (MSEG+MKPF),180,Entered on,CPUDT_MKPF,entered_on1,entered_on,4,1
+Flat list (MSEG+MKPF),181,Entered at,CPUTM_MKPF,entered_at1,entered_at,4,1
+Flat list (MSEG+MKPF),182,User name,USNAM_MKPF,user_name1,user_name,6,1
+Flat list (MSEG+MKPF),183,Reference,XBLNR_MKPF,reference1,reference,6,1
+Flat list (MSEG+MKPF),184,Transaction Code,TCODE2_MKPF,transaction_code1,transaction_code,6,1
+Flat list (MSEG+MKPF),185,Delivery,VBELN_IM,delivery1,delivery,6,1
+Flat list (MSEG+MKPF),186,Item (2),VBELP_IM,item_21,item_2,6,1
+Flat list (MSEG+MKPF),187,Stock Segment,SGT_SCAT,stock_segment1,stock_segment,6,1
+Flat list (MSEG+MKPF),188,Rec. Stock Seg,SGT_UMSCAT,rec_stock_seg1,rec_stock_seg,6,1
+Flat list (MSEG+MKPF),189,Reqmnt Segment,SGT_RCAT,reqmnt_segment1,reqmnt_segment,6,1
+Flat list (MSEG+MKPF),190,/BEV2/ED_KZ_VER (ED Status),,bev2_ed_kz_ver_ed_status1,bev2_ed_kz_ver_ed_status,6,1
+Flat list (MSEG+MKPF),191,/BEV2/ED_USER (User),,bev2_ed_user_user1,bev2_ed_user_user,6,1
+Flat list (MSEG+MKPF),192,/BEV2/ED_AEDAT (Chngd),,bev2_ed_aedat_chngd1,bev2_ed_aedat_chngd,6,1
+Flat list (MSEG+MKPF),193,/BEV2/ED_AETIM (Time),,bev2_ed_aetim_time1,bev2_ed_aetim_time,6,1
+Flat list (MSEG+MKPF),194,Owner of stock,DISUB_OWNER,owner_of_stock1,owner_of_stock,6,1
+Flat list (MSEG+MKPF),195,Compl Ind.,COMPL_MARK,compl_ind1,compl_ind,6,1
+Flat list (MSEG+MKPF),196,Do Not Adj. CRQ,FZGLS_MARK,do_not_adj_crq1,do_not_adj_crq,6,1
+Flat list (MSEG+MKPF),197,Adjust Item,ETANP_MARK,adjust_item1,adjust_item,6,1
+Flat list (MSEG+MKPF),198,Dialog box,POPUP_MARK,dialog_box1,dialog_box,6,1
+Flat list (MSEG+MKPF),199,Non-deductible,OINAVNW,non_deductible1,non_deductible,6,1
+Flat list (MSEG+MKPF),200,CondKey,OICONDCOD,condkey1,condkey,6,1
+Flat list (MSEG+MKPF),201,CondKey (2),CONDI,condkey_21,condkey_2,6,1
+Flat list (MSEG+MKPF),202,Posting Date (2),BUDAT,posting_date_21,posting_date_2,4,1
+Items (MSEG),1,Material Document,MBLNR,material_document2,material_document,6,2
+Items (MSEG),2,Material Doc. Year,MJAHR,material_doc_year2,material_doc_year,6,2
+Items (MSEG),3,Material Doc.Item,ZEILE,material_doc_item2,material_doc_item,6,2
+Items (MSEG),4,Line ID,LINE_ID,line_id2,line_id,6,2
+Items (MSEG),5,Parent ID,PARENT_ID,parent_id2,parent_id,6,2
+Items (MSEG),6,Level,LINE_DEPTH,level2,level,6,2
+Items (MSEG),7,Original Line Item,MAA_URZEI,original_line_item2,original_line_item,6,2
+Items (MSEG),8,Movement Type,BWART,movement_type2,movement_type,6,2
+Items (MSEG),9,Auto. created,XAUTO,auto_created2,auto_created,6,2
+Items (MSEG),10,Material,MATNR,material2,material,6,2
+Items (MSEG),11,Plant,WERKS,plant2,plant,6,2
+Items (MSEG),12,Stor. Location,LGORT,stor_location2,stor_location,6,2
+Items (MSEG),13,Batch,CHARG,batch2,batch,6,2
+Items (MSEG),14,Stock Type,INSMK,stock_type2,stock_type,6,2
+Items (MSEG),15,Status key,ZUSCH,status_key2,status_key,6,2
+Items (MSEG),16,Batch restr.,ZUSTD,batch_restr2,batch_restr,6,2
+Items (MSEG),17,Special Stock,SOBKZ,special_stock2,special_stock,6,2
+Items (MSEG),18,Vendor,LIFNR,vendor2,vendor,6,2
+Items (MSEG),19,Customer,KUNNR,customer2,customer,6,2
+Items (MSEG),20,Sales Order,KDAUF,sales_order2,sales_order,6,2
+Items (MSEG),21,Sales Order Item,KDPOS,sales_order_item2,sales_order_item,6,2
+Items (MSEG),22,SOrder Schedule,KDEIN,sorder_schedule2,sorder_schedule,6,2
+Items (MSEG),23,Distribution,PLPLA,distribution2,distribution,6,2
+Items (MSEG),24,Debit/Credit,SHKZG,debit_credit2,debit_credit,6,2
+Items (MSEG),25,Currency,WAERS,currency2,currency,6,2
+Items (MSEG),26,Amount in LC,DMBTR,amount_in_lc2,amount_in_lc,6,2
+Items (MSEG),27,Delivery costs,BNBTR,delivery_costs2,delivery_costs,6,2
+Items (MSEG),28,Amount,BUALT,amount2,amount,6,2
+Items (MSEG),29,D/C ind. reval.,SHKUM,d_c_ind_reval2,d_c_ind_reval,6,2
+Items (MSEG),30,Revaluation,DMBUM,revaluation2,revaluation,6,2
+Items (MSEG),31,Valuation Type,BWTAR,valuation_type2,valuation_type,6,2
+Items (MSEG),32,Quantity,MENGE,quantity2,quantity,6,2
+Items (MSEG),33,Base Unit,MEINS,base_unit2,base_unit,6,2
+Items (MSEG),34,Quantity in UnE,ERFMG,quantity_in_une2,quantity_in_une,6,2
+Items (MSEG),35,Unit of Entry,ERFME,unit_of_entry2,unit_of_entry,6,2
+Items (MSEG),36,Qty in OPUn,BPMNG,qty_in_opun2,qty_in_opun,6,2
+Items (MSEG),37,Order Price Un.,BPRME,order_price_un2,order_price_un,6,2
+Items (MSEG),38,Purchase Order,EBELN,purchase_order2,purchase_order,6,2
+Items (MSEG),39,Item,EBELP,item2,item,6,2
+Items (MSEG),40,Fisc.yr.ref.doc,LFBJA,fisc_yr_ref_doc2,fisc_yr_ref_doc,6,2
+Items (MSEG),41,Reference Doc.,LFBNR,reference_doc2,reference_doc,6,2
+Items (MSEG),42,Ref. Doc. Item,LFPOS,ref_doc_item2,ref_doc_item,6,2
+Items (MSEG),43,Material Doc. Year (2),SJAHR,material_doc_year_22,material_doc_year_2,6,2
+Items (MSEG),44,Material Document (2),SMBLN,material_document_22,material_document_2,6,2
+Items (MSEG),45,Material Doc.Item (2),SMBLP,material_doc_item_22,material_doc_item_2,6,2
+Items (MSEG),46,Deliv. Compl.,ELIKZ,deliv_compl2,deliv_compl,6,2
+Items (MSEG),47,Text,SGTXT,text2,text,6,2
+Items (MSEG),48,Equipment,EQUNR,equipment2,equipment,6,2
+Items (MSEG),49,Recipient,WEMPF,recipient2,recipient,6,2
+Items (MSEG),50,Unloading Point,ABLAD,unloading_point2,unloading_point,6,2
+Items (MSEG),51,Business Area,GSBER,business_area2,business_area,6,2
+Items (MSEG),52,CO Area,KOKRS,co_area2,co_area,6,2
+Items (MSEG),53,Trdg Part.BA,PARGB,trdg_part_ba2,trdg_part_ba,6,2
+Items (MSEG),54,Clearing CoCode,PARBU,clearing_cocode2,clearing_cocode,6,2
+Items (MSEG),55,Cost Center,KOSTL,cost_center2,cost_center,6,2
+Items (MSEG),56,not in use,PROJN,not_in_use2,not_in_use,6,2
+Items (MSEG),57,Order,AUFNR,order2,order,6,2
+Items (MSEG),58,Asset,ANLN1,asset2,asset,6,2
+Items (MSEG),59,Subnumber,ANLN2,subnumber2,subnumber,6,2
+Items (MSEG),60,CCtPosting Stat,XSKST,cctposting_stat2,cctposting_stat,6,2
+Items (MSEG),61,Ord.Post.Stat.,XSAUF,ord_post_stat2,ord_post_stat,6,2
+Items (MSEG),62,ProjPost. Stat,XSPRO,projpost_stat2,projpost_stat,6,2
+Items (MSEG),63,PA Post. Stat.,XSERG,pa_post_stat2,pa_post_stat,6,2
+Items (MSEG),64,Fiscal Year,GJAHR,fiscal_year2,fiscal_year,6,2
+Items (MSEG),65,Post prev. per.,XRUEM,post_prev_per2,post_prev_per,6,2
+Items (MSEG),66,Pst.to pr. year,XRUEJ,pst_to_pr_year2,pst_to_pr_year,6,2
+Items (MSEG),67,Company Code,BUKRS,company_code2,company_code,6,2
+Items (MSEG),68,Document Number,BELNR,document_number2,document_number,6,2
+Items (MSEG),69,Line item,BUZEI,line_item2,line_item,6,2
+Items (MSEG),70,Document Number (2),BELUM,document_number_22,document_number_2,6,2
+Items (MSEG),71,Line item (2),BUZUM,line_item_22,line_item_2,6,2
+Items (MSEG),72,Reservation,RSNUM,reservation2,reservation,6,2
+Items (MSEG),73,Item No.Stock Transfer Reserv.,RSPOS,item_no_stock_transfer_reserv2,item_no_stock_transfer_reserv,6,2
+Items (MSEG),74,Final Issue,KZEAR,final_issue2,final_issue,6,2
+Items (MSEG),75,Quantity (2),PBAMG,quantity_22,quantity_2,6,2
+Items (MSEG),76,Stat. relevant,KZSTR,stat_relevant2,stat_relevant,6,2
+Items (MSEG),77,Receiving Material,UMMAT,receiving_material2,receiving_material,6,2
+Items (MSEG),78,Receiving Plant,UMWRK,receiving_plant2,receiving_plant,6,2
+Items (MSEG),79,Receiving SLoc.,UMLGO,receiving_sloc2,receiving_sloc,6,2
+Items (MSEG),80,Receiving Batch,UMCHA,receiving_batch2,receiving_batch,6,2
+Items (MSEG),81,Restricted-Use,UMZST,restricted_use2,restricted_use,6,2
+Items (MSEG),82,StKeyTferBatch,UMZUS,stkeytferbatch2,stkeytferbatch,6,2
+Items (MSEG),83,Val. Type Tfr.,UMBAR,val_type_tfr2,val_type_tfr,6,2
+Items (MSEG),84,SpInd. Stck Tfr,UMSOK,spind_stck_tfr2,spind_stck_tfr,6,2
+Items (MSEG),85,Movement ind.,KZBEW,movement_ind2,movement_ind,6,2
+Items (MSEG),86,Consumption,KZVBR,consumption2,consumption,6,2
+Items (MSEG),87,Receipt Ind.,KZZUG,receipt_ind2,receipt_ind,6,2
+Items (MSEG),88,GR non-valuated,WEUNB,gr_non_valuated2,gr_non_valuated,6,2
+Items (MSEG),89,No. of pallets,PALAN,no_of_pallets2,no_of_pallets,6,2
+Items (MSEG),90,Warehouse No.,LGNUM,warehouse_no2,warehouse_no,6,2
+Items (MSEG),91,Storage Type,LGTYP,storage_type2,storage_type,6,2
+Items (MSEG),92,Storage Bin,LGPLA,storage_bin2,storage_bin,6,2
+Items (MSEG),93,Stock Category,BESTQ,stock_category2,stock_category,6,2
+Items (MSEG),94,Movement Type (2),BWLVS,movement_type_22,movement_type_2,6,2
+Items (MSEG),95,TR Number,TBNUM,tr_number2,tr_number,6,2
+Items (MSEG),96,TR Item,TBPOS,tr_item2,tr_item,6,2
+Items (MSEG),97,Posting in WM,XBLVS,posting_in_wm2,posting_in_wm,6,2
+Items (MSEG),98,Int.st.pst.src.,VSCHN,int_st_pst_src2,int_st_pst_src,6,2
+Items (MSEG),99,Inter.post.dest,NSCHN,inter_post_dest2,inter_post_dest,6,2
+Items (MSEG),100,Dynamic bin,DYPLA,dynamic_bin2,dynamic_bin,6,2
+Items (MSEG),101,Posting Chge No,UBNUM,posting_chge_no2,posting_chge_no,6,2
+Items (MSEG),102,Trnsfr Priority,TBPRI,trnsfr_priority2,trnsfr_priority,6,2
+Items (MSEG),103,TO Number,TANUM,to_number2,to_number,6,2
+Items (MSEG),104,No. of GR Slips,WEANZ,no_of_gr_slips2,no_of_gr_slips,6,2
+Items (MSEG),105,Reason for Mvmt,GRUND,reason_for_mvmt2,reason_for_mvmt,6,2
+Items (MSEG),106,Shipping Instr.,EVERS,shipping_instr2,shipping_instr,6,2
+Items (MSEG),107,Compliance,EVERE,compliance2,compliance,6,2
+Items (MSEG),108,Real Estate Key,IMKEY,real_estate_key2,real_estate_key,6,2
+Items (MSEG),109,Cost Object,KSTRG,cost_object2,cost_object,6,2
+Items (MSEG),110,Profit. segment,PAOBJNR,profit_segment2,profit_segment,6,2
+Items (MSEG),111,Profit Center,PRCTR,profit_center2,profit_center,6,2
+Items (MSEG),112,WBS Element,PS_PSP_PNR,wbs_element2,wbs_element,6,2
+Items (MSEG),113,Network,NPLNR,network2,network,6,2
+Items (MSEG),114,Plan no.f.oper.,AUFPL,plan_no_f_oper2,plan_no_f_oper,6,2
+Items (MSEG),115,Counter,APLZL,counter2,counter,6,2
+Items (MSEG),116,Item Number,AUFPS,item_number2,item_number,6,2
+Items (MSEG),117,Partner,VPTNR,partner2,partner,6,2
+Items (MSEG),118,Commitment Item,FIPOS,commitment_item2,commitment_item,6,2
+Items (MSEG),119,G/L Account,SAKTO,g_l_account2,g_l_account,6,2
+Items (MSEG),120,Qty in OUn,BSTMG,qty_in_oun2,qty_in_oun,6,2
+Items (MSEG),121,Order Unit,BSTME,order_unit2,order_unit,6,2
+Items (MSEG),122,RevGR desp. IR,XWSBR,revgr_desp_ir2,revgr_desp_ir,6,2
+Items (MSEG),123,Vendor (2),EMLIF,vendor_22,vendor_2,6,2
+Items (MSEG),124,TIP_TRAB,TIP_TRAB,tip_trab2,tip_trab,6,2
+Items (MSEG),125,Ext. Amount LC,EXBWR,ext_amount_lc2,ext_amount_lc,6,2
+Items (MSEG),126,SalVal inc. VAT,VKWRT,salval_inc_vat2,salval_inc_vat,6,2
+Items (MSEG),127,Promotion,AKTNR,promotion2,promotion,6,2
+Items (MSEG),128,Seq.No.Acc.Ass.,ZEKKN,seq_no_acc_ass2,seq_no_acc_ass,6,2
+Items (MSEG),129,SLED/BBD,VFDAT,sled_bbd2,sled_bbd,6,2
+Items (MSEG),130,Int.object no.,CUOBJ_CH,int_object_no2,int_object_no,6,2
+Items (MSEG),131,Sales Value,EXVKW,sales_value2,sales_value,6,2
+Items (MSEG),132,Partner PC,PPRCTR,partner_pc2,partner_pc,6,2
+Items (MSEG),133,Record type,RSART,record_type2,record_type,6,2
+Items (MSEG),134,Fund,GEBER,fund2,fund,6,2
+Items (MSEG),135,Funds Center,FISTL,funds_center2,funds_center,6,2
+Items (MSEG),136,Stock Mat.,MATBF,stock_mat2,stock_mat,6,2
+Items (MSEG),137,Receiving Material (2),UMMAB,receiving_material_22,receiving_material_2,6,2
+Items (MSEG),138,Quantity string,BUSTM,quantity_string2,quantity_string,6,2
+Items (MSEG),139,Value String,BUSTW,value_string2,value_string,6,2
+Items (MSEG),140,Qty updating,MENGU,qty_updating2,qty_updating,6,2
+Items (MSEG),141,Value Update,WERTU,value_update2,value_update,6,2
+Items (MSEG),142,Valuated stock,LBKUM,valuated_stock2,valuated_stock,6,2
+Items (MSEG),143,Total value,SALK3,total_value2,total_value,6,2
+Items (MSEG),144,Price Control,VPRSV,price_control2,price_control,6,2
+Items (MSEG),145,Functional Area,FKBER,functional_area2,functional_area,6,2
+Items (MSEG),146,Reference Date,DABRBZ,reference_date2,reference_date,6,2
+Items (MSEG),147,SalVal w/o VAT,VKWRA,salval_w_o_vat2,salval_w_o_vat,6,2
+Items (MSEG),148,Reference Date (2),DABRZ,reference_date_22,reference_date_2,6,2
+Items (MSEG),149,Automatic PO,XBEAU,automatic_po2,automatic_po,6,2
+Items (MSEG),150,Del. Note Qty,LSMNG,del_note_qty2,del_note_qty,6,2
+Items (MSEG),151,Del. Note Unit,LSMEH,del_note_unit2,del_note_unit,6,2
+Items (MSEG),152,Valuation,KZBWS,valuation2,valuation,6,2
+Items (MSEG),153,Status GR Doc.,QINSPST,status_gr_doc2,status_gr_doc,6,2
+Items (MSEG),154,Original line item (2),URZEI,original_line_item_22,original_line_item_2,6,2
+Items (MSEG),155,Alt. base amnt.,J_1BEXBASE,alt_base_amnt2,alt_base_amnt,6,2
+Items (MSEG),156,Tax code,MWSKZ,tax_code2,tax_code,6,2
+Items (MSEG),157,Tax Jur.,TXJCD,tax_jur2,tax_jur,6,2
+Items (MSEG),158,MPN Material,EMATN,mpn_material2,mpn_material,6,2
+Items (MSEG),159,GI-reval. o.k.,J_1AGIRUPD,gi_reval_o_k2,gi_reval_o_k,6,2
+Items (MSEG),160,Tax code (2),VKMWS,tax_code_22,tax_code_2,6,2
+Items (MSEG),161,Date of Manuf.,HSDAT,date_of_manuf2,date_of_manuf,6,2
+Items (MSEG),162,Staging Ind.,BERKZ,staging_ind2,staging_ind,6,2
+Items (MSEG),163,Sales Order (2),MAT_KDAUF,sales_order_22,sales_order_2,6,2
+Items (MSEG),164,Sales order item (2),MAT_KDPOS,sales_order_item_22,sales_order_item_2,6,2
+Items (MSEG),165,WBS Element (2),MAT_PSPNR,wbs_element_22,wbs_element_2,6,2
+Items (MSEG),166,Calcn of val.Open,XWOFF,calcn_of_val_open2,calcn_of_val_open,6,2
+Items (MSEG),167,Acctg Indicator,BEMOT,acctg_indicator2,acctg_indicator,6,2
+Items (MSEG),168,Business Proc.,PRZNR,business_proc2,business_proc,6,2
+Items (MSEG),169,Suppl. Vendor,LLIEF,suppl_vendor2,suppl_vendor,6,2
+Items (MSEG),170,Activity Type,LSTAR,activity_type2,activity_type,6,2
+Items (MSEG),171,Vendor stk val.,XOBEW,vendor_stk_val2,vendor_stk_val,6,2
+Items (MSEG),172,Grant,GRANT_NBR,grant2,grant,6,2
+Items (MSEG),173,Stock Type Mod.,ZUSTD_T156M,stock_type_mod2,stock_type_mod,6,2
+Items (MSEG),174,GTS Stock Type,SPE_GTS_STOCK_TY,gts_stock_type2,gts_stock_type,6,2
+Items (MSEG),175,Earmarked Funds,KBLNR,earmarked_funds2,earmarked_funds,6,2
+Items (MSEG),176,Document item,KBLPOS,document_item2,document_item,6,2
+Items (MSEG),177,Multi Acct Assgt,XMACC,multi_acct_assgt2,multi_acct_assgt,6,2
+Items (MSEG),178,Trans./Ev. Type,VGART_MKPF,trans_ev_type2,trans_ev_type,4,2
+Items (MSEG),179,Posting Date,BUDAT_MKPF,posting_date2,posting_date,8,2
+Items (MSEG),180,Entered on,CPUDT_MKPF,entered_on2,entered_on,4,2
+Items (MSEG),181,Entered at,CPUTM_MKPF,entered_at2,entered_at,4,2
+Items (MSEG),182,User name,USNAM_MKPF,user_name2,user_name,6,2
+Items (MSEG),183,Reference,XBLNR_MKPF,reference2,reference,6,2
+Items (MSEG),184,Transaction Code,TCODE2_MKPF,transaction_code2,transaction_code,6,2
+Items (MSEG),185,Delivery,VBELN_IM,delivery2,delivery,6,2
+Items (MSEG),186,Item (2),VBELP_IM,item_22,item_2,6,2
+Items (MSEG),187,Stock Segment,SGT_SCAT,stock_segment2,stock_segment,6,2
+Items (MSEG),188,Rec. Stock Seg,SGT_UMSCAT,rec_stock_seg2,rec_stock_seg,6,2
+Items (MSEG),189,Reqmnt Segment,SGT_RCAT,reqmnt_segment2,reqmnt_segment,6,2
+Items (MSEG),190,/BEV2/ED_KZ_VER (ED Status),,bev2_ed_kz_ver_ed_status2,bev2_ed_kz_ver_ed_status,6,2
+Items (MSEG),191,/BEV2/ED_USER (User),,bev2_ed_user_user2,bev2_ed_user_user,6,2
+Items (MSEG),192,/BEV2/ED_AEDAT (Chngd),,bev2_ed_aedat_chngd2,bev2_ed_aedat_chngd,6,2
+Items (MSEG),193,/BEV2/ED_AETIM (Time),,bev2_ed_aetim_time2,bev2_ed_aetim_time,6,2
+Items (MSEG),194,Owner of stock,DISUB_OWNER,owner_of_stock2,owner_of_stock,6,2
+Items (MSEG),195,Compl Ind.,COMPL_MARK,compl_ind2,compl_ind,6,2
+Items (MSEG),196,Do Not Adj. CRQ,FZGLS_MARK,do_not_adj_crq2,do_not_adj_crq,6,2
+Items (MSEG),197,Adjust Item,ETANP_MARK,adjust_item2,adjust_item,6,2
+Items (MSEG),198,Dialog box,POPUP_MARK,dialog_box2,dialog_box,6,2
+Items (MSEG),199,Non-deductible,OINAVNW,non_deductible2,non_deductible,6,2
+Items (MSEG),200,CondKey,OICONDCOD,condkey2,condkey,6,2
+Items (MSEG),201,CondKey (2),CONDI,condkey_22,condkey_2,6,2
+Headers (MKPF),1,Material Doc.,MBLNR,material_doc1,material_doc,2,1
+Headers (MKPF),2,Mat. Doc. Year,MJAHR,mat_doc_year1,mat_doc_year,2,1
+Headers (MKPF),3,Posting Date,BUDAT,posting_date3,posting_date,8,3
+Flat list all fields,1,Material Document,MBLNR,material_document3,material_document,6,3
+Flat list all fields,2,Material Doc. Year,MJAHR,material_doc_year3,material_doc_year,6,3
+Flat list all fields,3,Material Doc.Item,ZEILE,material_doc_item3,material_doc_item,6,3
+Flat list all fields,4,Line ID,LINE_ID,line_id3,line_id,6,3
+Flat list all fields,5,Parent ID,PARENT_ID,parent_id3,parent_id,6,3
+Flat list all fields,6,Level,LINE_DEPTH,level3,level,6,3
+Flat list all fields,7,Original Line Item,MAA_URZEI,original_line_item3,original_line_item,6,3
+Flat list all fields,8,Movement Type,BWART,movement_type3,movement_type,6,3
+Flat list all fields,9,Auto. created,XAUTO,auto_created3,auto_created,6,3
+Flat list all fields,10,Material,MATNR,material3,material,6,3
+Flat list all fields,11,Plant,WERKS,plant3,plant,6,3
+Flat list all fields,12,Stor. Location,LGORT,stor_location3,stor_location,6,3
+Flat list all fields,13,Batch,CHARG,batch3,batch,6,3
+Flat list all fields,14,Stock Type,INSMK,stock_type3,stock_type,6,3
+Flat list all fields,15,Status key,ZUSCH,status_key3,status_key,6,3
+Flat list all fields,16,Batch restr.,ZUSTD,batch_restr3,batch_restr,6,3
+Flat list all fields,17,Special Stock,SOBKZ,special_stock3,special_stock,6,3
+Flat list all fields,18,Vendor,LIFNR,vendor3,vendor,6,3
+Flat list all fields,19,Customer,KUNNR,customer3,customer,6,3
+Flat list all fields,20,Sales Order,KDAUF,sales_order3,sales_order,6,3
+Flat list all fields,21,Sales Order Item,KDPOS,sales_order_item3,sales_order_item,6,3
+Flat list all fields,22,SOrder Schedule,KDEIN,sorder_schedule3,sorder_schedule,6,3
+Flat list all fields,23,Distribution,PLPLA,distribution3,distribution,6,3
+Flat list all fields,24,Debit/Credit,SHKZG,debit_credit3,debit_credit,6,3
+Flat list all fields,25,Currency,WAERS,currency3,currency,6,3
+Flat list all fields,26,Amount in LC,DMBTR,amount_in_lc3,amount_in_lc,6,3
+Flat list all fields,27,Delivery costs,BNBTR,delivery_costs3,delivery_costs,6,3
+Flat list all fields,28,Amount,BUALT,amount3,amount,6,3
+Flat list all fields,29,D/C ind. reval.,SHKUM,d_c_ind_reval3,d_c_ind_reval,6,3
+Flat list all fields,30,Revaluation,DMBUM,revaluation3,revaluation,6,3
+Flat list all fields,31,Valuation Type,BWTAR,valuation_type3,valuation_type,6,3
+Flat list all fields,32,Quantity,MENGE,quantity3,quantity,6,3
+Flat list all fields,33,Base Unit,MEINS,base_unit3,base_unit,6,3
+Flat list all fields,34,Quantity in UnE,ERFMG,quantity_in_une3,quantity_in_une,6,3
+Flat list all fields,35,Unit of Entry,ERFME,unit_of_entry3,unit_of_entry,6,3
+Flat list all fields,36,Qty in OPUn,BPMNG,qty_in_opun3,qty_in_opun,6,3
+Flat list all fields,37,Order Price Un.,BPRME,order_price_un3,order_price_un,6,3
+Flat list all fields,38,Purchase Order,EBELN,purchase_order3,purchase_order,6,3
+Flat list all fields,39,Item,EBELP,item3,item,6,3
+Flat list all fields,40,Fisc.yr.ref.doc,LFBJA,fisc_yr_ref_doc3,fisc_yr_ref_doc,6,3
+Flat list all fields,41,Reference Doc.,LFBNR,reference_doc3,reference_doc,6,3
+Flat list all fields,42,Ref. Doc. Item,LFPOS,ref_doc_item3,ref_doc_item,6,3
+Flat list all fields,43,Material Doc. Year (2),SJAHR,material_doc_year_23,material_doc_year_2,6,3
+Flat list all fields,44,Material Document (2),SMBLN,material_document_23,material_document_2,6,3
+Flat list all fields,45,Material Doc.Item (2),SMBLP,material_doc_item_23,material_doc_item_2,6,3
+Flat list all fields,46,Deliv. Compl.,ELIKZ,deliv_compl3,deliv_compl,6,3
+Flat list all fields,47,Text,SGTXT,text3,text,6,3
+Flat list all fields,48,Equipment,EQUNR,equipment3,equipment,6,3
+Flat list all fields,49,Recipient,WEMPF,recipient3,recipient,6,3
+Flat list all fields,50,Unloading Point,ABLAD,unloading_point3,unloading_point,6,3
+Flat list all fields,51,Business Area,GSBER,business_area3,business_area,6,3
+Flat list all fields,52,CO Area,KOKRS,co_area3,co_area,6,3
+Flat list all fields,53,Trdg Part.BA,PARGB,trdg_part_ba3,trdg_part_ba,6,3
+Flat list all fields,54,Clearing CoCode,PARBU,clearing_cocode3,clearing_cocode,6,3
+Flat list all fields,55,Cost Center,KOSTL,cost_center3,cost_center,6,3
+Flat list all fields,56,not in use,PROJN,not_in_use3,not_in_use,6,3
+Flat list all fields,57,Order,AUFNR,order3,order,6,3
+Flat list all fields,58,Asset,ANLN1,asset3,asset,6,3
+Flat list all fields,59,Subnumber,ANLN2,subnumber3,subnumber,6,3
+Flat list all fields,60,CCtPosting Stat,XSKST,cctposting_stat3,cctposting_stat,6,3
+Flat list all fields,61,Ord.Post.Stat.,XSAUF,ord_post_stat3,ord_post_stat,6,3
+Flat list all fields,62,ProjPost. Stat,XSPRO,projpost_stat3,projpost_stat,6,3
+Flat list all fields,63,PA Post. Stat.,XSERG,pa_post_stat3,pa_post_stat,6,3
+Flat list all fields,64,Fiscal Year,GJAHR,fiscal_year3,fiscal_year,6,3
+Flat list all fields,65,Post prev. per.,XRUEM,post_prev_per3,post_prev_per,6,3
+Flat list all fields,66,Pst.to pr. year,XRUEJ,pst_to_pr_year3,pst_to_pr_year,6,3
+Flat list all fields,67,Company Code,BUKRS,company_code3,company_code,6,3
+Flat list all fields,68,Document Number,BELNR,document_number3,document_number,6,3
+Flat list all fields,69,Line item,BUZEI,line_item3,line_item,6,3
+Flat list all fields,70,Document Number (2),BELUM,document_number_23,document_number_2,6,3
+Flat list all fields,71,Line item (2),BUZUM,line_item_23,line_item_2,6,3
+Flat list all fields,72,Reservation,RSNUM,reservation3,reservation,6,3
+Flat list all fields,73,Item No.Stock Transfer Reserv.,RSPOS,item_no_stock_transfer_reserv3,item_no_stock_transfer_reserv,6,3
+Flat list all fields,74,Final Issue,KZEAR,final_issue3,final_issue,6,3
+Flat list all fields,75,Quantity (2),PBAMG,quantity_23,quantity_2,6,3
+Flat list all fields,76,Stat. relevant,KZSTR,stat_relevant3,stat_relevant,6,3
+Flat list all fields,77,Receiving Material,UMMAT,receiving_material3,receiving_material,6,3
+Flat list all fields,78,Receiving Plant,UMWRK,receiving_plant3,receiving_plant,6,3
+Flat list all fields,79,Receiving SLoc.,UMLGO,receiving_sloc3,receiving_sloc,6,3
+Flat list all fields,80,Receiving Batch,UMCHA,receiving_batch3,receiving_batch,6,3
+Flat list all fields,81,Restricted-Use,UMZST,restricted_use3,restricted_use,6,3
+Flat list all fields,82,StKeyTferBatch,UMZUS,stkeytferbatch3,stkeytferbatch,6,3
+Flat list all fields,83,Val. Type Tfr.,UMBAR,val_type_tfr3,val_type_tfr,6,3
+Flat list all fields,84,SpInd. Stck Tfr,UMSOK,spind_stck_tfr3,spind_stck_tfr,6,3
+Flat list all fields,85,Movement ind.,KZBEW,movement_ind3,movement_ind,6,3
+Flat list all fields,86,Consumption,KZVBR,consumption3,consumption,6,3
+Flat list all fields,87,Receipt Ind.,KZZUG,receipt_ind3,receipt_ind,6,3
+Flat list all fields,88,GR non-valuated,WEUNB,gr_non_valuated3,gr_non_valuated,6,3
+Flat list all fields,89,No. of pallets,PALAN,no_of_pallets3,no_of_pallets,6,3
+Flat list all fields,90,Warehouse No.,LGNUM,warehouse_no3,warehouse_no,6,3
+Flat list all fields,91,Storage Type,LGTYP,storage_type3,storage_type,6,3
+Flat list all fields,92,Storage Bin,LGPLA,storage_bin3,storage_bin,6,3
+Flat list all fields,93,Stock Category,BESTQ,stock_category3,stock_category,6,3
+Flat list all fields,94,Movement Type (2),BWLVS,movement_type_23,movement_type_2,6,3
+Flat list all fields,95,TR Number,TBNUM,tr_number3,tr_number,6,3
+Flat list all fields,96,TR Item,TBPOS,tr_item3,tr_item,6,3
+Flat list all fields,97,Posting in WM,XBLVS,posting_in_wm3,posting_in_wm,6,3
+Flat list all fields,98,Int.st.pst.src.,VSCHN,int_st_pst_src3,int_st_pst_src,6,3
+Flat list all fields,99,Inter.post.dest,NSCHN,inter_post_dest3,inter_post_dest,6,3
+Flat list all fields,100,Dynamic bin,DYPLA,dynamic_bin3,dynamic_bin,6,3
+Flat list all fields,101,Posting Chge No,UBNUM,posting_chge_no3,posting_chge_no,6,3
+Flat list all fields,102,Trnsfr Priority,TBPRI,trnsfr_priority3,trnsfr_priority,6,3
+Flat list all fields,103,TO Number,TANUM,to_number3,to_number,6,3
+Flat list all fields,104,No. of GR Slips,WEANZ,no_of_gr_slips3,no_of_gr_slips,6,3
+Flat list all fields,105,Reason for Mvmt,GRUND,reason_for_mvmt3,reason_for_mvmt,6,3
+Flat list all fields,106,Shipping Instr.,EVERS,shipping_instr3,shipping_instr,6,3
+Flat list all fields,107,Compliance,EVERE,compliance3,compliance,6,3
+Flat list all fields,108,Real Estate Key,IMKEY,real_estate_key3,real_estate_key,6,3
+Flat list all fields,109,Cost Object,KSTRG,cost_object3,cost_object,6,3
+Flat list all fields,110,Profit. segment,PAOBJNR,profit_segment3,profit_segment,6,3
+Flat list all fields,111,Profit Center,PRCTR,profit_center3,profit_center,6,3
+Flat list all fields,112,WBS Element,PS_PSP_PNR,wbs_element3,wbs_element,6,3
+Flat list all fields,113,Network,NPLNR,network3,network,6,3
+Flat list all fields,114,Plan no.f.oper.,AUFPL,plan_no_f_oper3,plan_no_f_oper,6,3
+Flat list all fields,115,Counter,APLZL,counter3,counter,6,3
+Flat list all fields,116,Item Number,AUFPS,item_number3,item_number,6,3
+Flat list all fields,117,Partner,VPTNR,partner3,partner,6,3
+Flat list all fields,118,Commitment Item,FIPOS,commitment_item3,commitment_item,6,3
+Flat list all fields,119,G/L Account,SAKTO,g_l_account3,g_l_account,6,3
+Flat list all fields,120,Qty in OUn,BSTMG,qty_in_oun3,qty_in_oun,6,3
+Flat list all fields,121,Order Unit,BSTME,order_unit3,order_unit,6,3
+Flat list all fields,122,RevGR desp. IR,XWSBR,revgr_desp_ir3,revgr_desp_ir,6,3
+Flat list all fields,123,Vendor (2),EMLIF,vendor_23,vendor_2,6,3
+Flat list all fields,124,TIP_TRAB,TIP_TRAB,tip_trab3,tip_trab,6,3
+Flat list all fields,125,Ext. Amount LC,EXBWR,ext_amount_lc3,ext_amount_lc,6,3
+Flat list all fields,126,SalVal inc. VAT,VKWRT,salval_inc_vat3,salval_inc_vat,6,3
+Flat list all fields,127,Promotion,AKTNR,promotion3,promotion,6,3
+Flat list all fields,128,Seq.No.Acc.Ass.,ZEKKN,seq_no_acc_ass3,seq_no_acc_ass,6,3
+Flat list all fields,129,SLED/BBD,VFDAT,sled_bbd3,sled_bbd,6,3
+Flat list all fields,130,Int.object no.,CUOBJ_CH,int_object_no3,int_object_no,6,3
+Flat list all fields,131,Sales Value,EXVKW,sales_value3,sales_value,6,3
+Flat list all fields,132,Partner PC,PPRCTR,partner_pc3,partner_pc,6,3
+Flat list all fields,133,Record type,RSART,record_type3,record_type,6,3
+Flat list all fields,134,Fund,GEBER,fund3,fund,6,3
+Flat list all fields,135,Funds Center,FISTL,funds_center3,funds_center,6,3
+Flat list all fields,136,Stock Mat.,MATBF,stock_mat3,stock_mat,6,3
+Flat list all fields,137,Receiving Material (2),UMMAB,receiving_material_23,receiving_material_2,6,3
+Flat list all fields,138,Quantity string,BUSTM,quantity_string3,quantity_string,6,3
+Flat list all fields,139,Value String,BUSTW,value_string3,value_string,6,3
+Flat list all fields,140,Qty updating,MENGU,qty_updating3,qty_updating,6,3
+Flat list all fields,141,Value Update,WERTU,value_update3,value_update,6,3
+Flat list all fields,142,Valuated stock,LBKUM,valuated_stock3,valuated_stock,6,3
+Flat list all fields,143,Total value,SALK3,total_value3,total_value,6,3
+Flat list all fields,144,Price Control,VPRSV,price_control3,price_control,6,3
+Flat list all fields,145,Functional Area,FKBER,functional_area3,functional_area,6,3
+Flat list all fields,146,Reference Date,DABRBZ,reference_date3,reference_date,6,3
+Flat list all fields,147,SalVal w/o VAT,VKWRA,salval_w_o_vat3,salval_w_o_vat,6,3
+Flat list all fields,148,Reference Date (2),DABRZ,reference_date_23,reference_date_2,6,3
+Flat list all fields,149,Automatic PO,XBEAU,automatic_po3,automatic_po,6,3
+Flat list all fields,150,Del. Note Qty,LSMNG,del_note_qty3,del_note_qty,6,3
+Flat list all fields,151,Del. Note Unit,LSMEH,del_note_unit3,del_note_unit,6,3
+Flat list all fields,152,Valuation,KZBWS,valuation3,valuation,6,3
+Flat list all fields,153,Status GR Doc.,QINSPST,status_gr_doc3,status_gr_doc,6,3
+Flat list all fields,154,Original line item (2),URZEI,original_line_item_23,original_line_item_2,6,3
+Flat list all fields,155,Alt. base amnt.,J_1BEXBASE,alt_base_amnt3,alt_base_amnt,6,3
+Flat list all fields,156,Tax code,MWSKZ,tax_code3,tax_code,6,3
+Flat list all fields,157,Tax Jur.,TXJCD,tax_jur3,tax_jur,6,3
+Flat list all fields,158,MPN Material,EMATN,mpn_material3,mpn_material,6,3
+Flat list all fields,159,GI-reval. o.k.,J_1AGIRUPD,gi_reval_o_k3,gi_reval_o_k,6,3
+Flat list all fields,160,Tax code (2),VKMWS,tax_code_23,tax_code_2,6,3
+Flat list all fields,161,Date of Manuf.,HSDAT,date_of_manuf3,date_of_manuf,6,3
+Flat list all fields,162,Staging Ind.,BERKZ,staging_ind3,staging_ind,6,3
+Flat list all fields,163,Sales Order (2),MAT_KDAUF,sales_order_23,sales_order_2,6,3
+Flat list all fields,164,Sales order item (2),MAT_KDPOS,sales_order_item_23,sales_order_item_2,6,3
+Flat list all fields,165,WBS Element (2),MAT_PSPNR,wbs_element_23,wbs_element_2,6,3
+Flat list all fields,166,Calcn of val.Open,XWOFF,calcn_of_val_open3,calcn_of_val_open,6,3
+Flat list all fields,167,Acctg Indicator,BEMOT,acctg_indicator3,acctg_indicator,6,3
+Flat list all fields,168,Business Proc.,PRZNR,business_proc3,business_proc,6,3
+Flat list all fields,169,Suppl. Vendor,LLIEF,suppl_vendor3,suppl_vendor,6,3
+Flat list all fields,170,Activity Type,LSTAR,activity_type3,activity_type,6,3
+Flat list all fields,171,Vendor stk val.,XOBEW,vendor_stk_val3,vendor_stk_val,6,3
+Flat list all fields,172,Grant,GRANT_NBR,grant3,grant,6,3
+Flat list all fields,173,Stock Type Mod.,ZUSTD_T156M,stock_type_mod3,stock_type_mod,6,3
+Flat list all fields,174,GTS Stock Type,SPE_GTS_STOCK_TY,gts_stock_type3,gts_stock_type,6,3
+Flat list all fields,175,Earmarked Funds,KBLNR,earmarked_funds3,earmarked_funds,6,3
+Flat list all fields,176,Document item,KBLPOS,document_item3,document_item,6,3
+Flat list all fields,177,Multi Acct Assgt,XMACC,multi_acct_assgt3,multi_acct_assgt,6,3
+Flat list all fields,178,Trans./Event Type,VGART_MKPF,trans_event_type1,trans_event_type,2,1
+Flat list all fields,179,Posting Date,BUDAT_MKPF,posting_date4,posting_date,8,4
+Flat list all fields,180,Entry Date,CPUDT_MKPF,entry_date1,entry_date,2,1
+Flat list all fields,181,Time of Entry,CPUTM_MKPF,time_of_entry1,time_of_entry,2,1
+Flat list all fields,182,User name,USNAM_MKPF,user_name3,user_name,6,3
+Flat list all fields,183,Reference,XBLNR_MKPF,reference3,reference,6,3
+Flat list all fields,184,Transaction Code,TCODE2_MKPF,transaction_code3,transaction_code,6,3
+Flat list all fields,185,Delivery,VBELN_IM,delivery3,delivery,6,3
+Flat list all fields,186,Item (2),VBELP_IM,item_23,item_2,6,3
+Flat list all fields,187,Stock Segment,SGT_SCAT,stock_segment3,stock_segment,6,3
+Flat list all fields,188,Rec. Stock Seg,SGT_UMSCAT,rec_stock_seg3,rec_stock_seg,6,3
+Flat list all fields,189,Reqmnt Segment,SGT_RCAT,reqmnt_segment3,reqmnt_segment,6,3
+Flat list all fields,190,/BEV2/ED_KZ_VER (ED Status),,bev2_ed_kz_ver_ed_status3,bev2_ed_kz_ver_ed_status,6,3
+Flat list all fields,191,/BEV2/ED_USER (User),,bev2_ed_user_user3,bev2_ed_user_user,6,3
+Flat list all fields,192,/BEV2/ED_AEDAT (Chngd),,bev2_ed_aedat_chngd3,bev2_ed_aedat_chngd,6,3
+Flat list all fields,193,/BEV2/ED_AETIM (Time),,bev2_ed_aetim_time3,bev2_ed_aetim_time,6,3
+Flat list all fields,194,Owner of stock,DISUB_OWNER,owner_of_stock3,owner_of_stock,6,3
+Flat list all fields,195,Compl Ind.,COMPL_MARK,compl_ind3,compl_ind,6,3
+Flat list all fields,196,Do Not Adj. CRQ,FZGLS_MARK,do_not_adj_crq3,do_not_adj_crq,6,3
+Flat list all fields,197,Adjust Item,ETANP_MARK,adjust_item3,adjust_item,6,3
+Flat list all fields,198,Dialog box,POPUP_MARK,dialog_box3,dialog_box,6,3
+Flat list all fields,199,Non-deductible,OINAVNW,non_deductible3,non_deductible,6,3
+Flat list all fields,200,CondKey,OICONDCOD,condkey3,condkey,6,3
+Flat list all fields,201,CondKey (2),CONDI,condkey_23,condkey_2,6,3
+Flat list all fields,202,Posting Date (2),BUDAT,posting_date_22,posting_date_2,4,2
+Flat list all fields,203,Posting Date (3),BUDAT,posting_date_31,posting_date_3,2,1
+Flat list all fields,204,Reference (2),XBLNR,reference_21,reference_2,2,1
+Flat list all fields,205,Description,MAKTX,description1,description,2,1
+Flat list all fields,206,Name 1,NAME1,name_11,name_1,2,1
+Flat list all fields,207,Mvt Type Text,BTEXT,mvt_type_text1,mvt_type_text,2,1
+Flat list all fields,208,Doc.Header Text,BKTXT,doc_header_text1,doc_header_text,2,1
+Flat list all fields,209,Document Date,BLDAT,document_date1,document_date,2,1
+Flat list all fields,210,Entry Date (2),CPUDT,entry_date_21,entry_date_2,2,1
+Flat list all fields,211,Time of Entry (2),CPUTM,time_of_entry_21,time_of_entry_2,2,1
+Flat list all fields,212,Smart Number,LONGNUM,smart_number1,smart_number,2,1
+Flat list all fields,213,Oper./Act.,VORNR,oper_act1,oper_act,2,1
+Flat list all fields,214,WBS Element (3),PSPID,wbs_element_31,wbs_element_3,2,1
+Flat list all fields,215,User name (2),USNAM,user_name_21,user_name_2,2,1
+Flat list all fields,216,Trans./Event Type (2),VGART,trans_event_type_21,trans_event_type_2,2,1
+Flat list all fields,217,GR/GI Slip No.,XABLN,gr_gi_slip_no1,gr_gi_slip_no,2,1
+,1,Material Document,MBLNR,material_document4,material_document,6,4
+,1,Material Document,MBLNR,material_document5,material_document,6,5
+,1,Material Doc.,MBLNR,material_doc2,material_doc,2,2
+,1,Material Document,MBLNR,material_document6,material_document,6,6
+,2,Material Doc. Year,MJAHR,material_doc_year4,material_doc_year,6,4
+,2,Material Doc. Year,MJAHR,material_doc_year5,material_doc_year,6,5
+,2,Mat. Doc. Year,MJAHR,mat_doc_year2,mat_doc_year,2,2
+,2,Material Doc. Year,MJAHR,material_doc_year6,material_doc_year,6,6
+,3,Material Doc.Item,ZEILE,material_doc_item4,material_doc_item,6,4
+,3,Material Doc.Item,ZEILE,material_doc_item5,material_doc_item,6,5
+,3,Posting Date,BUDAT,posting_date5,posting_date,8,5
+,3,Material Doc.Item,ZEILE,material_doc_item6,material_doc_item,6,6
+,4,Line ID,LINE_ID,line_id4,line_id,6,4
+,4,Line ID,LINE_ID,line_id5,line_id,6,5
+,4,Line ID,LINE_ID,line_id6,line_id,6,6
+,5,Parent ID,PARENT_ID,parent_id4,parent_id,6,4
+,5,Parent ID,PARENT_ID,parent_id5,parent_id,6,5
+,5,Parent ID,PARENT_ID,parent_id6,parent_id,6,6
+,6,Level,LINE_DEPTH,level4,level,6,4
+,6,Level,LINE_DEPTH,level5,level,6,5
+,6,Level,LINE_DEPTH,level6,level,6,6
+,7,Original Line Item,MAA_URZEI,original_line_item4,original_line_item,6,4
+,7,Original Line Item,MAA_URZEI,original_line_item5,original_line_item,6,5
+,7,Original Line Item,MAA_URZEI,original_line_item6,original_line_item,6,6
+,8,Movement Type,BWART,movement_type4,movement_type,6,4
+,8,Movement Type,BWART,movement_type5,movement_type,6,5
+,8,Movement Type,BWART,movement_type6,movement_type,6,6
+,9,Auto. created,XAUTO,auto_created4,auto_created,6,4
+,9,Auto. created,XAUTO,auto_created5,auto_created,6,5
+,9,Auto. created,XAUTO,auto_created6,auto_created,6,6
+,10,Material,MATNR,material4,material,6,4
+,10,Material,MATNR,material5,material,6,5
+,10,Material,MATNR,material6,material,6,6
+,11,Plant,WERKS,plant4,plant,6,4
+,11,Plant,WERKS,plant5,plant,6,5
+,11,Plant,WERKS,plant6,plant,6,6
+,12,Stor. Location,LGORT,stor_location4,stor_location,6,4
+,12,Stor. Location,LGORT,stor_location5,stor_location,6,5
+,12,Stor. Location,LGORT,stor_location6,stor_location,6,6
+,13,Batch,CHARG,batch4,batch,6,4
+,13,Batch,CHARG,batch5,batch,6,5
+,13,Batch,CHARG,batch6,batch,6,6
+,14,Stock Type,INSMK,stock_type4,stock_type,6,4
+,14,Stock Type,INSMK,stock_type5,stock_type,6,5
+,14,Stock Type,INSMK,stock_type6,stock_type,6,6
+,15,Status key,ZUSCH,status_key4,status_key,6,4
+,15,Status key,ZUSCH,status_key5,status_key,6,5
+,15,Status key,ZUSCH,status_key6,status_key,6,6
+,16,Batch restr.,ZUSTD,batch_restr4,batch_restr,6,4
+,16,Batch restr.,ZUSTD,batch_restr5,batch_restr,6,5
+,16,Batch restr.,ZUSTD,batch_restr6,batch_restr,6,6
+,17,Special Stock,SOBKZ,special_stock4,special_stock,6,4
+,17,Special Stock,SOBKZ,special_stock5,special_stock,6,5
+,17,Special Stock,SOBKZ,special_stock6,special_stock,6,6
+,18,Vendor,LIFNR,vendor4,vendor,6,4
+,18,Vendor,LIFNR,vendor5,vendor,6,5
+,18,Vendor,LIFNR,vendor6,vendor,6,6
+,19,Customer,KUNNR,customer4,customer,6,4
+,19,Customer,KUNNR,customer5,customer,6,5
+,19,Customer,KUNNR,customer6,customer,6,6
+,20,Sales Order,KDAUF,sales_order4,sales_order,6,4
+,20,Sales Order,KDAUF,sales_order5,sales_order,6,5
+,20,Sales Order,KDAUF,sales_order6,sales_order,6,6
+,21,Sales Order Item,KDPOS,sales_order_item4,sales_order_item,6,4
+,21,Sales Order Item,KDPOS,sales_order_item5,sales_order_item,6,5
+,21,Sales Order Item,KDPOS,sales_order_item6,sales_order_item,6,6
+,22,SOrder Schedule,KDEIN,sorder_schedule4,sorder_schedule,6,4
+,22,SOrder Schedule,KDEIN,sorder_schedule5,sorder_schedule,6,5
+,22,SOrder Schedule,KDEIN,sorder_schedule6,sorder_schedule,6,6
+,23,Distribution,PLPLA,distribution4,distribution,6,4
+,23,Distribution,PLPLA,distribution5,distribution,6,5
+,23,Distribution,PLPLA,distribution6,distribution,6,6
+,24,Debit/Credit,SHKZG,debit_credit4,debit_credit,6,4
+,24,Debit/Credit,SHKZG,debit_credit5,debit_credit,6,5
+,24,Debit/Credit,SHKZG,debit_credit6,debit_credit,6,6
+,25,Currency,WAERS,currency4,currency,6,4
+,25,Currency,WAERS,currency5,currency,6,5
+,25,Currency,WAERS,currency6,currency,6,6
+,26,Amount in LC,DMBTR,amount_in_lc4,amount_in_lc,6,4
+,26,Amount in LC,DMBTR,amount_in_lc5,amount_in_lc,6,5
+,26,Amount in LC,DMBTR,amount_in_lc6,amount_in_lc,6,6
+,27,Delivery costs,BNBTR,delivery_costs4,delivery_costs,6,4
+,27,Delivery costs,BNBTR,delivery_costs5,delivery_costs,6,5
+,27,Delivery costs,BNBTR,delivery_costs6,delivery_costs,6,6
+,28,Amount,BUALT,amount4,amount,6,4
+,28,Amount,BUALT,amount5,amount,6,5
+,28,Amount,BUALT,amount6,amount,6,6
+,29,D/C ind. reval.,SHKUM,d_c_ind_reval4,d_c_ind_reval,6,4
+,29,D/C ind. reval.,SHKUM,d_c_ind_reval5,d_c_ind_reval,6,5
+,29,D/C ind. reval.,SHKUM,d_c_ind_reval6,d_c_ind_reval,6,6
+,30,Revaluation,DMBUM,revaluation4,revaluation,6,4
+,30,Revaluation,DMBUM,revaluation5,revaluation,6,5
+,30,Revaluation,DMBUM,revaluation6,revaluation,6,6
+,31,Valuation Type,BWTAR,valuation_type4,valuation_type,6,4
+,31,Valuation Type,BWTAR,valuation_type5,valuation_type,6,5
+,31,Valuation Type,BWTAR,valuation_type6,valuation_type,6,6
+,32,Quantity,MENGE,quantity4,quantity,6,4
+,32,Quantity,MENGE,quantity5,quantity,6,5
+,32,Quantity,MENGE,quantity6,quantity,6,6
+,33,Base Unit,MEINS,base_unit4,base_unit,6,4
+,33,Base Unit,MEINS,base_unit5,base_unit,6,5
+,33,Base Unit,MEINS,base_unit6,base_unit,6,6
+,34,Quantity in UnE,ERFMG,quantity_in_une4,quantity_in_une,6,4
+,34,Quantity in UnE,ERFMG,quantity_in_une5,quantity_in_une,6,5
+,34,Quantity in UnE,ERFMG,quantity_in_une6,quantity_in_une,6,6
+,35,Unit of Entry,ERFME,unit_of_entry4,unit_of_entry,6,4
+,35,Unit of Entry,ERFME,unit_of_entry5,unit_of_entry,6,5
+,35,Unit of Entry,ERFME,unit_of_entry6,unit_of_entry,6,6
+,36,Qty in OPUn,BPMNG,qty_in_opun4,qty_in_opun,6,4
+,36,Qty in OPUn,BPMNG,qty_in_opun5,qty_in_opun,6,5
+,36,Qty in OPUn,BPMNG,qty_in_opun6,qty_in_opun,6,6
+,37,Order Price Un.,BPRME,order_price_un4,order_price_un,6,4
+,37,Order Price Un.,BPRME,order_price_un5,order_price_un,6,5
+,37,Order Price Un.,BPRME,order_price_un6,order_price_un,6,6
+,38,Purchase Order,EBELN,purchase_order4,purchase_order,6,4
+,38,Purchase Order,EBELN,purchase_order5,purchase_order,6,5
+,38,Purchase Order,EBELN,purchase_order6,purchase_order,6,6
+,39,Item,EBELP,item4,item,6,4
+,39,Item,EBELP,item5,item,6,5
+,39,Item,EBELP,item6,item,6,6
+,40,Fisc.yr.ref.doc,LFBJA,fisc_yr_ref_doc4,fisc_yr_ref_doc,6,4
+,40,Fisc.yr.ref.doc,LFBJA,fisc_yr_ref_doc5,fisc_yr_ref_doc,6,5
+,40,Fisc.yr.ref.doc,LFBJA,fisc_yr_ref_doc6,fisc_yr_ref_doc,6,6
+,41,Reference Doc.,LFBNR,reference_doc4,reference_doc,6,4
+,41,Reference Doc.,LFBNR,reference_doc5,reference_doc,6,5
+,41,Reference Doc.,LFBNR,reference_doc6,reference_doc,6,6
+,42,Ref. Doc. Item,LFPOS,ref_doc_item4,ref_doc_item,6,4
+,42,Ref. Doc. Item,LFPOS,ref_doc_item5,ref_doc_item,6,5
+,42,Ref. Doc. Item,LFPOS,ref_doc_item6,ref_doc_item,6,6
+,43,Material Doc. Year (2),SJAHR,material_doc_year_24,material_doc_year_2,6,4
+,43,Material Doc. Year (2),SJAHR,material_doc_year_25,material_doc_year_2,6,5
+,43,Material Doc. Year (2),SJAHR,material_doc_year_26,material_doc_year_2,6,6
+,44,Material Document (2),SMBLN,material_document_24,material_document_2,6,4
+,44,Material Document (2),SMBLN,material_document_25,material_document_2,6,5
+,44,Material Document (2),SMBLN,material_document_26,material_document_2,6,6
+,45,Material Doc.Item (2),SMBLP,material_doc_item_24,material_doc_item_2,6,4
+,45,Material Doc.Item (2),SMBLP,material_doc_item_25,material_doc_item_2,6,5
+,45,Material Doc.Item (2),SMBLP,material_doc_item_26,material_doc_item_2,6,6
+,46,Deliv. Compl.,ELIKZ,deliv_compl4,deliv_compl,6,4
+,46,Deliv. Compl.,ELIKZ,deliv_compl5,deliv_compl,6,5
+,46,Deliv. Compl.,ELIKZ,deliv_compl6,deliv_compl,6,6
+,47,Text,SGTXT,text4,text,6,4
+,47,Text,SGTXT,text5,text,6,5
+,47,Text,SGTXT,text6,text,6,6
+,48,Equipment,EQUNR,equipment4,equipment,6,4
+,48,Equipment,EQUNR,equipment5,equipment,6,5
+,48,Equipment,EQUNR,equipment6,equipment,6,6
+,49,Recipient,WEMPF,recipient4,recipient,6,4
+,49,Recipient,WEMPF,recipient5,recipient,6,5
+,49,Recipient,WEMPF,recipient6,recipient,6,6
+,50,Unloading Point,ABLAD,unloading_point4,unloading_point,6,4
+,50,Unloading Point,ABLAD,unloading_point5,unloading_point,6,5
+,50,Unloading Point,ABLAD,unloading_point6,unloading_point,6,6
+,51,Business Area,GSBER,business_area4,business_area,6,4
+,51,Business Area,GSBER,business_area5,business_area,6,5
+,51,Business Area,GSBER,business_area6,business_area,6,6
+,52,CO Area,KOKRS,co_area4,co_area,6,4
+,52,CO Area,KOKRS,co_area5,co_area,6,5
+,52,CO Area,KOKRS,co_area6,co_area,6,6
+,53,Trdg Part.BA,PARGB,trdg_part_ba4,trdg_part_ba,6,4
+,53,Trdg Part.BA,PARGB,trdg_part_ba5,trdg_part_ba,6,5
+,53,Trdg Part.BA,PARGB,trdg_part_ba6,trdg_part_ba,6,6
+,54,Clearing CoCode,PARBU,clearing_cocode4,clearing_cocode,6,4
+,54,Clearing CoCode,PARBU,clearing_cocode5,clearing_cocode,6,5
+,54,Clearing CoCode,PARBU,clearing_cocode6,clearing_cocode,6,6
+,55,Cost Center,KOSTL,cost_center4,cost_center,6,4
+,55,Cost Center,KOSTL,cost_center5,cost_center,6,5
+,55,Cost Center,KOSTL,cost_center6,cost_center,6,6
+,56,not in use,PROJN,not_in_use4,not_in_use,6,4
+,56,not in use,PROJN,not_in_use5,not_in_use,6,5
+,56,not in use,PROJN,not_in_use6,not_in_use,6,6
+,57,Order,AUFNR,order4,order,6,4
+,57,Order,AUFNR,order5,order,6,5
+,57,Order,AUFNR,order6,order,6,6
+,58,Asset,ANLN1,asset4,asset,6,4
+,58,Asset,ANLN1,asset5,asset,6,5
+,58,Asset,ANLN1,asset6,asset,6,6
+,59,Subnumber,ANLN2,subnumber4,subnumber,6,4
+,59,Subnumber,ANLN2,subnumber5,subnumber,6,5
+,59,Subnumber,ANLN2,subnumber6,subnumber,6,6
+,60,CCtPosting Stat,XSKST,cctposting_stat4,cctposting_stat,6,4
+,60,CCtPosting Stat,XSKST,cctposting_stat5,cctposting_stat,6,5
+,60,CCtPosting Stat,XSKST,cctposting_stat6,cctposting_stat,6,6
+,61,Ord.Post.Stat.,XSAUF,ord_post_stat4,ord_post_stat,6,4
+,61,Ord.Post.Stat.,XSAUF,ord_post_stat5,ord_post_stat,6,5
+,61,Ord.Post.Stat.,XSAUF,ord_post_stat6,ord_post_stat,6,6
+,62,ProjPost. Stat,XSPRO,projpost_stat4,projpost_stat,6,4
+,62,ProjPost. Stat,XSPRO,projpost_stat5,projpost_stat,6,5
+,62,ProjPost. Stat,XSPRO,projpost_stat6,projpost_stat,6,6
+,63,PA Post. Stat.,XSERG,pa_post_stat4,pa_post_stat,6,4
+,63,PA Post. Stat.,XSERG,pa_post_stat5,pa_post_stat,6,5
+,63,PA Post. Stat.,XSERG,pa_post_stat6,pa_post_stat,6,6
+,64,Fiscal Year,GJAHR,fiscal_year4,fiscal_year,6,4
+,64,Fiscal Year,GJAHR,fiscal_year5,fiscal_year,6,5
+,64,Fiscal Year,GJAHR,fiscal_year6,fiscal_year,6,6
+,65,Post prev. per.,XRUEM,post_prev_per4,post_prev_per,6,4
+,65,Post prev. per.,XRUEM,post_prev_per5,post_prev_per,6,5
+,65,Post prev. per.,XRUEM,post_prev_per6,post_prev_per,6,6
+,66,Pst.to pr. year,XRUEJ,pst_to_pr_year4,pst_to_pr_year,6,4
+,66,Pst.to pr. year,XRUEJ,pst_to_pr_year5,pst_to_pr_year,6,5
+,66,Pst.to pr. year,XRUEJ,pst_to_pr_year6,pst_to_pr_year,6,6
+,67,Company Code,BUKRS,company_code4,company_code,6,4
+,67,Company Code,BUKRS,company_code5,company_code,6,5
+,67,Company Code,BUKRS,company_code6,company_code,6,6
+,68,Document Number,BELNR,document_number4,document_number,6,4
+,68,Document Number,BELNR,document_number5,document_number,6,5
+,68,Document Number,BELNR,document_number6,document_number,6,6
+,69,Line item,BUZEI,line_item4,line_item,6,4
+,69,Line item,BUZEI,line_item5,line_item,6,5
+,69,Line item,BUZEI,line_item6,line_item,6,6
+,70,Document Number (2),BELUM,document_number_24,document_number_2,6,4
+,70,Document Number (2),BELUM,document_number_25,document_number_2,6,5
+,70,Document Number (2),BELUM,document_number_26,document_number_2,6,6
+,71,Line item (2),BUZUM,line_item_24,line_item_2,6,4
+,71,Line item (2),BUZUM,line_item_25,line_item_2,6,5
+,71,Line item (2),BUZUM,line_item_26,line_item_2,6,6
+,72,Reservation,RSNUM,reservation4,reservation,6,4
+,72,Reservation,RSNUM,reservation5,reservation,6,5
+,72,Reservation,RSNUM,reservation6,reservation,6,6
+,73,Item No.Stock Transfer Reserv.,RSPOS,item_no_stock_transfer_reserv4,item_no_stock_transfer_reserv,6,4
+,73,Item No.Stock Transfer Reserv.,RSPOS,item_no_stock_transfer_reserv5,item_no_stock_transfer_reserv,6,5
+,73,Item No.Stock Transfer Reserv.,RSPOS,item_no_stock_transfer_reserv6,item_no_stock_transfer_reserv,6,6
+,74,Final Issue,KZEAR,final_issue4,final_issue,6,4
+,74,Final Issue,KZEAR,final_issue5,final_issue,6,5
+,74,Final Issue,KZEAR,final_issue6,final_issue,6,6
+,75,Quantity (2),PBAMG,quantity_24,quantity_2,6,4
+,75,Quantity (2),PBAMG,quantity_25,quantity_2,6,5
+,75,Quantity (2),PBAMG,quantity_26,quantity_2,6,6
+,76,Stat. relevant,KZSTR,stat_relevant4,stat_relevant,6,4
+,76,Stat. relevant,KZSTR,stat_relevant5,stat_relevant,6,5
+,76,Stat. relevant,KZSTR,stat_relevant6,stat_relevant,6,6
+,77,Receiving Material,UMMAT,receiving_material4,receiving_material,6,4
+,77,Receiving Material,UMMAT,receiving_material5,receiving_material,6,5
+,77,Receiving Material,UMMAT,receiving_material6,receiving_material,6,6
+,78,Receiving Plant,UMWRK,receiving_plant4,receiving_plant,6,4
+,78,Receiving Plant,UMWRK,receiving_plant5,receiving_plant,6,5
+,78,Receiving Plant,UMWRK,receiving_plant6,receiving_plant,6,6
+,79,Receiving SLoc.,UMLGO,receiving_sloc4,receiving_sloc,6,4
+,79,Receiving SLoc.,UMLGO,receiving_sloc5,receiving_sloc,6,5
+,79,Receiving SLoc.,UMLGO,receiving_sloc6,receiving_sloc,6,6
+,80,Receiving Batch,UMCHA,receiving_batch4,receiving_batch,6,4
+,80,Receiving Batch,UMCHA,receiving_batch5,receiving_batch,6,5
+,80,Receiving Batch,UMCHA,receiving_batch6,receiving_batch,6,6
+,81,Restricted-Use,UMZST,restricted_use4,restricted_use,6,4
+,81,Restricted-Use,UMZST,restricted_use5,restricted_use,6,5
+,81,Restricted-Use,UMZST,restricted_use6,restricted_use,6,6
+,82,StKeyTferBatch,UMZUS,stkeytferbatch4,stkeytferbatch,6,4
+,82,StKeyTferBatch,UMZUS,stkeytferbatch5,stkeytferbatch,6,5
+,82,StKeyTferBatch,UMZUS,stkeytferbatch6,stkeytferbatch,6,6
+,83,Val. Type Tfr.,UMBAR,val_type_tfr4,val_type_tfr,6,4
+,83,Val. Type Tfr.,UMBAR,val_type_tfr5,val_type_tfr,6,5
+,83,Val. Type Tfr.,UMBAR,val_type_tfr6,val_type_tfr,6,6
+,84,SpInd. Stck Tfr,UMSOK,spind_stck_tfr4,spind_stck_tfr,6,4
+,84,SpInd. Stck Tfr,UMSOK,spind_stck_tfr5,spind_stck_tfr,6,5
+,84,SpInd. Stck Tfr,UMSOK,spind_stck_tfr6,spind_stck_tfr,6,6
+,85,Movement ind.,KZBEW,movement_ind4,movement_ind,6,4
+,85,Movement ind.,KZBEW,movement_ind5,movement_ind,6,5
+,85,Movement ind.,KZBEW,movement_ind6,movement_ind,6,6
+,86,Consumption,KZVBR,consumption4,consumption,6,4
+,86,Consumption,KZVBR,consumption5,consumption,6,5
+,86,Consumption,KZVBR,consumption6,consumption,6,6
+,87,Receipt Ind.,KZZUG,receipt_ind4,receipt_ind,6,4
+,87,Receipt Ind.,KZZUG,receipt_ind5,receipt_ind,6,5
+,87,Receipt Ind.,KZZUG,receipt_ind6,receipt_ind,6,6
+,88,GR non-valuated,WEUNB,gr_non_valuated4,gr_non_valuated,6,4
+,88,GR non-valuated,WEUNB,gr_non_valuated5,gr_non_valuated,6,5
+,88,GR non-valuated,WEUNB,gr_non_valuated6,gr_non_valuated,6,6
+,89,No. of pallets,PALAN,no_of_pallets4,no_of_pallets,6,4
+,89,No. of pallets,PALAN,no_of_pallets5,no_of_pallets,6,5
+,89,No. of pallets,PALAN,no_of_pallets6,no_of_pallets,6,6
+,90,Warehouse No.,LGNUM,warehouse_no4,warehouse_no,6,4
+,90,Warehouse No.,LGNUM,warehouse_no5,warehouse_no,6,5
+,90,Warehouse No.,LGNUM,warehouse_no6,warehouse_no,6,6
+,91,Storage Type,LGTYP,storage_type4,storage_type,6,4
+,91,Storage Type,LGTYP,storage_type5,storage_type,6,5
+,91,Storage Type,LGTYP,storage_type6,storage_type,6,6
+,92,Storage Bin,LGPLA,storage_bin4,storage_bin,6,4
+,92,Storage Bin,LGPLA,storage_bin5,storage_bin,6,5
+,92,Storage Bin,LGPLA,storage_bin6,storage_bin,6,6
+,93,Stock Category,BESTQ,stock_category4,stock_category,6,4
+,93,Stock Category,BESTQ,stock_category5,stock_category,6,5
+,93,Stock Category,BESTQ,stock_category6,stock_category,6,6
+,94,Movement Type (2),BWLVS,movement_type_24,movement_type_2,6,4
+,94,Movement Type (2),BWLVS,movement_type_25,movement_type_2,6,5
+,94,Movement Type (2),BWLVS,movement_type_26,movement_type_2,6,6
+,95,TR Number,TBNUM,tr_number4,tr_number,6,4
+,95,TR Number,TBNUM,tr_number5,tr_number,6,5
+,95,TR Number,TBNUM,tr_number6,tr_number,6,6
+,96,TR Item,TBPOS,tr_item4,tr_item,6,4
+,96,TR Item,TBPOS,tr_item5,tr_item,6,5
+,96,TR Item,TBPOS,tr_item6,tr_item,6,6
+,97,Posting in WM,XBLVS,posting_in_wm4,posting_in_wm,6,4
+,97,Posting in WM,XBLVS,posting_in_wm5,posting_in_wm,6,5
+,97,Posting in WM,XBLVS,posting_in_wm6,posting_in_wm,6,6
+,98,Int.st.pst.src.,VSCHN,int_st_pst_src4,int_st_pst_src,6,4
+,98,Int.st.pst.src.,VSCHN,int_st_pst_src5,int_st_pst_src,6,5
+,98,Int.st.pst.src.,VSCHN,int_st_pst_src6,int_st_pst_src,6,6
+,99,Inter.post.dest,NSCHN,inter_post_dest4,inter_post_dest,6,4
+,99,Inter.post.dest,NSCHN,inter_post_dest5,inter_post_dest,6,5
+,99,Inter.post.dest,NSCHN,inter_post_dest6,inter_post_dest,6,6
+,100,Dynamic bin,DYPLA,dynamic_bin4,dynamic_bin,6,4
+,100,Dynamic bin,DYPLA,dynamic_bin5,dynamic_bin,6,5
+,100,Dynamic bin,DYPLA,dynamic_bin6,dynamic_bin,6,6
+,101,Posting Chge No,UBNUM,posting_chge_no4,posting_chge_no,6,4
+,101,Posting Chge No,UBNUM,posting_chge_no5,posting_chge_no,6,5
+,101,Posting Chge No,UBNUM,posting_chge_no6,posting_chge_no,6,6
+,102,Trnsfr Priority,TBPRI,trnsfr_priority4,trnsfr_priority,6,4
+,102,Trnsfr Priority,TBPRI,trnsfr_priority5,trnsfr_priority,6,5
+,102,Trnsfr Priority,TBPRI,trnsfr_priority6,trnsfr_priority,6,6
+,103,TO Number,TANUM,to_number4,to_number,6,4
+,103,TO Number,TANUM,to_number5,to_number,6,5
+,103,TO Number,TANUM,to_number6,to_number,6,6
+,104,No. of GR Slips,WEANZ,no_of_gr_slips4,no_of_gr_slips,6,4
+,104,No. of GR Slips,WEANZ,no_of_gr_slips5,no_of_gr_slips,6,5
+,104,No. of GR Slips,WEANZ,no_of_gr_slips6,no_of_gr_slips,6,6
+,105,Reason for Mvmt,GRUND,reason_for_mvmt4,reason_for_mvmt,6,4
+,105,Reason for Mvmt,GRUND,reason_for_mvmt5,reason_for_mvmt,6,5
+,105,Reason for Mvmt,GRUND,reason_for_mvmt6,reason_for_mvmt,6,6
+,106,Shipping Instr.,EVERS,shipping_instr4,shipping_instr,6,4
+,106,Shipping Instr.,EVERS,shipping_instr5,shipping_instr,6,5
+,106,Shipping Instr.,EVERS,shipping_instr6,shipping_instr,6,6
+,107,Compliance,EVERE,compliance4,compliance,6,4
+,107,Compliance,EVERE,compliance5,compliance,6,5
+,107,Compliance,EVERE,compliance6,compliance,6,6
+,108,Real Estate Key,IMKEY,real_estate_key4,real_estate_key,6,4
+,108,Real Estate Key,IMKEY,real_estate_key5,real_estate_key,6,5
+,108,Real Estate Key,IMKEY,real_estate_key6,real_estate_key,6,6
+,109,Cost Object,KSTRG,cost_object4,cost_object,6,4
+,109,Cost Object,KSTRG,cost_object5,cost_object,6,5
+,109,Cost Object,KSTRG,cost_object6,cost_object,6,6
+,110,Profit. segment,PAOBJNR,profit_segment4,profit_segment,6,4
+,110,Profit. segment,PAOBJNR,profit_segment5,profit_segment,6,5
+,110,Profit. segment,PAOBJNR,profit_segment6,profit_segment,6,6
+,111,Profit Center,PRCTR,profit_center4,profit_center,6,4
+,111,Profit Center,PRCTR,profit_center5,profit_center,6,5
+,111,Profit Center,PRCTR,profit_center6,profit_center,6,6
+,112,WBS Element,PS_PSP_PNR,wbs_element4,wbs_element,6,4
+,112,WBS Element,PS_PSP_PNR,wbs_element5,wbs_element,6,5
+,112,WBS Element,PS_PSP_PNR,wbs_element6,wbs_element,6,6
+,113,Network,NPLNR,network4,network,6,4
+,113,Network,NPLNR,network5,network,6,5
+,113,Network,NPLNR,network6,network,6,6
+,114,Plan no.f.oper.,AUFPL,plan_no_f_oper4,plan_no_f_oper,6,4
+,114,Plan no.f.oper.,AUFPL,plan_no_f_oper5,plan_no_f_oper,6,5
+,114,Plan no.f.oper.,AUFPL,plan_no_f_oper6,plan_no_f_oper,6,6
+,115,Counter,APLZL,counter4,counter,6,4
+,115,Counter,APLZL,counter5,counter,6,5
+,115,Counter,APLZL,counter6,counter,6,6
+,116,Item Number,AUFPS,item_number4,item_number,6,4
+,116,Item Number,AUFPS,item_number5,item_number,6,5
+,116,Item Number,AUFPS,item_number6,item_number,6,6
+,117,Partner,VPTNR,partner4,partner,6,4
+,117,Partner,VPTNR,partner5,partner,6,5
+,117,Partner,VPTNR,partner6,partner,6,6
+,118,Commitment Item,FIPOS,commitment_item4,commitment_item,6,4
+,118,Commitment Item,FIPOS,commitment_item5,commitment_item,6,5
+,118,Commitment Item,FIPOS,commitment_item6,commitment_item,6,6
+,119,G/L Account,SAKTO,g_l_account4,g_l_account,6,4
+,119,G/L Account,SAKTO,g_l_account5,g_l_account,6,5
+,119,G/L Account,SAKTO,g_l_account6,g_l_account,6,6
+,120,Qty in OUn,BSTMG,qty_in_oun4,qty_in_oun,6,4
+,120,Qty in OUn,BSTMG,qty_in_oun5,qty_in_oun,6,5
+,120,Qty in OUn,BSTMG,qty_in_oun6,qty_in_oun,6,6
+,121,Order Unit,BSTME,order_unit4,order_unit,6,4
+,121,Order Unit,BSTME,order_unit5,order_unit,6,5
+,121,Order Unit,BSTME,order_unit6,order_unit,6,6
+,122,RevGR desp. IR,XWSBR,revgr_desp_ir4,revgr_desp_ir,6,4
+,122,RevGR desp. IR,XWSBR,revgr_desp_ir5,revgr_desp_ir,6,5
+,122,RevGR desp. IR,XWSBR,revgr_desp_ir6,revgr_desp_ir,6,6
+,123,Vendor (2),EMLIF,vendor_24,vendor_2,6,4
+,123,Vendor (2),EMLIF,vendor_25,vendor_2,6,5
+,123,Vendor (2),EMLIF,vendor_26,vendor_2,6,6
+,124,TIP_TRAB,TIP_TRAB,tip_trab4,tip_trab,6,4
+,124,TIP_TRAB,TIP_TRAB,tip_trab5,tip_trab,6,5
+,124,TIP_TRAB,TIP_TRAB,tip_trab6,tip_trab,6,6
+,125,Ext. Amount LC,EXBWR,ext_amount_lc4,ext_amount_lc,6,4
+,125,Ext. Amount LC,EXBWR,ext_amount_lc5,ext_amount_lc,6,5
+,125,Ext. Amount LC,EXBWR,ext_amount_lc6,ext_amount_lc,6,6
+,126,SalVal inc. VAT,VKWRT,salval_inc_vat4,salval_inc_vat,6,4
+,126,SalVal inc. VAT,VKWRT,salval_inc_vat5,salval_inc_vat,6,5
+,126,SalVal inc. VAT,VKWRT,salval_inc_vat6,salval_inc_vat,6,6
+,127,Promotion,AKTNR,promotion4,promotion,6,4
+,127,Promotion,AKTNR,promotion5,promotion,6,5
+,127,Promotion,AKTNR,promotion6,promotion,6,6
+,128,Seq.No.Acc.Ass.,ZEKKN,seq_no_acc_ass4,seq_no_acc_ass,6,4
+,128,Seq.No.Acc.Ass.,ZEKKN,seq_no_acc_ass5,seq_no_acc_ass,6,5
+,128,Seq.No.Acc.Ass.,ZEKKN,seq_no_acc_ass6,seq_no_acc_ass,6,6
+,129,SLED/BBD,VFDAT,sled_bbd4,sled_bbd,6,4
+,129,SLED/BBD,VFDAT,sled_bbd5,sled_bbd,6,5
+,129,SLED/BBD,VFDAT,sled_bbd6,sled_bbd,6,6
+,130,Int.object no.,CUOBJ_CH,int_object_no4,int_object_no,6,4
+,130,Int.object no.,CUOBJ_CH,int_object_no5,int_object_no,6,5
+,130,Int.object no.,CUOBJ_CH,int_object_no6,int_object_no,6,6
+,131,Sales Value,EXVKW,sales_value4,sales_value,6,4
+,131,Sales Value,EXVKW,sales_value5,sales_value,6,5
+,131,Sales Value,EXVKW,sales_value6,sales_value,6,6
+,132,Partner PC,PPRCTR,partner_pc4,partner_pc,6,4
+,132,Partner PC,PPRCTR,partner_pc5,partner_pc,6,5
+,132,Partner PC,PPRCTR,partner_pc6,partner_pc,6,6
+,133,Record type,RSART,record_type4,record_type,6,4
+,133,Record type,RSART,record_type5,record_type,6,5
+,133,Record type,RSART,record_type6,record_type,6,6
+,134,Fund,GEBER,fund4,fund,6,4
+,134,Fund,GEBER,fund5,fund,6,5
+,134,Fund,GEBER,fund6,fund,6,6
+,135,Funds Center,FISTL,funds_center4,funds_center,6,4
+,135,Funds Center,FISTL,funds_center5,funds_center,6,5
+,135,Funds Center,FISTL,funds_center6,funds_center,6,6
+,136,Stock Mat.,MATBF,stock_mat4,stock_mat,6,4
+,136,Stock Mat.,MATBF,stock_mat5,stock_mat,6,5
+,136,Stock Mat.,MATBF,stock_mat6,stock_mat,6,6
+,137,Receiving Material (2),UMMAB,receiving_material_24,receiving_material_2,6,4
+,137,Receiving Material (2),UMMAB,receiving_material_25,receiving_material_2,6,5
+,137,Receiving Material (2),UMMAB,receiving_material_26,receiving_material_2,6,6
+,138,Quantity string,BUSTM,quantity_string4,quantity_string,6,4
+,138,Quantity string,BUSTM,quantity_string5,quantity_string,6,5
+,138,Quantity string,BUSTM,quantity_string6,quantity_string,6,6
+,139,Value String,BUSTW,value_string4,value_string,6,4
+,139,Value String,BUSTW,value_string5,value_string,6,5
+,139,Value String,BUSTW,value_string6,value_string,6,6
+,140,Qty updating,MENGU,qty_updating4,qty_updating,6,4
+,140,Qty updating,MENGU,qty_updating5,qty_updating,6,5
+,140,Qty updating,MENGU,qty_updating6,qty_updating,6,6
+,141,Value Update,WERTU,value_update4,value_update,6,4
+,141,Value Update,WERTU,value_update5,value_update,6,5
+,141,Value Update,WERTU,value_update6,value_update,6,6
+,142,Valuated stock,LBKUM,valuated_stock4,valuated_stock,6,4
+,142,Valuated stock,LBKUM,valuated_stock5,valuated_stock,6,5
+,142,Valuated stock,LBKUM,valuated_stock6,valuated_stock,6,6
+,143,Total value,SALK3,total_value4,total_value,6,4
+,143,Total value,SALK3,total_value5,total_value,6,5
+,143,Total value,SALK3,total_value6,total_value,6,6
+,144,Price Control,VPRSV,price_control4,price_control,6,4
+,144,Price Control,VPRSV,price_control5,price_control,6,5
+,144,Price Control,VPRSV,price_control6,price_control,6,6
+,145,Functional Area,FKBER,functional_area4,functional_area,6,4
+,145,Functional Area,FKBER,functional_area5,functional_area,6,5
+,145,Functional Area,FKBER,functional_area6,functional_area,6,6
+,146,Reference Date,DABRBZ,reference_date4,reference_date,6,4
+,146,Reference Date,DABRBZ,reference_date5,reference_date,6,5
+,146,Reference Date,DABRBZ,reference_date6,reference_date,6,6
+,147,SalVal w/o VAT,VKWRA,salval_w_o_vat4,salval_w_o_vat,6,4
+,147,SalVal w/o VAT,VKWRA,salval_w_o_vat5,salval_w_o_vat,6,5
+,147,SalVal w/o VAT,VKWRA,salval_w_o_vat6,salval_w_o_vat,6,6
+,148,Reference Date (2),DABRZ,reference_date_24,reference_date_2,6,4
+,148,Reference Date (2),DABRZ,reference_date_25,reference_date_2,6,5
+,148,Reference Date (2),DABRZ,reference_date_26,reference_date_2,6,6
+,149,Automatic PO,XBEAU,automatic_po4,automatic_po,6,4
+,149,Automatic PO,XBEAU,automatic_po5,automatic_po,6,5
+,149,Automatic PO,XBEAU,automatic_po6,automatic_po,6,6
+,150,Del. Note Qty,LSMNG,del_note_qty4,del_note_qty,6,4
+,150,Del. Note Qty,LSMNG,del_note_qty5,del_note_qty,6,5
+,150,Del. Note Qty,LSMNG,del_note_qty6,del_note_qty,6,6
+,151,Del. Note Unit,LSMEH,del_note_unit4,del_note_unit,6,4
+,151,Del. Note Unit,LSMEH,del_note_unit5,del_note_unit,6,5
+,151,Del. Note Unit,LSMEH,del_note_unit6,del_note_unit,6,6
+,152,Valuation,KZBWS,valuation4,valuation,6,4
+,152,Valuation,KZBWS,valuation5,valuation,6,5
+,152,Valuation,KZBWS,valuation6,valuation,6,6
+,153,Status GR Doc.,QINSPST,status_gr_doc4,status_gr_doc,6,4
+,153,Status GR Doc.,QINSPST,status_gr_doc5,status_gr_doc,6,5
+,153,Status GR Doc.,QINSPST,status_gr_doc6,status_gr_doc,6,6
+,154,Original line item (2),URZEI,original_line_item_24,original_line_item_2,6,4
+,154,Original line item (2),URZEI,original_line_item_25,original_line_item_2,6,5
+,154,Original line item (2),URZEI,original_line_item_26,original_line_item_2,6,6
+,155,Alt. base amnt.,J_1BEXBASE,alt_base_amnt4,alt_base_amnt,6,4
+,155,Alt. base amnt.,J_1BEXBASE,alt_base_amnt5,alt_base_amnt,6,5
+,155,Alt. base amnt.,J_1BEXBASE,alt_base_amnt6,alt_base_amnt,6,6
+,156,Tax code,MWSKZ,tax_code4,tax_code,6,4
+,156,Tax code,MWSKZ,tax_code5,tax_code,6,5
+,156,Tax code,MWSKZ,tax_code6,tax_code,6,6
+,157,Tax Jur.,TXJCD,tax_jur4,tax_jur,6,4
+,157,Tax Jur.,TXJCD,tax_jur5,tax_jur,6,5
+,157,Tax Jur.,TXJCD,tax_jur6,tax_jur,6,6
+,158,MPN Material,EMATN,mpn_material4,mpn_material,6,4
+,158,MPN Material,EMATN,mpn_material5,mpn_material,6,5
+,158,MPN Material,EMATN,mpn_material6,mpn_material,6,6
+,159,GI-reval. o.k.,J_1AGIRUPD,gi_reval_o_k4,gi_reval_o_k,6,4
+,159,GI-reval. o.k.,J_1AGIRUPD,gi_reval_o_k5,gi_reval_o_k,6,5
+,159,GI-reval. o.k.,J_1AGIRUPD,gi_reval_o_k6,gi_reval_o_k,6,6
+,160,Tax code (2),VKMWS,tax_code_24,tax_code_2,6,4
+,160,Tax code (2),VKMWS,tax_code_25,tax_code_2,6,5
+,160,Tax code (2),VKMWS,tax_code_26,tax_code_2,6,6
+,161,Date of Manuf.,HSDAT,date_of_manuf4,date_of_manuf,6,4
+,161,Date of Manuf.,HSDAT,date_of_manuf5,date_of_manuf,6,5
+,161,Date of Manuf.,HSDAT,date_of_manuf6,date_of_manuf,6,6
+,162,Staging Ind.,BERKZ,staging_ind4,staging_ind,6,4
+,162,Staging Ind.,BERKZ,staging_ind5,staging_ind,6,5
+,162,Staging Ind.,BERKZ,staging_ind6,staging_ind,6,6
+,163,Sales Order (2),MAT_KDAUF,sales_order_24,sales_order_2,6,4
+,163,Sales Order (2),MAT_KDAUF,sales_order_25,sales_order_2,6,5
+,163,Sales Order (2),MAT_KDAUF,sales_order_26,sales_order_2,6,6
+,164,Sales order item (2),MAT_KDPOS,sales_order_item_24,sales_order_item_2,6,4
+,164,Sales order item (2),MAT_KDPOS,sales_order_item_25,sales_order_item_2,6,5
+,164,Sales order item (2),MAT_KDPOS,sales_order_item_26,sales_order_item_2,6,6
+,165,WBS Element (2),MAT_PSPNR,wbs_element_24,wbs_element_2,6,4
+,165,WBS Element (2),MAT_PSPNR,wbs_element_25,wbs_element_2,6,5
+,165,WBS Element (2),MAT_PSPNR,wbs_element_26,wbs_element_2,6,6
+,166,Calcn of val.Open,XWOFF,calcn_of_val_open4,calcn_of_val_open,6,4
+,166,Calcn of val.Open,XWOFF,calcn_of_val_open5,calcn_of_val_open,6,5
+,166,Calcn of val.Open,XWOFF,calcn_of_val_open6,calcn_of_val_open,6,6
+,167,Acctg Indicator,BEMOT,acctg_indicator4,acctg_indicator,6,4
+,167,Acctg Indicator,BEMOT,acctg_indicator5,acctg_indicator,6,5
+,167,Acctg Indicator,BEMOT,acctg_indicator6,acctg_indicator,6,6
+,168,Business Proc.,PRZNR,business_proc4,business_proc,6,4
+,168,Business Proc.,PRZNR,business_proc5,business_proc,6,5
+,168,Business Proc.,PRZNR,business_proc6,business_proc,6,6
+,169,Suppl. Vendor,LLIEF,suppl_vendor4,suppl_vendor,6,4
+,169,Suppl. Vendor,LLIEF,suppl_vendor5,suppl_vendor,6,5
+,169,Suppl. Vendor,LLIEF,suppl_vendor6,suppl_vendor,6,6
+,170,Activity Type,LSTAR,activity_type4,activity_type,6,4
+,170,Activity Type,LSTAR,activity_type5,activity_type,6,5
+,170,Activity Type,LSTAR,activity_type6,activity_type,6,6
+,171,Vendor stk val.,XOBEW,vendor_stk_val4,vendor_stk_val,6,4
+,171,Vendor stk val.,XOBEW,vendor_stk_val5,vendor_stk_val,6,5
+,171,Vendor stk val.,XOBEW,vendor_stk_val6,vendor_stk_val,6,6
+,172,Grant,GRANT_NBR,grant4,grant,6,4
+,172,Grant,GRANT_NBR,grant5,grant,6,5
+,172,Grant,GRANT_NBR,grant6,grant,6,6
+,173,Stock Type Mod.,ZUSTD_T156M,stock_type_mod4,stock_type_mod,6,4
+,173,Stock Type Mod.,ZUSTD_T156M,stock_type_mod5,stock_type_mod,6,5
+,173,Stock Type Mod.,ZUSTD_T156M,stock_type_mod6,stock_type_mod,6,6
+,174,GTS Stock Type,SPE_GTS_STOCK_TY,gts_stock_type4,gts_stock_type,6,4
+,174,GTS Stock Type,SPE_GTS_STOCK_TY,gts_stock_type5,gts_stock_type,6,5
+,174,GTS Stock Type,SPE_GTS_STOCK_TY,gts_stock_type6,gts_stock_type,6,6
+,175,Earmarked Funds,KBLNR,earmarked_funds4,earmarked_funds,6,4
+,175,Earmarked Funds,KBLNR,earmarked_funds5,earmarked_funds,6,5
+,175,Earmarked Funds,KBLNR,earmarked_funds6,earmarked_funds,6,6
+,176,Document item,KBLPOS,document_item4,document_item,6,4
+,176,Document item,KBLPOS,document_item5,document_item,6,5
+,176,Document item,KBLPOS,document_item6,document_item,6,6
+,177,Multi Acct Assgt,XMACC,multi_acct_assgt4,multi_acct_assgt,6,4
+,177,Multi Acct Assgt,XMACC,multi_acct_assgt5,multi_acct_assgt,6,5
+,177,Multi Acct Assgt,XMACC,multi_acct_assgt6,multi_acct_assgt,6,6
+,178,Trans./Ev. Type,VGART_MKPF,trans_ev_type3,trans_ev_type,4,3
+,178,Trans./Event Type,VGART_MKPF,trans_event_type2,trans_event_type,2,2
+,178,Trans./Ev. Type,VGART_MKPF,trans_ev_type4,trans_ev_type,4,4
+,179,Posting Date,BUDAT_MKPF,posting_date6,posting_date,8,6
+,179,Posting Date,BUDAT_MKPF,posting_date7,posting_date,8,7
+,179,Posting Date,BUDAT_MKPF,posting_date8,posting_date,8,8
+,180,Entered on,CPUDT_MKPF,entered_on3,entered_on,4,3
+,180,Entry Date,CPUDT_MKPF,entry_date2,entry_date,2,2
+,180,Entered on,CPUDT_MKPF,entered_on4,entered_on,4,4
+,181,Entered at,CPUTM_MKPF,entered_at3,entered_at,4,3
+,181,Time of Entry,CPUTM_MKPF,time_of_entry2,time_of_entry,2,2
+,181,Entered at,CPUTM_MKPF,entered_at4,entered_at,4,4
+,182,User name,USNAM_MKPF,user_name4,user_name,6,4
+,182,User name,USNAM_MKPF,user_name5,user_name,6,5
+,182,User name,USNAM_MKPF,user_name6,user_name,6,6
+,183,Reference,XBLNR_MKPF,reference4,reference,6,4
+,183,Reference,XBLNR_MKPF,reference5,reference,6,5
+,183,Reference,XBLNR_MKPF,reference6,reference,6,6
+,184,Transaction Code,TCODE2_MKPF,transaction_code4,transaction_code,6,4
+,184,Transaction Code,TCODE2_MKPF,transaction_code5,transaction_code,6,5
+,184,Transaction Code,TCODE2_MKPF,transaction_code6,transaction_code,6,6
+,185,Delivery,VBELN_IM,delivery4,delivery,6,4
+,185,Delivery,VBELN_IM,delivery5,delivery,6,5
+,185,Delivery,VBELN_IM,delivery6,delivery,6,6
+,186,Item (2),VBELP_IM,item_24,item_2,6,4
+,186,Item (2),VBELP_IM,item_25,item_2,6,5
+,186,Item (2),VBELP_IM,item_26,item_2,6,6
+,187,Stock Segment,SGT_SCAT,stock_segment4,stock_segment,6,4
+,187,Stock Segment,SGT_SCAT,stock_segment5,stock_segment,6,5
+,187,Stock Segment,SGT_SCAT,stock_segment6,stock_segment,6,6
+,188,Rec. Stock Seg,SGT_UMSCAT,rec_stock_seg4,rec_stock_seg,6,4
+,188,Rec. Stock Seg,SGT_UMSCAT,rec_stock_seg5,rec_stock_seg,6,5
+,188,Rec. Stock Seg,SGT_UMSCAT,rec_stock_seg6,rec_stock_seg,6,6
+,189,Reqmnt Segment,SGT_RCAT,reqmnt_segment4,reqmnt_segment,6,4
+,189,Reqmnt Segment,SGT_RCAT,reqmnt_segment5,reqmnt_segment,6,5
+,189,Reqmnt Segment,SGT_RCAT,reqmnt_segment6,reqmnt_segment,6,6
+,190,/BEV2/ED_KZ_VER (ED Status),,bev2_ed_kz_ver_ed_status4,bev2_ed_kz_ver_ed_status,6,4
+,190,/BEV2/ED_KZ_VER (ED Status),,bev2_ed_kz_ver_ed_status5,bev2_ed_kz_ver_ed_status,6,5
+,190,/BEV2/ED_KZ_VER (ED Status),,bev2_ed_kz_ver_ed_status6,bev2_ed_kz_ver_ed_status,6,6
+,191,/BEV2/ED_USER (User),,bev2_ed_user_user4,bev2_ed_user_user,6,4
+,191,/BEV2/ED_USER (User),,bev2_ed_user_user5,bev2_ed_user_user,6,5
+,191,/BEV2/ED_USER (User),,bev2_ed_user_user6,bev2_ed_user_user,6,6
+,192,/BEV2/ED_AEDAT (Chngd),,bev2_ed_aedat_chngd4,bev2_ed_aedat_chngd,6,4
+,192,/BEV2/ED_AEDAT (Chngd),,bev2_ed_aedat_chngd5,bev2_ed_aedat_chngd,6,5
+,192,/BEV2/ED_AEDAT (Chngd),,bev2_ed_aedat_chngd6,bev2_ed_aedat_chngd,6,6
+,193,/BEV2/ED_AETIM (Time),,bev2_ed_aetim_time4,bev2_ed_aetim_time,6,4
+,193,/BEV2/ED_AETIM (Time),,bev2_ed_aetim_time5,bev2_ed_aetim_time,6,5
+,193,/BEV2/ED_AETIM (Time),,bev2_ed_aetim_time6,bev2_ed_aetim_time,6,6
+,194,Owner of stock,DISUB_OWNER,owner_of_stock4,owner_of_stock,6,4
+,194,Owner of stock,DISUB_OWNER,owner_of_stock5,owner_of_stock,6,5
+,194,Owner of stock,DISUB_OWNER,owner_of_stock6,owner_of_stock,6,6
+,195,Compl Ind.,COMPL_MARK,compl_ind4,compl_ind,6,4
+,195,Compl Ind.,COMPL_MARK,compl_ind5,compl_ind,6,5
+,195,Compl Ind.,COMPL_MARK,compl_ind6,compl_ind,6,6
+,196,Do Not Adj. CRQ,FZGLS_MARK,do_not_adj_crq4,do_not_adj_crq,6,4
+,196,Do Not Adj. CRQ,FZGLS_MARK,do_not_adj_crq5,do_not_adj_crq,6,5
+,196,Do Not Adj. CRQ,FZGLS_MARK,do_not_adj_crq6,do_not_adj_crq,6,6
+,197,Adjust Item,ETANP_MARK,adjust_item4,adjust_item,6,4
+,197,Adjust Item,ETANP_MARK,adjust_item5,adjust_item,6,5
+,197,Adjust Item,ETANP_MARK,adjust_item6,adjust_item,6,6
+,198,Dialog box,POPUP_MARK,dialog_box4,dialog_box,6,4
+,198,Dialog box,POPUP_MARK,dialog_box5,dialog_box,6,5
+,198,Dialog box,POPUP_MARK,dialog_box6,dialog_box,6,6
+,199,Non-deductible,OINAVNW,non_deductible4,non_deductible,6,4
+,199,Non-deductible,OINAVNW,non_deductible5,non_deductible,6,5
+,199,Non-deductible,OINAVNW,non_deductible6,non_deductible,6,6
+,200,CondKey,OICONDCOD,condkey4,condkey,6,4
+,200,CondKey,OICONDCOD,condkey5,condkey,6,5
+,200,CondKey,OICONDCOD,condkey6,condkey,6,6
+,201,CondKey (2),CONDI,condkey_24,condkey_2,6,4
+,201,CondKey (2),CONDI,condkey_25,condkey_2,6,5
+,201,CondKey (2),CONDI,condkey_26,condkey_2,6,6
+,202,Posting Date (2),BUDAT,posting_date_23,posting_date_2,4,3
+,202,Posting Date (2),BUDAT,posting_date_24,posting_date_2,4,4
+,203,Posting Date (3),BUDAT,posting_date_32,posting_date_3,2,2
+,204,Reference (2),XBLNR,reference_22,reference_2,2,2
+,205,Description,MAKTX,description2,description,2,2
+,206,Name 1,NAME1,name_12,name_1,2,2
+,207,Mvt Type Text,BTEXT,mvt_type_text2,mvt_type_text,2,2
+,208,Doc.Header Text,BKTXT,doc_header_text2,doc_header_text,2,2
+,209,Document Date,BLDAT,document_date2,document_date,2,2
+,210,Entry Date (2),CPUDT,entry_date_22,entry_date_2,2,2
+,211,Time of Entry (2),CPUTM,time_of_entry_22,time_of_entry_2,2,2
+,212,Smart Number,LONGNUM,smart_number2,smart_number,2,2
+,213,Oper./Act.,VORNR,oper_act2,oper_act,2,2
+,214,WBS Element (3),PSPID,wbs_element_32,wbs_element_3,2,2
+,215,User name (2),USNAM,user_name_22,user_name_2,2,2
+,216,Trans./Event Type (2),VGART,trans_event_type_22,trans_event_type_2,2,2
+,217,GR/GI Slip No.,XABLN,gr_gi_slip_no2,gr_gi_slip_no,2,2

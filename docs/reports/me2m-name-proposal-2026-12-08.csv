@@ -1,0 +1,712 @@
+target,sap_table,sap_field,proposed_name,basis,package_name,sap_label,postgres_type,filled_6400,rows_6400,filled_1885,rows_1885
+purchasing.document_item (ME2M list rows),ME2M_LIST,BEDAT,purchase_order_date,APPROVED_REUSE,purchase_order_date,Document Date; Doc. Date,date,1965021,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,EBELN,purchasing_document_number,APPROVED_REUSE,purchasing_document_number,Purchasing Document; Purchasing Doc.,text,1965021,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,EBELP,purchasing_document_item,APPROVED_REUSE,purchasing_document_item,Item; Item (EBELP),text,1965021,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,EMATN,material_code,APPROVED_REUSE,material_code,Material,text,1257115,1965021,5013,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,TXZ01,item_short_text,APPROVED_REUSE,item_short_text,Short Text,text,1964231,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,MENGE,order_quantity,APPROVED_REUSE,order_quantity,Order Quantity; PO Quantity,"numeric(15,3)",1920461,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,MGLIEF,quantity_still_to_deliver,APPROVED_REUSE,quantity_still_to_deliver,Still to be delivered (qty); Still to deliv.,"numeric(15,3)",1920450,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,MGINV,quantity_still_to_invoice,APPROVED_REUSE,quantity_still_to_invoice,Still to be invoiced (qty); Still to be invoiced,"numeric(15,3)",1920450,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,MEINS,order_unit_of_measure,APPROVED_REUSE,order_unit_of_measure,Order Unit; OUn,text,1920448,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,WERKS,plant_code,APPROVED_REUSE,plant_code,Plant; Plnt,varchar(10),1926331,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,MATKL,material_group_code,APPROVED_REUSE,material_group_code,Material Group; Matl Group,text,1920448,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,KONNR,outline_agreement_number,APPROVED_REUSE,outline_agreement_number,Outline Agreement; Agreement,text,59027,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,VENDOR_NAME,vendor_name,APPROVED_REUSE,vendor_account_name,Name of Vendor; Vendor,text,1920454,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,LGORT,storage_location_code,APPROVED_REUSE,storage_location_code,Storage Location; Stor. Location,varchar(10),1166473,1965021,4981,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,EKGRP,purchasing_group_code,APPROVED_REUSE,purchasing_group_code,Purchasing Group; Purch. Group,varchar(10),1920523,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,NETPR,net_price_amount,APPROVED_REUSE,net_price_amount,Net price; Net Price,"numeric(23,2)",1920502,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,WAERS,document_currency_code,APPROVED_REUSE,document_currency_code,Currency; Document Currency,varchar(3),1965000,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,PEINH,price_unit,APPROVED_REUSE,price_unit,Price Unit; Per,integer,1920523,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,BSART,purchasing_document_type,APPROVED_REUSE,purchasing_document_type,Purchasing Doc. Type; Document Type,text,1920523,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,BSTYP,purchasing_document_category,APPROVED_REUSE,purchasing_document_category,Purch. Doc. Category; Doc. Category,text,1920523,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,SUPERFIELD,vendor_or_supplying_plant,APPROVED_REUSE,vendor_or_supplying_plant,Vendor/supplying plant; Vendor/suppl. plant,text,1920454,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,EKORG,purchasing_organization_code,APPROVED_REUSE,purchasing_organization_code,Purch. Organization; Purchasing Org.,varchar(10),1920523,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,ICON_PO_HIST,purchase_order_history_icon,APPROVED_REUSE,purchase_order_history_icon,PO history/release documentation; POH/release docu.,text,0,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,LOEKZ,deletion_indicator_item,APPROVED_REUSE,deletion_indicator_item,Deletion Indicator; Deletion Ind. (LOEKZ),text,359175,1965021,1659,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,PSTYP,item_category_purchasing,APPROVED_REUSE,item_category_purchasing,Item Category; Item Category (PSTYP),text,1920523,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,EPSTP,item_category_external,APPROVED_REUSE,item_category_external,Item Category; Item Category (EPSTP),text,1013440,1965021,793,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,KNTTP,account_assignment_category,APPROVED_REUSE,account_assignment_category,Acct Assignment Cat.; Acct Assgt Cat.,text,728430,1965021,3705,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,BEDNR,requirement_tracking_number,APPROVED_REUSE,requirement_tracking_number,Req. Tracking Number; Tracking Number,text,44221,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,LAGMG,quantity_in_stockkeeping_unit,APPROVED_REUSE,quantity_in_stockkeeping_unit,Quantity in SKU; Quantity,"numeric(15,3)",1272676,1965021,5013,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,LMEIN,stockkeeping_unit,APPROVED_REUSE,stockkeeping_unit,Stockkeeping unit; SKU,text,1212611,1965021,5013,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,KTPNR,principal_agreement_item,APPROVED_REUSE,principal_agreement_item,Principal Agmt Item; Agreement Item,text,230302,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,KTWRT,target_value_header_amount,APPROVED_REUSE,target_value_header_amount,Target Val. (Header); Target Value,"numeric(23,2)",1920502,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,OFZWT,total_open_value_amount,APPROVED_REUSE,total_open_value_amount,Total open value; TotOpenVal,"numeric(23,2)",1920502,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,KTWTO,open_value_amount,APPROVED_REUSE,open_value_amount,Open value,"numeric(23,2)",1920502,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,KTWTR,released_value_amount,APPROVED_REUSE,released_value_amount,Released value; Rel. value,"numeric(23,2)",1920502,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,KTMNG,target_quantity,APPROVED_REUSE,target_quantity,Target Quantity; Quantity,"numeric(15,3)",1920450,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,OFZMG,open_target_quantity,APPROVED_REUSE,open_target_quantity,Open Target Quantity; Open Target Qty,"numeric(15,3)",1920450,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,KTMGR,quantity_released_to_date,APPROVED_REUSE,quantity_released_to_date,Qty Released to Date; Release Qty,"numeric(15,3)",1920450,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,KDATB,validity_period_start_date,APPROVED_REUSE,validity_period_start_date,Validity Per. Start; Validity Start,date,47726,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,KDATE,validity_period_end_date,APPROVED_REUSE,validity_period_end_date,Validity Period End; Validity End,date,47723,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,WTLIEF,value_still_to_deliver,APPROVED_REUSE,value_still_to_deliver,Still to be delivered (value); Still to be deliv.,"numeric(23,2)",1920502,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,WTINV,value_still_to_invoice,APPROVED_REUSE,value_still_to_invoice,Still to be invoiced (val.); Still to be inv.,"numeric(23,2)",1920502,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,AGDAT,quotation_deadline_date,APPROVED_REUSE,quotation_deadline_date,Quotation Deadline; Quot. Deadline,date,0,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,STATU,rfq_status,APPROVED_REUSE,rfq_status,RFQ status; S,text,0,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,SUBMI,collective_number,APPROVED_REUSE,collective_number,Collective Number; Collective No.,text,228229,1965021,14,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,AZPOS,number_of_positions,APPROVED_REUSE,number_of_positions,No. of Positions; Number,text,1920523,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,BSAKZ,control_indicator,APPROVED_REUSE,control_indicator,Control indicator; Control,text,983579,1965021,793,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,INFNR,purchasing_info_record,APPROVED_REUSE,purchasing_info_record,Purchasing Info Rec.; Info Record,text,840879,1965021,3160,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,PACKNO,package_number,APPROVED_REUSE,package_number,Package number; Number,text,182943,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,FRGGR,release_group,APPROVED_REUSE,release_group,Release group; Grp,text,63790,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,FRGSX,release_strategy,APPROVED_REUSE,release_strategy,Release Strategy; Rel. Strategy,text,63790,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,FRGZU,release_state,APPROVED_REUSE,release_status,Release status; Rel.stat,text,62330,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,FRGKE,release_indicator,APPROVED_REUSE,release_indicator,Release indicator; Release ind.,text,63790,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,RESLO,issuing_storage_location,APPROVED_REUSE,issuing_storage_location,Issuing Storage Loc.; Iss. Stor. Loc.,text,952915,1965021,4862,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,BPRME,order_price_unit,APPROVED_REUSE,order_price_unit,Order Price Unit; Order Price Un.,text,1920459,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,MWSKZ,tax_code,APPROVED_REUSE,tax_code,Tax code; EKKN-MWSKZ,text,1439836,1965021,1420,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,TXJCD,tax_jurisdiction_code,APPROVED_REUSE,tax_jurisdiction_code,Tax Jurisdiction; Tax Jur.,text,138137,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,NETWR,net_order_value_amount,APPROVED_REUSE,net_order_value_amount,Net Order Value; Net Value,"numeric(23,2)",1920502,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,MEMORY,incomplete_indicator,APPROVED_REUSE,incomplete_indicator,Incomplete; I,text,6050,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,LAMNG,notified_quantity,APPROVED_REUSE,notified_quantity,Notified Quantity; Notified Qty,"numeric(15,3)",1920450,1965021,8719,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,SGT_SCAT,stock_segment,APPROVED_REUSE,stock_segment,Stock Segment; Stk Seg.,text,0,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,SGT_RCAT,requirement_segment,APPROVED_REUSE,requirement_segment,Requirement Segment; Reqmnt Segment,text,0,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,EXLIN,configurable_item_number,APPROVED_REUSE,configurable_item_number,Configurable Item Number; Configurable ItemNo.,text,0,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,EXSNR,external_sort_number,APPROVED_REUSE,external_sort_number,External Sort Number; External Sort No.,text,177075,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,EHTYP,external_hierarchy_category,APPROVED_REUSE,external_hierarchy_category,Ext.Hierarchy Category; Ext.Hierarchy Cat.,text,0,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,PRIO_URG,requirement_urgency,APPROVED_REUSE,requirement_urgency,Requirement Urgency; RU,text,177075,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,PRIO_REQ,requirement_priority,APPROVED_REUSE,requirement_priority,Reqmt Priority; Reqmt Prio.,text,177075,1965021,0,8719
+purchasing.document_item (ME2M list rows),ME2M_LIST,LONGNUM,smart_number,APPROVED_REUSE,smart_number,Smart Number; Smart No.,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,EBELN,purchasing_document_number,APPROVED_REUSE,ekpo_ebeln,Purchasing Document; Purchasing Doc.,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,EBELP,purchasing_document_item,APPROVED_REUSE,ekpo_ebelp,Item; Item (EBELP),text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,LOEKZ,deletion_indicator_item,APPROVED_REUSE,ekpo_loekz,Deletion Indicator; Deletion Ind. (LOEKZ),text,377372,1965021,1659,8719
+purchasing document item table extract (EKPO),EKPO,STATU,rfq_status,APPROVED_REUSE,ekpo_statu,RFQ status; S,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,AEDAT,created_on_date,APPROVED_REUSE,ekpo_aedat,Created on; EKKN-AEDAT,date,1964529,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,TXZ01,item_short_text,APPROVED_REUSE,ekpo_txz01,Short Text,text,1964231,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,MATNR,material_code,CONFLICT_OWNER_DECISION,ekpo_matnr,,text,1257115,1965021,5013,8719
+purchasing document item table extract (EKPO),EKPO,EMATN,material_code,CONFLICT_OWNER_DECISION,ekpo_ematn,Material,text,1257115,1965021,5013,8719
+purchasing document item table extract (EKPO),EKPO,BUKRS,company_code,APPROVED_OTHER,ekpo_bukrs,Company Code,varchar(10),1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,WERKS,plant_code,APPROVED_REUSE,ekpo_werks,Plant; Plnt,varchar(10),1926331,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,LGORT,storage_location_code,APPROVED_REUSE,ekpo_lgort,Storage Location; Stor. Location,varchar(10),1171892,1965021,4981,8719
+purchasing document item table extract (EKPO),EKPO,BEDNR,requirement_tracking_number,APPROVED_REUSE,ekpo_bednr,Req. Tracking Number; Tracking Number,text,44221,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,MATKL,material_group_code,APPROVED_REUSE,ekpo_matkl,Material Group; Matl Group,text,1964946,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,INFNR,purchasing_info_record,APPROVED_REUSE,ekpo_infnr,Purchasing Info Rec.; Info Record,text,885281,1965021,3160,8719
+purchasing document item table extract (EKPO),EKPO,IDNLF,vendor_material_number,PROPOSED_SAP_STANDARD,ekpo_idnlf,,text,54472,1965021,21,8719
+purchasing document item table extract (EKPO),EKPO,KTMNG,target_quantity,APPROVED_REUSE,ekpo_ktmng,Target Quantity; Quantity,"numeric(15,3)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,MENGE,order_quantity,APPROVED_REUSE,ekpo_menge,Order Quantity; PO Quantity,"numeric(15,3)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,MEINS,order_unit_of_measure,APPROVED_REUSE,ekpo_meins,Order Unit; OUn,text,1964946,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,BPRME,order_price_unit,APPROVED_REUSE,ekpo_bprme,Order Price Unit; Order Price Un.,text,1964955,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,BPUMZ,order_price_unit_numerator,PROPOSED_SAP_STANDARD,ekpo_bpumz,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,BPUMN,order_price_unit_denominator,PROPOSED_SAP_STANDARD,ekpo_bpumn,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,UMREZ,base_unit_numerator,PROPOSED_SAP_STANDARD,ekpo_umrez,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,UMREN,base_unit_denominator,PROPOSED_SAP_STANDARD,ekpo_umren,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,NETPR,net_price_amount,APPROVED_REUSE,ekpo_netpr,Net price; Net Price,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,PEINH,price_unit,APPROVED_REUSE,ekpo_peinh,Price Unit; Per,integer,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,NETWR,net_order_value_amount,APPROVED_REUSE,ekpo_netwr,Net Order Value; Net Value,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,BRTWR,gross_order_value,PROPOSED_SAP_STANDARD,ekpo_brtwr,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,AGDAT,quotation_deadline_date,APPROVED_REUSE,ekpo_agdat,Quotation Deadline; Quot. Deadline,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,WEBAZ,goods_receipt_processing_days,PROPOSED_SAP_STANDARD,ekpo_webaz,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,MWSKZ,tax_code,APPROVED_REUSE,ekpo_mwskz,Tax code; EKKN-MWSKZ,text,1483923,1965021,1420,8719
+purchasing document item table extract (EKPO),EKPO,BONUS,volume_rebate_group_code,PROPOSED_SAP_STANDARD,ekpo_bonus,,text,10,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,INSMK,stock_type_code,APPROVED_OTHER,ekpo_insmk,,text,159240,1965021,510,8719
+purchasing document item table extract (EKPO),EKPO,SPINF,update_info_record_indicator,PROPOSED_SAP_STANDARD,ekpo_spinf,,text,229139,1965021,2007,8719
+purchasing document item table extract (EKPO),EKPO,PRSDR,print_price_indicator,PROPOSED_SAP_STANDARD,ekpo_prsdr,,text,980904,1965021,7926,8719
+purchasing document item table extract (EKPO),EKPO,SCHPR,estimated_price_indicator,PROPOSED_SAP_STANDARD,ekpo_schpr,,text,1,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,MAHNZ,reminder_count,PROPOSED_SAP_STANDARD,ekpo_mahnz,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,MAHN1,first_reminder_days,PROPOSED_SAP_STANDARD,ekpo_mahn1,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,MAHN2,second_reminder_days,PROPOSED_SAP_STANDARD,ekpo_mahn2,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,MAHN3,third_reminder_days,PROPOSED_SAP_STANDARD,ekpo_mahn3,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,UEBTO,overdelivery_tolerance_percent,PROPOSED_SAP_STANDARD,ekpo_uebto,,"numeric(15,3)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,UEBTK,unlimited_overdelivery_indicator,PROPOSED_SAP_STANDARD,ekpo_uebtk,,text,7140,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,UNTTO,underdelivery_tolerance_percent,PROPOSED_SAP_STANDARD,ekpo_untto,,"numeric(15,3)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,BWTAR,valuation_type,APPROVED_OTHER,ekpo_bwtar,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,BWTTY,valuation_category_code,PROPOSED_SAP_STANDARD,ekpo_bwtty,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ABSKZ,rejection_indicator,PROPOSED_SAP_STANDARD,ekpo_abskz,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,AGMEM,quotation_internal_comment_code,PROPOSED_SAP_STANDARD,ekpo_agmem,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ELIKZ,delivery_completed_indicator,APPROVED_OTHER,ekpo_elikz,,text,1474971,1965021,6465,8719
+purchasing document item table extract (EKPO),EKPO,EREKZ,final_invoice_indicator,PROPOSED_SAP_STANDARD,ekpo_erekz,EKKN-EREKZ,text,20659,1965021,90,8719
+purchasing document item table extract (EKPO),EKPO,PSTYP,item_category_purchasing,APPROVED_REUSE,ekpo_pstyp,Item Category; Item Category (PSTYP),text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,KNTTP,account_assignment_category,APPROVED_REUSE,ekpo_knttp,Acct Assignment Cat.; Acct Assgt Cat.,text,728430,1965021,3705,8719
+purchasing document item table extract (EKPO),EKPO,KZVBR,consumption_posting_indicator,APPROVED_OTHER,ekpo_kzvbr,,text,716218,1965021,3705,8719
+purchasing document item table extract (EKPO),EKPO,VRTKZ,multiple_account_assignment_distribution_indicator,PROPOSED_SAP_STANDARD,ekpo_vrtkz,,text,126,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,TWRKZ,partial_invoice_indicator,PROPOSED_SAP_STANDARD,ekpo_twrkz,,text,126,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,WEPOS,goods_receipt_indicator,PROPOSED_SAP_STANDARD,ekpo_wepos,,text,1964927,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,WEUNB,goods_receipt_non_valuated_indicator,APPROVED_OTHER,ekpo_weunb,,text,5603,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,REPOS,invoice_receipt_indicator,PROPOSED_SAP_STANDARD,ekpo_repos,,text,979974,1965021,7926,8719
+purchasing document item table extract (EKPO),EKPO,WEBRE,gr_based_invoice_verification_indicator,PROPOSED_SAP_STANDARD,ekpo_webre,,text,969722,1965021,7926,8719
+purchasing document item table extract (EKPO),EKPO,KZABS,order_acknowledgment_required_indicator,PROPOSED_SAP_STANDARD,ekpo_kzabs,,text,1224,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,LABNR,order_acknowledgment_number,PROPOSED_SAP_STANDARD,ekpo_labnr,,text,1,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,KONNR,outline_agreement_number,APPROVED_REUSE,ekpo_konnr,Outline Agreement; Agreement,text,59027,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,KTPNR,principal_agreement_item,APPROVED_REUSE,ekpo_ktpnr,Principal Agmt Item; Agreement Item,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,ABDAT,cumulative_quantity_reconciliation_date,PROPOSED_SAP_STANDARD,ekpo_abdat,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ABFTZ,agreed_cumulative_quantity,PROPOSED_SAP_STANDARD,ekpo_abftz,,"numeric(15,3)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,ETFZ1,firm_zone_days,PROPOSED_SAP_STANDARD,ekpo_etfz1,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,ETFZ2,trade_off_zone_days,PROPOSED_SAP_STANDARD,ekpo_etfz2,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,KZSTU,firm_trade_off_zones_indicator,PROPOSED_SAP_STANDARD,ekpo_kzstu,,text,1,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,NOTKZ,material_class_exclusion_indicator,PROPOSED_SAP_STANDARD,ekpo_notkz,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,LMEIN,stockkeeping_unit,APPROVED_REUSE,ekpo_lmein,Stockkeeping unit; SKU,text,1257109,1965021,5013,8719
+purchasing document item table extract (EKPO),EKPO,EVERS,shipping_instructions,APPROVED_OTHER,ekpo_evers,,text,2,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZWERT,target_value,PROPOSED_SAP_STANDARD,ekpo_zwert,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,NAVNW,non_deductible_amount,APPROVED_REUSE,ekpo_navnw,Non-deductible; EKKN-NAVNW,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,ABMNG,standard_release_order_quantity,PROPOSED_SAP_STANDARD,ekpo_abmng,,"numeric(15,3)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,PRDAT,price_determination_date,PROPOSED_SAP_STANDARD,ekpo_prdat,,date,1960300,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,BSTYP,purchasing_document_category,APPROVED_REUSE,ekpo_bstyp,Purch. Doc. Category; Doc. Category,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,EFFWR,effective_value,PROPOSED_SAP_STANDARD,ekpo_effwr,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,XOBLR,affects_commitments_indicator,PROPOSED_SAP_STANDARD,ekpo_xoblr,,text,392781,1965021,3415,8719
+purchasing document item table extract (EKPO),EKPO,KUNNR,customer_code,APPROVED_OTHER,ekpo_kunnr,Customer,text,25,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ADRNR,manual_delivery_address_number,PROPOSED_SAP_STANDARD,ekpo_adrnr,,text,415671,1965021,2513,8719
+purchasing document item table extract (EKPO),EKPO,EKKOL,vendor_condition_group_code,PROPOSED_SAP_STANDARD,ekpo_ekkol,,text,13,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SKTOF,cash_discount_indicator,PROPOSED_SAP_STANDARD,ekpo_sktof,,text,10,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,STAFO,statistics_update_group,PROPOSED_SAP_STANDARD,ekpo_stafo,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,PLIFZ,planned_delivery_days,PROPOSED_SAP_STANDARD,ekpo_plifz,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,NTGEW,net_weight,PROPOSED_SAP_STANDARD,ekpo_ntgew,,"numeric(15,3)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,GEWEI,weight_unit,PROPOSED_SAP_STANDARD,ekpo_gewei,,text,1257403,1965021,5014,8719
+purchasing document item table extract (EKPO),EKPO,TXJCD,tax_jurisdiction_code,APPROVED_REUSE,ekpo_txjcd,Tax Jurisdiction; Tax Jur.,text,138909,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ETDRK,print_relevant_schedule_lines_indicator,PROPOSED_UNCERTAIN,ekpo_etdrk,,text,18029,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SOBKZ,special_stock_indicator,APPROVED_OTHER,ekpo_sobkz,,text,19646,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ARSNR,settlement_reservation_number,PROPOSED_SAP_STANDARD,ekpo_arsnr,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,ARSPS,settlement_reservation_item,PROPOSED_SAP_STANDARD,ekpo_arsps,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,INSNC,quality_inspection_not_changeable_indicator,PROPOSED_SAP_STANDARD,ekpo_insnc,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SSQSS,quality_control_key,PROPOSED_SAP_STANDARD,ekpo_ssqss,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZGTYP,certificate_type,PROPOSED_SAP_STANDARD,ekpo_zgtyp,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,EAN11,international_article_number,PROPOSED_SAP_STANDARD,ekpo_ean11,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,BSTAE,confirmation_control_key,PROPOSED_SAP_STANDARD,ekpo_bstae,,text,3,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,REVLV,revision_level,APPROVED_OTHER,ekpo_revlv,,text,3,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,GEBER,fund,APPROVED_REUSE,ekpo_geber,Fund; EKKN-GEBER,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,FISTL,funds_center,APPROVED_REUSE,ekpo_fistl,Funds Center; EKKN-FISTL,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,FIPOS,commitment_item,APPROVED_REUSE,ekpo_fipos,Commitment Item; EKKN-FIPOS,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,KO_GSBER,partner_business_area,PROPOSED_SAP_STANDARD,ekpo_ko_gsber,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,KO_PARGB,partner_trading_business_area,PROPOSED_SAP_STANDARD,ekpo_ko_pargb,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,KO_PRCTR,profit_center,PROPOSED_SAP_STANDARD,ekpo_ko_prctr,,text,49009,1965021,1,8719
+purchasing document item table extract (EKPO),EKPO,KO_PPRCTR,partner_profit_center,PROPOSED_SAP_STANDARD,ekpo_ko_pprctr,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,MEPRF,pricing_date_control,PROPOSED_SAP_STANDARD,ekpo_meprf,,text,950922,1965021,7926,8719
+purchasing document item table extract (EKPO),EKPO,BRGEW,gross_weight,PROPOSED_SAP_STANDARD,ekpo_brgew,,"numeric(15,3)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,VOLUM,volume,PROPOSED_SAP_STANDARD,ekpo_volum,,"numeric(15,3)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,VOLEH,volume_unit,PROPOSED_SAP_STANDARD,ekpo_voleh,,text,436489,1965021,2218,8719
+purchasing document item table extract (EKPO),EKPO,INCO1,incoterms_code,PROPOSED_SAP_STANDARD,ekpo_inco1,,text,1189162,1965021,2342,8719
+purchasing document item table extract (EKPO),EKPO,INCO2,incoterms_location,PROPOSED_SAP_STANDARD,ekpo_inco2,,text,1189185,1965021,2342,8719
+purchasing document item table extract (EKPO),EKPO,VORAB,advance_procurement_indicator,PROPOSED_SAP_STANDARD,ekpo_vorab,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,KOLIF,prior_vendor_code,PROPOSED_SAP_STANDARD,ekpo_kolif,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,LTSNR,vendor_subrange_code,PROPOSED_SAP_STANDARD,ekpo_ltsnr,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,PACKNO,package_number,APPROVED_REUSE,ekpo_packno,Package number; Number,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,FPLNR,invoicing_plan_number,PROPOSED_SAP_STANDARD,ekpo_fplnr,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,GNETWR,net_order_value_statistical,PROPOSED_UNCERTAIN,ekpo_gnetwr,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,STAPO,statistical_item_indicator,PROPOSED_SAP_STANDARD,ekpo_stapo,,text,315649,1965021,1524,8719
+purchasing document item table extract (EKPO),EKPO,UEBPO,higher_level_item_number,PROPOSED_SAP_STANDARD,ekpo_uebpo,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,LEWED,latest_goods_receipt_date,PROPOSED_SAP_STANDARD,ekpo_lewed,,date,4,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,EMLIF,supplying_vendor_code,APPROVED_OTHER,ekpo_emlif,,text,20312,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,LBLKZ,subcontracting_vendor_indicator,PROPOSED_UNCERTAIN,ekpo_lblkz,,text,69,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SATNR,cross_plant_configurable_material,PROPOSED_SAP_STANDARD,ekpo_satnr,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ATTYP,material_category,PROPOSED_SAP_STANDARD,ekpo_attyp,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,VSART,shipping_type_code,PROPOSED_SAP_STANDARD,ekpo_vsart,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,HANDOVERLOC,handover_location,PROPOSED_SAP_STANDARD,ekpo_handoverloc,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,KANBA,kanban_indicator,PROPOSED_SAP_STANDARD,ekpo_kanba,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ADRN2,delivery_address_number,PROPOSED_SAP_STANDARD,ekpo_adrn2,,text,967664,1965021,4827,8719
+purchasing document item table extract (EKPO),EKPO,CUOBJ,configuration_number,PROPOSED_SAP_STANDARD,ekpo_cuobj,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,XERSY,evaluated_receipt_settlement_indicator,PROPOSED_SAP_STANDARD,ekpo_xersy,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,EILDT,gr_based_settlement_start_date,PROPOSED_SAP_STANDARD,ekpo_eildt,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,DRDAT,last_transmission_date,PROPOSED_SAP_STANDARD,ekpo_drdat,,date,41891,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,DRUHR,last_transmission_time,PROPOSED_SAP_STANDARD,ekpo_druhr,,time,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,DRUNR,transmission_number,PROPOSED_UNCERTAIN,ekpo_drunr,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,AKTNR,promotion_number,APPROVED_OTHER,ekpo_aktnr,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ABELN,allocation_table_number,PROPOSED_SAP_STANDARD,ekpo_abeln,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ABELP,allocation_table_item,PROPOSED_SAP_STANDARD,ekpo_abelp,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,ANZPU,points_count,PROPOSED_SAP_STANDARD,ekpo_anzpu,,"numeric(15,3)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,PUNEI,points_unit,PROPOSED_SAP_STANDARD,ekpo_punei,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SAISO,season_category,PROPOSED_SAP_STANDARD,ekpo_saiso,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SAISJ,season_year,PROPOSED_SAP_STANDARD,ekpo_saisj,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,EBON2,rebate_settlement_group_2,PROPOSED_SAP_STANDARD,ekpo_ebon2,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,EBON3,rebate_settlement_group_3,PROPOSED_SAP_STANDARD,ekpo_ebon3,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,EBONF,subsequent_settlement_relevant_indicator,PROPOSED_SAP_STANDARD,ekpo_ebonf,,text,972900,1965021,7926,8719
+purchasing document item table extract (EKPO),EKPO,MLMAA,material_ledger_active_indicator,PROPOSED_SAP_STANDARD,ekpo_mlmaa,,text,220908,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,MHDRZ,minimum_remaining_shelf_life_days,PROPOSED_SAP_STANDARD,ekpo_mhdrz,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,ANFNR,rfq_number,PROPOSED_SAP_STANDARD,ekpo_anfnr,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ANFPS,rfq_item_number,PROPOSED_SAP_STANDARD,ekpo_anfps,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,KZKFG,configuration_origin_code,PROPOSED_SAP_STANDARD,ekpo_kzkfg,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,USEQU,quota_arrangement_usage,PROPOSED_SAP_STANDARD,ekpo_usequ,,text,268725,1965021,655,8719
+purchasing document item table extract (EKPO),EKPO,UMSOK,receiving_special_stock_indicator,APPROVED_OTHER,ekpo_umsok,,text,8881,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,BANFN,purchase_requisition_number,PROPOSED_SAP_STANDARD,ekpo_banfn,,text,437013,1965021,105,8719
+purchasing document item table extract (EKPO),EKPO,BNFPO,purchase_requisition_item,PROPOSED_SAP_STANDARD,ekpo_bnfpo,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,MTART,material_type_code,PROPOSED_SAP_STANDARD,ekpo_mtart,,text,1257109,1965021,5013,8719
+purchasing document item table extract (EKPO),EKPO,UPTYP,subitem_category,PROPOSED_SAP_STANDARD,ekpo_uptyp,,text,3,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,UPVOR,subitems_exist_indicator,PROPOSED_SAP_STANDARD,ekpo_upvor,,text,3,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,KZWI1,pricing_subtotal_1,PROPOSED_SAP_STANDARD,ekpo_kzwi1,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,KZWI2,pricing_subtotal_2,PROPOSED_SAP_STANDARD,ekpo_kzwi2,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,KZWI3,pricing_subtotal_3,PROPOSED_SAP_STANDARD,ekpo_kzwi3,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,KZWI4,pricing_subtotal_4,PROPOSED_SAP_STANDARD,ekpo_kzwi4,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,KZWI5,pricing_subtotal_5,PROPOSED_SAP_STANDARD,ekpo_kzwi5,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,KZWI6,pricing_subtotal_6,PROPOSED_SAP_STANDARD,ekpo_kzwi6,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,SIKGR,subitem_processing_key,PROPOSED_SAP_STANDARD,ekpo_sikgr,,text,3,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,MFZHI,maximum_cumulative_material_go_ahead_quantity,PROPOSED_SAP_STANDARD,ekpo_mfzhi,,"numeric(15,3)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,FFZHI,maximum_cumulative_production_go_ahead_quantity,PROPOSED_SAP_STANDARD,ekpo_ffzhi,,"numeric(15,3)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,RETPO,returns_item_indicator,PROPOSED_SAP_STANDARD,ekpo_retpo,,text,367,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,AUREL,allocation_table_relevant_indicator,PROPOSED_SAP_STANDARD,ekpo_aurel,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,BSGRU,ordering_reason_code,PROPOSED_SAP_STANDARD,ekpo_bsgru,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,LFRET,returns_delivery_type,PROPOSED_SAP_STANDARD,ekpo_lfret,,text,1045483,1965021,4912,8719
+purchasing document item table extract (EKPO),EKPO,MFRGR,material_freight_group,PROPOSED_SAP_STANDARD,ekpo_mfrgr,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,NRFHG,discount_in_kind_eligible_indicator,PROPOSED_SAP_STANDARD,ekpo_nrfhg,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,J_1BNBM,tax_control_code,PROPOSED_UNCERTAIN,ekpo_j_1bnbm,,text,1320928,1965021,3384,8719
+purchasing document item table extract (EKPO),EKPO,J_1BMATUSE,material_usage_code,PROPOSED_SAP_STANDARD,ekpo_j_1bmatuse,,text,456430,1965021,2267,8719
+purchasing document item table extract (EKPO),EKPO,J_1BMATORG,material_origin_code,PROPOSED_SAP_STANDARD,ekpo_j_1bmatorg,,text,456430,1965021,2267,8719
+purchasing document item table extract (EKPO),EKPO,J_1BOWNPRO,produced_in_house_indicator,PROPOSED_SAP_STANDARD,ekpo_j_1bownpro,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,J_1BINDUST,material_cfop_category_code,PROPOSED_SAP_STANDARD,ekpo_j_1bindust,,text,456430,1965021,2267,8719
+purchasing document item table extract (EKPO),EKPO,ABUEB,release_creation_profile,PROPOSED_SAP_STANDARD,ekpo_abueb,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,NLABD,next_forecast_schedule_transmission_date,PROPOSED_SAP_STANDARD,ekpo_nlabd,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,NFABD,next_jit_schedule_transmission_date,PROPOSED_SAP_STANDARD,ekpo_nfabd,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,KZBWS,special_stock_valuation_indicator,APPROVED_OTHER,ekpo_kzbws,,text,14844,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,BONBA,rebate_basis_1,PROPOSED_SAP_STANDARD,ekpo_bonba,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,FABKZ,jit_delivery_schedule_indicator,PROPOSED_SAP_STANDARD,ekpo_fabkz,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,J_1AINDXP,inflation_index,PROPOSED_SAP_STANDARD,ekpo_j_1aindxp,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,J_1AIDATEP,inflation_index_base_date,PROPOSED_SAP_STANDARD,ekpo_j_1aidatep,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,MPROF,manufacturer_part_profile,PROPOSED_SAP_STANDARD,ekpo_mprof,,text,825,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,EGLKZ,outward_delivery_completed_indicator,PROPOSED_SAP_STANDARD,ekpo_eglkz,,text,3515,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,KZTLF,partial_delivery_indicator,PROPOSED_SAP_STANDARD,ekpo_kztlf,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,KZFME,unit_of_measure_usage_indicator,PROPOSED_SAP_STANDARD,ekpo_kzfme,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,RDPRF,rounding_profile,PROPOSED_SAP_STANDARD,ekpo_rdprf,,text,1749,1965021,267,8719
+purchasing document item table extract (EKPO),EKPO,TECHS,standard_variant_parameter,PROPOSED_SAP_STANDARD,ekpo_techs,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,CHG_SRV,configuration_changed_indicator,PROPOSED_UNCERTAIN,ekpo_chg_srv,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,CHG_FPLNR,invoicing_plan_change_indicator,PROPOSED_UNCERTAIN,ekpo_chg_fplnr,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,MFRPN,manufacturer_part_number,PROPOSED_SAP_STANDARD,ekpo_mfrpn,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,MFRNR,manufacturer_code,PROPOSED_SAP_STANDARD,ekpo_mfrnr,,text,1,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,EMNFR,external_manufacturer_code,PROPOSED_SAP_STANDARD,ekpo_emnfr,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,NOVET,item_blocked_for_sd_delivery_indicator,PROPOSED_SAP_STANDARD,ekpo_novet,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,AFNAM,requisitioner_name,PROPOSED_SAP_STANDARD,ekpo_afnam,,text,1302731,1965021,3808,8719
+purchasing document item table extract (EKPO),EKPO,TZONRC,delivery_time_zone,PROPOSED_SAP_STANDARD,ekpo_tzonrc,,text,1926331,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,IPRKZ,shelf_life_period_indicator,PROPOSED_SAP_STANDARD,ekpo_iprkz,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,LEBRE,service_based_invoice_verification_indicator,PROPOSED_SAP_STANDARD,ekpo_lebre,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,BERID,mrp_area,APPROVED_OTHER,ekpo_berid,,text,1212716,1965021,5013,8719
+purchasing document item table extract (EKPO),EKPO,XCONDITIONS,conditions_without_invoice_indicator,PROPOSED_UNCERTAIN,ekpo_xconditions,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,APOMS,apo_relevant_indicator,PROPOSED_SAP_STANDARD,ekpo_apoms,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,CCOMP,stock_transfer_posting_logic,PROPOSED_SAP_STANDARD,ekpo_ccomp,,text,1048873,1965021,4917,8719
+purchasing document item table extract (EKPO),EKPO,GRANT_NBR,grant_number,APPROVED_REUSE,ekpo_grant_nbr,Grant; EKKN-GRANT_NBR,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,FKBER,functional_area,APPROVED_REUSE,ekpo_fkber,Functional Area; EKKN-FKBER,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,STATUS,item_status_code,PROPOSED_SAP_STANDARD,ekpo_status,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,RESLO,issuing_storage_location,APPROVED_REUSE,ekpo_reslo,Issuing Storage Loc.; Iss. Stor. Loc.,text,952915,1965021,4862,8719
+purchasing document item table extract (EKPO),EKPO,KBLNR,earmarked_funds,APPROVED_REUSE,ekpo_kblnr,Earmarked Funds; EKKN-KBLNR,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,KBLPOS,document_item,APPROVED_REUSE,ekpo_kblpos,Document item; EKKN-KBLPOS,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,WEORA,goods_receipt_acceptance_at_origin_indicator,PROPOSED_SAP_STANDARD,ekpo_weora,,text,1,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SRV_BAS_COM,service_based_commitment,PROPOSED_UNCERTAIN,ekpo_srv_bas_com,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,PRIO_URG,requirement_urgency,APPROVED_REUSE,ekpo_prio_urg,Requirement Urgency; RU,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,PRIO_REQ,requirement_priority,APPROVED_REUSE,ekpo_prio_req,Reqmt Priority; Reqmt Prio.,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,EMPST,receiving_point,PROPOSED_UNCERTAIN,ekpo_empst,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,DIFF_INVOICE,differential_invoicing_code,PROPOSED_SAP_STANDARD,ekpo_diff_invoice,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,TRMRISK_RELEVANT,risk_management_relevant_indicator,PROPOSED_SAP_STANDARD,ekpo_trmrisk_relevant,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SPE_ABGRU,rejection_reason_code,PROPOSED_SAP_STANDARD,ekpo_spe_abgru,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SPE_CRM_SO,crm_sales_order_number,PROPOSED_SAP_STANDARD,ekpo_spe_crm_so,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SPE_CRM_SO_ITEM,crm_sales_order_item,PROPOSED_SAP_STANDARD,ekpo_spe_crm_so_item,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,SPE_CRM_REF_SO,crm_reference_order_number,PROPOSED_SAP_STANDARD,ekpo_spe_crm_ref_so,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SPE_CRM_REF_ITEM,crm_reference_order_item,PROPOSED_SAP_STANDARD,ekpo_spe_crm_ref_item,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SPE_CRM_FKREL,crm_billing_relevance_code,PROPOSED_SAP_STANDARD,ekpo_spe_crm_fkrel,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SPE_CHNG_SYS,change_system_indicator,PROPOSED_UNCERTAIN,ekpo_spe_chng_sys,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SPE_INSMK_SRC,source_stock_type,PROPOSED_SAP_STANDARD,ekpo_spe_insmk_src,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SPE_CQ_CTRLTYPE,cumulative_quantity_control_type,PROPOSED_SAP_STANDARD,ekpo_spe_cq_ctrltype,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SPE_CQ_NOCQ,no_cumulative_quantity_transmission_indicator,PROPOSED_SAP_STANDARD,ekpo_spe_cq_nocq,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,REASON_CODE,goods_movement_reason_code,PROPOSED_SAP_STANDARD,ekpo_reason_code,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,CQU_SAR,cumulative_quantity_scheduling_agreement_release,PROPOSED_UNCERTAIN,ekpo_cqu_sar,,"numeric(15,3)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,ANZSN,serial_number_count,PROPOSED_SAP_STANDARD,ekpo_anzsn,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,SPE_EWM_DTC,ewm_delivery_tolerance_check,PROPOSED_UNCERTAIN,ekpo_spe_ewm_dtc,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,EXLIN,configurable_item_number,APPROVED_REUSE,ekpo_exlin,Configurable Item Number; Configurable ItemNo.,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,EXSNR,external_sort_number,APPROVED_REUSE,ekpo_exsnr,External Sort Number; External Sort No.,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,EHTYP,external_hierarchy_category,APPROVED_REUSE,ekpo_ehtyp,Ext.Hierarchy Category; Ext.Hierarchy Cat.,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,RETPC,retention_percent,PROPOSED_SAP_STANDARD,ekpo_retpc,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,DPTYP,down_payment_category,PROPOSED_SAP_STANDARD,ekpo_dptyp,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,DPPCT,down_payment_percent,PROPOSED_SAP_STANDARD,ekpo_dppct,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,DPAMT,down_payment_amount,PROPOSED_SAP_STANDARD,ekpo_dpamt,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,DPDAT,down_payment_due_date,PROPOSED_SAP_STANDARD,ekpo_dpdat,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,FLS_RSTO,store_return_with_inbound_outbound_delivery_indicator,PROPOSED_UNCERTAIN,ekpo_fls_rsto,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,EXT_RFX_NUMBER,external_rfx_number,PROPOSED_SAP_STANDARD,ekpo_ext_rfx_number,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,EXT_RFX_ITEM,external_rfx_item,PROPOSED_SAP_STANDARD,ekpo_ext_rfx_item,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,EXT_RFX_SYSTEM,external_rfx_system,PROPOSED_SAP_STANDARD,ekpo_ext_rfx_system,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SRM_CONTRACT_ID,srm_contract_number,PROPOSED_SAP_STANDARD,ekpo_srm_contract_id,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SRM_CONTRACT_ITM,srm_contract_item,PROPOSED_SAP_STANDARD,ekpo_srm_contract_itm,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,BLK_REASON_ID,block_reason_code,PROPOSED_SAP_STANDARD,ekpo_blk_reason_id,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,BLK_REASON_TXT,block_reason_text,PROPOSED_SAP_STANDARD,ekpo_blk_reason_txt,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ITCONS,real_time_consumption_indicator,PROPOSED_SAP_STANDARD,ekpo_itcons,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,FIXMG,delivery_date_and_quantity_fixed_indicator,PROPOSED_SAP_STANDARD,ekpo_fixmg,,text,7013,1965021,567,8719
+purchasing document item table extract (EKPO),EKPO,WABWE,goods_issue_based_invoice_verification_indicator,PROPOSED_SAP_STANDARD,ekpo_wabwe,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,CMPL_DLV_ITM,complete_delivery_item_indicator,PROPOSED_SAP_STANDARD,ekpo_cmpl_dlv_itm,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,INCO2_L,incoterms_location_1,PROPOSED_SAP_STANDARD,ekpo_inco2_l,,text,171586,1965021,55,8719
+purchasing document item table extract (EKPO),EKPO,INCO3_L,incoterms_location_2,PROPOSED_SAP_STANDARD,ekpo_inco3_l,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,TC_AUT_DET,tax_code_automatically_determined_indicator,PROPOSED_SAP_STANDARD,ekpo_tc_aut_det,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,MANUAL_TC_REASON,manual_tax_code_reason,PROPOSED_SAP_STANDARD,ekpo_manual_tc_reason,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,FISCAL_INCENTIVE,fiscal_incentive_code,PROPOSED_SAP_STANDARD,ekpo_fiscal_incentive,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,TAX_SUBJECT_ST,tax_subject_to_st_indicator,PROPOSED_SAP_STANDARD,ekpo_tax_subject_st,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,FISCAL_INCENTIVE_ID,fiscal_incentive_id,PROPOSED_SAP_STANDARD,ekpo_fiscal_incentive_id,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SF_TXJCD,ship_from_tax_jurisdiction,PROPOSED_SAP_STANDARD,ekpo_sf_txjcd,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,/BEV1/NEGEN_ITEM,empties_generated_item_indicator,PROPOSED_SAP_STANDARD,ekpo_bev1_negen_item,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,/BEV1/NEDEPFREE,deposit_free_empties_indicator,PROPOSED_SAP_STANDARD,ekpo_bev1_nedepfree,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,/BEV1/NESTRUCCAT,empties_structure_category,PROPOSED_SAP_STANDARD,ekpo_bev1_nestruccat,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ADVCODE,advice_code,PROPOSED_SAP_STANDARD,ekpo_advcode,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,BUDGET_PD,budget_period,APPROVED_REUSE,ekpo_budget_pd,Budget Period; EKKN-BUDGET_PD,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,EXCPE,acceptance_period,PROPOSED_UNCERTAIN,ekpo_excpe,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,FMFGUS_KEY,us_federal_government_funds_key,PROPOSED_SAP_STANDARD,ekpo_fmfgus_key,EKKN-FMFGUS_KEY,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,IUID_RELEVANT,iuid_relevant_indicator,PROPOSED_SAP_STANDARD,ekpo_iuid_relevant,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,MRPIND,maximum_retail_price_indicator,PROPOSED_UNCERTAIN,ekpo_mrpind,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SGT_SCAT,stock_segment,APPROVED_REUSE,ekpo_sgt_scat,Stock Segment; Stk Seg.,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SGT_RCAT,requirement_segment,APPROVED_REUSE,ekpo_sgt_rcat,Requirement Segment; Reqmnt Segment,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZESTADO,custom_status,PROPOSED_CUSTOM_FIELD,ekpo_zzestado,,text,315821,1965021,1710,8719
+purchasing document item table extract (EKPO),EKPO,ZZVERSION,custom_version,PROPOSED_CUSTOM_FIELD,ekpo_zzversion,,text,315821,1965021,1710,8719
+purchasing document item table extract (EKPO),EKPO,ZZMANUAL,custom_manual_indicator,PROPOSED_CUSTOM_FIELD,ekpo_zzmanual,,text,5192,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZPROYECTO,custom_project,PROPOSED_CUSTOM_FIELD,ekpo_zzproyecto,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZIND_PLANO1,custom_drawing_1_indicator,PROPOSED_CUSTOM_FIELD,ekpo_zzind_plano1,,text,306150,1965021,1687,8719
+purchasing document item table extract (EKPO),EKPO,ZZPLANO1,custom_drawing_1,PROPOSED_CUSTOM_FIELD,ekpo_zzplano1,,text,49831,1965021,216,8719
+purchasing document item table extract (EKPO),EKPO,ZZVERPLANO1,custom_drawing_1_version,PROPOSED_CUSTOM_FIELD,ekpo_zzverplano1,,text,49831,1965021,216,8719
+purchasing document item table extract (EKPO),EKPO,ZZIND_PLANO2,custom_drawing_2_indicator,PROPOSED_CUSTOM_FIELD,ekpo_zzind_plano2,,text,289675,1965021,1567,8719
+purchasing document item table extract (EKPO),EKPO,ZZPLANO2,custom_drawing_2,PROPOSED_CUSTOM_FIELD,ekpo_zzplano2,,text,5333,1965021,11,8719
+purchasing document item table extract (EKPO),EKPO,ZZVERPLANO2,custom_drawing_2_version,PROPOSED_CUSTOM_FIELD,ekpo_zzverplano2,,text,2220,1965021,1,8719
+purchasing document item table extract (EKPO),EKPO,ZZIND_ESPEC1,custom_specification_1_indicator,PROPOSED_CUSTOM_FIELD,ekpo_zzind_espec1,,text,308162,1965021,1709,8719
+purchasing document item table extract (EKPO),EKPO,ZZESPECIFICA1,custom_specification_1,PROPOSED_CUSTOM_FIELD,ekpo_zzespecifica1,,text,87633,1965021,325,8719
+purchasing document item table extract (EKPO),EKPO,ZZVERSESP1,custom_specification_1_version,PROPOSED_CUSTOM_FIELD,ekpo_zzversesp1,,text,87633,1965021,325,8719
+purchasing document item table extract (EKPO),EKPO,ZZIND_ESPEC2,custom_specification_2_indicator,PROPOSED_CUSTOM_FIELD,ekpo_zzind_espec2,,text,306243,1965021,1687,8719
+purchasing document item table extract (EKPO),EKPO,ZZESPECIFICA2,custom_specification_2,PROPOSED_CUSTOM_FIELD,ekpo_zzespecifica2,,text,51213,1965021,121,8719
+purchasing document item table extract (EKPO),EKPO,ZZVERSESP2,custom_specification_2_version,PROPOSED_CUSTOM_FIELD,ekpo_zzversesp2,,text,51213,1965021,121,8719
+purchasing document item table extract (EKPO),EKPO,ZZIND_ESPEC3,custom_specification_3_indicator,PROPOSED_CUSTOM_FIELD,ekpo_zzind_espec3,,text,306176,1965021,1687,8719
+purchasing document item table extract (EKPO),EKPO,ZZESPECIFICA3,custom_specification_3,PROPOSED_CUSTOM_FIELD,ekpo_zzespecifica3,,text,27791,1965021,45,8719
+purchasing document item table extract (EKPO),EKPO,ZZVERSESP3,custom_specification_3_version,PROPOSED_CUSTOM_FIELD,ekpo_zzversesp3,,text,27791,1965021,45,8719
+purchasing document item table extract (EKPO),EKPO,ZZIND_ESPEC4,custom_specification_4_indicator,PROPOSED_CUSTOM_FIELD,ekpo_zzind_espec4,,text,306168,1965021,1687,8719
+purchasing document item table extract (EKPO),EKPO,ZZESPECIFICA4,custom_specification_4,PROPOSED_CUSTOM_FIELD,ekpo_zzespecifica4,,text,20719,1965021,13,8719
+purchasing document item table extract (EKPO),EKPO,ZZVERSESP4,custom_specification_4_version,PROPOSED_CUSTOM_FIELD,ekpo_zzversesp4,,text,20719,1965021,13,8719
+purchasing document item table extract (EKPO),EKPO,ZZIND_ESPEC5,custom_specification_5_indicator,PROPOSED_CUSTOM_FIELD,ekpo_zzind_espec5,,text,306168,1965021,1687,8719
+purchasing document item table extract (EKPO),EKPO,ZZESPECIFICA5,custom_specification_5,PROPOSED_CUSTOM_FIELD,ekpo_zzespecifica5,,text,16694,1965021,6,8719
+purchasing document item table extract (EKPO),EKPO,ZZVERSESP5,custom_specification_5_version,PROPOSED_CUSTOM_FIELD,ekpo_zzversesp5,,text,16694,1965021,6,8719
+purchasing document item table extract (EKPO),EKPO,ZZIND_ESPEC6,custom_specification_6_indicator,PROPOSED_CUSTOM_FIELD,ekpo_zzind_espec6,,text,306177,1965021,1687,8719
+purchasing document item table extract (EKPO),EKPO,ZZESPECIFICA6,custom_specification_6,PROPOSED_CUSTOM_FIELD,ekpo_zzespecifica6,,text,13208,1965021,2,8719
+purchasing document item table extract (EKPO),EKPO,ZZVERSESP6,custom_specification_6_version,PROPOSED_CUSTOM_FIELD,ekpo_zzversesp6,,text,13208,1965021,2,8719
+purchasing document item table extract (EKPO),EKPO,ZZIND_ESPEC7,custom_specification_7_indicator,PROPOSED_CUSTOM_FIELD,ekpo_zzind_espec7,,text,306175,1965021,1687,8719
+purchasing document item table extract (EKPO),EKPO,ZZESPECIFICA7,custom_specification_7,PROPOSED_CUSTOM_FIELD,ekpo_zzespecifica7,,text,8771,1965021,1,8719
+purchasing document item table extract (EKPO),EKPO,ZZVERSESP7,custom_specification_7_version,PROPOSED_CUSTOM_FIELD,ekpo_zzversesp7,,text,8771,1965021,1,8719
+purchasing document item table extract (EKPO),EKPO,ZZIND_ESPEC8,custom_specification_8_indicator,PROPOSED_CUSTOM_FIELD,ekpo_zzind_espec8,,text,306166,1965021,1687,8719
+purchasing document item table extract (EKPO),EKPO,ZZESPECIFICA8,custom_specification_8,PROPOSED_CUSTOM_FIELD,ekpo_zzespecifica8,,text,6990,1965021,1,8719
+purchasing document item table extract (EKPO),EKPO,ZZVERSESP8,custom_specification_8_version,PROPOSED_CUSTOM_FIELD,ekpo_zzversesp8,,text,6990,1965021,1,8719
+purchasing document item table extract (EKPO),EKPO,ZZIND_ESPEC9,custom_specification_9_indicator,PROPOSED_CUSTOM_FIELD,ekpo_zzind_espec9,,text,306163,1965021,1687,8719
+purchasing document item table extract (EKPO),EKPO,ZZESPECIFICA9,custom_specification_9,PROPOSED_CUSTOM_FIELD,ekpo_zzespecifica9,,text,3054,1965021,1,8719
+purchasing document item table extract (EKPO),EKPO,ZZVERSESP9,custom_specification_9_version,PROPOSED_CUSTOM_FIELD,ekpo_zzversesp9,,text,3054,1965021,1,8719
+purchasing document item table extract (EKPO),EKPO,ZZIND_ESPEC10,custom_specification_10_indicator,PROPOSED_CUSTOM_FIELD,ekpo_zzind_espec10,,text,306163,1965021,1687,8719
+purchasing document item table extract (EKPO),EKPO,ZZESPECIFICA10,custom_specification_10,PROPOSED_CUSTOM_FIELD,ekpo_zzespecifica10,,text,2832,1965021,1,8719
+purchasing document item table extract (EKPO),EKPO,ZZVERSESP10,custom_specification_10_version,PROPOSED_CUSTOM_FIELD,ekpo_zzversesp10,,text,2832,1965021,1,8719
+purchasing document item table extract (EKPO),EKPO,ZZFECHA,custom_date,PROPOSED_CUSTOM_FIELD,ekpo_zzfecha,,date,7972,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZHORA,custom_time,PROPOSED_CUSTOM_FIELD,ekpo_zzhora,,text,7972,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZUSUARIO,custom_created_by_user_id,APPROVED_OTHER,ekpo_zzusuario,,text,7972,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ESTADO,append_status,PROPOSED_CUSTOM_FIELD,ekpo_estado,,text,1104871,1965021,4914,8719
+purchasing document item table extract (EKPO),EKPO,VERSION,append_version,PROPOSED_CUSTOM_FIELD,ekpo_version,,text,1109368,1965021,4915,8719
+purchasing document item table extract (EKPO),EKPO,MANUAL,append_manual_indicator,PROPOSED_CUSTOM_FIELD,ekpo_manual,,text,1809,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,PROYECTO,append_project,PROPOSED_CUSTOM_FIELD,ekpo_proyecto,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,IND_PLANO1,append_drawing_1_indicator,PROPOSED_CUSTOM_FIELD,ekpo_ind_plano1,,text,1091632,1965021,4869,8719
+purchasing document item table extract (EKPO),EKPO,PLANO1,append_drawing_1,PROPOSED_CUSTOM_FIELD,ekpo_plano1,,text,139441,1965021,633,8719
+purchasing document item table extract (EKPO),EKPO,VERPLANO1,append_drawing_1_version,PROPOSED_CUSTOM_FIELD,ekpo_verplano1,,text,139441,1965021,633,8719
+purchasing document item table extract (EKPO),EKPO,IND_PLANO2,append_drawing_2_indicator,PROPOSED_CUSTOM_FIELD,ekpo_ind_plano2,,text,1052107,1965021,4638,8719
+purchasing document item table extract (EKPO),EKPO,PLANO2,append_drawing_2,PROPOSED_CUSTOM_FIELD,ekpo_plano2,,text,7393,1965021,37,8719
+purchasing document item table extract (EKPO),EKPO,VERPLANO2,append_drawing_2_version,PROPOSED_CUSTOM_FIELD,ekpo_verplano2,,text,2947,1965021,5,8719
+purchasing document item table extract (EKPO),EKPO,IND_ESPECIFICA1,append_specification_1_indicator,PROPOSED_CUSTOM_FIELD,ekpo_ind_especifica1,,text,1096699,1965021,4910,8719
+purchasing document item table extract (EKPO),EKPO,ESPECIFICA1,append_specification_1,PROPOSED_CUSTOM_FIELD,ekpo_especifica1,,text,284472,1965021,1333,8719
+purchasing document item table extract (EKPO),EKPO,VERSESP1,append_specification_1_version,PROPOSED_CUSTOM_FIELD,ekpo_versesp1,,text,284472,1965021,1333,8719
+purchasing document item table extract (EKPO),EKPO,IND_ESPECIFICA2,append_specification_2_indicator,PROPOSED_CUSTOM_FIELD,ekpo_ind_especifica2,,text,1091795,1965021,4869,8719
+purchasing document item table extract (EKPO),EKPO,ESPECIFICA2,append_specification_2,PROPOSED_CUSTOM_FIELD,ekpo_especifica2,,text,151888,1965021,634,8719
+purchasing document item table extract (EKPO),EKPO,VERSESP2,append_specification_2_version,PROPOSED_CUSTOM_FIELD,ekpo_versesp2,,text,151888,1965021,634,8719
+purchasing document item table extract (EKPO),EKPO,IND_ESPECIFICA3,append_specification_3_indicator,PROPOSED_CUSTOM_FIELD,ekpo_ind_especifica3,,text,1091503,1965021,4867,8719
+purchasing document item table extract (EKPO),EKPO,ESPECIFICA3,append_specification_3,PROPOSED_CUSTOM_FIELD,ekpo_especifica3,,text,74678,1965021,320,8719
+purchasing document item table extract (EKPO),EKPO,VERSESP3,append_specification_3_version,PROPOSED_CUSTOM_FIELD,ekpo_versesp3,,text,74678,1965021,320,8719
+purchasing document item table extract (EKPO),EKPO,IND_ESPECIFICA4,append_specification_4_indicator,PROPOSED_CUSTOM_FIELD,ekpo_ind_especifica4,,text,1091467,1965021,4867,8719
+purchasing document item table extract (EKPO),EKPO,ESPECIFICA4,append_specification_4,PROPOSED_CUSTOM_FIELD,ekpo_especifica4,,text,48547,1965021,131,8719
+purchasing document item table extract (EKPO),EKPO,VERSESP4,append_specification_4_version,PROPOSED_CUSTOM_FIELD,ekpo_versesp4,,text,48547,1965021,131,8719
+purchasing document item table extract (EKPO),EKPO,IND_ESPECIFICA5,append_specification_5_indicator,PROPOSED_CUSTOM_FIELD,ekpo_ind_especifica5,,text,1091483,1965021,4867,8719
+purchasing document item table extract (EKPO),EKPO,ESPECIFICA5,append_specification_5,PROPOSED_CUSTOM_FIELD,ekpo_especifica5,,text,30491,1965021,54,8719
+purchasing document item table extract (EKPO),EKPO,VERSESP5,append_specification_5_version,PROPOSED_CUSTOM_FIELD,ekpo_versesp5,,text,30491,1965021,54,8719
+purchasing document item table extract (EKPO),EKPO,IND_ESPECIFICA6,append_specification_6_indicator,PROPOSED_CUSTOM_FIELD,ekpo_ind_especifica6,,text,1091502,1965021,4867,8719
+purchasing document item table extract (EKPO),EKPO,ESPECIFICA6,append_specification_6,PROPOSED_CUSTOM_FIELD,ekpo_especifica6,,text,22219,1965021,27,8719
+purchasing document item table extract (EKPO),EKPO,VERSESP6,append_specification_6_version,PROPOSED_CUSTOM_FIELD,ekpo_versesp6,,text,22219,1965021,27,8719
+purchasing document item table extract (EKPO),EKPO,IND_ESPECIFICA7,append_specification_7_indicator,PROPOSED_CUSTOM_FIELD,ekpo_ind_especifica7,,text,1091487,1965021,4867,8719
+purchasing document item table extract (EKPO),EKPO,ESPECIFICA7,append_specification_7,PROPOSED_CUSTOM_FIELD,ekpo_especifica7,,text,14641,1965021,14,8719
+purchasing document item table extract (EKPO),EKPO,VERSESP7,append_specification_7_version,PROPOSED_CUSTOM_FIELD,ekpo_versesp7,,text,14641,1965021,14,8719
+purchasing document item table extract (EKPO),EKPO,IND_ESPECIFICA8,append_specification_8_indicator,PROPOSED_CUSTOM_FIELD,ekpo_ind_especifica8,,text,1091460,1965021,4867,8719
+purchasing document item table extract (EKPO),EKPO,ESPECIFICA8,append_specification_8,PROPOSED_CUSTOM_FIELD,ekpo_especifica8,,text,12139,1965021,11,8719
+purchasing document item table extract (EKPO),EKPO,VERSESP8,append_specification_8_version,PROPOSED_CUSTOM_FIELD,ekpo_versesp8,,text,12139,1965021,11,8719
+purchasing document item table extract (EKPO),EKPO,IND_ESPECIFICA9,append_specification_9_indicator,PROPOSED_CUSTOM_FIELD,ekpo_ind_especifica9,,text,1091458,1965021,4867,8719
+purchasing document item table extract (EKPO),EKPO,ESPECIFICA9,append_specification_9,PROPOSED_CUSTOM_FIELD,ekpo_especifica9,,text,7473,1965021,8,8719
+purchasing document item table extract (EKPO),EKPO,VERSESP9,append_specification_9_version,PROPOSED_CUSTOM_FIELD,ekpo_versesp9,,text,7473,1965021,8,8719
+purchasing document item table extract (EKPO),EKPO,IND_ESPECIFICA10,append_specification_10_indicator,PROPOSED_CUSTOM_FIELD,ekpo_ind_especifica10,,text,1091458,1965021,4867,8719
+purchasing document item table extract (EKPO),EKPO,ESPECIFICA10,append_specification_10,PROPOSED_CUSTOM_FIELD,ekpo_especifica10,,text,7222,1965021,8,8719
+purchasing document item table extract (EKPO),EKPO,VERSESP10,append_specification_10_version,PROPOSED_CUSTOM_FIELD,ekpo_versesp10,,text,7222,1965021,8,8719
+purchasing document item table extract (EKPO),EKPO,FECHA,append_date,PROPOSED_CUSTOM_FIELD,ekpo_fecha,,date,1861,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,HORA,append_time,PROPOSED_CUSTOM_FIELD,ekpo_hora,,text,1861,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,USUARIO,append_user_id,PROPOSED_CUSTOM_FIELD,ekpo_usuario,,text,1861,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZPARQUE,custom_park_code,PROPOSED_CUSTOM_FIELD,ekpo_zzparque,,text,1986,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZLGPLA,custom_storage_bin,PROPOSED_CUSTOM_FIELD,ekpo_zzlgpla,,text,1110,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZAUFNR,custom_order_number,PROPOSED_CUSTOM_FIELD,ekpo_zzaufnr,Column 9,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZMOT_PET,custom_request_reason,PROPOSED_CUSTOM_FIELD,ekpo_zzmot_pet,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,ZZQMNUM,custom_notification_number,APPROVED_OTHER,ekpo_zzqmnum,,text,1944,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZSDABW,custom_sd_deviation,PROPOSED_CUSTOM_FIELD,ekpo_zzsdabw,,text,1,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZKLASSE_D,custom_class_d,PROPOSED_CUSTOM_FIELD,ekpo_zzklasse_d,,text,1,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZTIPO_MAQUINA,custom_machine_type,PROPOSED_CUSTOM_FIELD,ekpo_zztipo_maquina,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZALTURA_MAT,custom_material_height,PROPOSED_CUSTOM_FIELD,ekpo_zzaltura_mat,,text,1,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZPOS_TRAMO,custom_section_position,PROPOSED_CUSTOM_FIELD,ekpo_zzpos_tramo,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZORIGEN,custom_origin,PROPOSED_CUSTOM_FIELD,ekpo_zzorigen,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZDESTINO,custom_destination,PROPOSED_CUSTOM_FIELD,ekpo_zzdestino,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZEMISION,custom_issue,PROPOSED_CUSTOM_FIELD,ekpo_zzemision,,text,1016,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZESTADO_EMISION,custom_issue_status,PROPOSED_CUSTOM_FIELD,ekpo_zzestado_emision,,text,1016,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZVERS_MAT_EMI,custom_issue_material_version,PROPOSED_CUSTOM_FIELD,ekpo_zzvers_mat_emi,,text,1016,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZEMI_MANUAL,custom_issue_manual_indicator,PROPOSED_CUSTOM_FIELD,ekpo_zzemi_manual,,text,45,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZFECHA_MOD_EMI,custom_issue_changed_date,PROPOSED_CUSTOM_FIELD,ekpo_zzfecha_mod_emi,,date,48,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZHORA_MOD_EMI,custom_issue_changed_time,PROPOSED_CUSTOM_FIELD,ekpo_zzhora_mod_emi,,text,48,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZUSUARIO_EMI,custom_issue_user_id,PROPOSED_CUSTOM_FIELD,ekpo_zzusuario_emi,,text,48,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZFEC_INI_POS,custom_item_start_date,PROPOSED_CUSTOM_FIELD,ekpo_zzfec_ini_pos,,date,64439,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZFEC_FIN_POS,custom_item_end_date,PROPOSED_CUSTOM_FIELD,ekpo_zzfec_fin_pos,,date,9145,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZBANFN,custom_purchase_requisition_number,PROPOSED_CUSTOM_FIELD,ekpo_zzbanfn,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZBNFPO,custom_purchase_requisition_item,PROPOSED_CUSTOM_FIELD,ekpo_zzbnfpo,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,ZZUNIDAD_DIST,custom_distribution_unit,PROPOSED_CUSTOM_FIELD,ekpo_zzunidad_dist,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZNOACT_PRECIO,custom_no_price_update_indicator,PROPOSED_CUSTOM_FIELD,ekpo_zznoact_precio,,text,1,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZNORMT,custom_industry_standard_description,PROPOSED_CUSTOM_FIELD,ekpo_zznormt,,text,79716,1965021,477,8719
+purchasing document item table extract (EKPO),EKPO,ZZMAIL,custom_email,PROPOSED_CUSTOM_FIELD,ekpo_zzmail,,text,535381,1965021,3366,8719
+purchasing document item table extract (EKPO),EKPO,ZZOBSERV_EMISION,custom_issue_remarks,PROPOSED_CUSTOM_FIELD,ekpo_zzobserv_emision,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ZZFL_NO_LOTE,custom_no_batch_indicator,PROPOSED_CUSTOM_FIELD,ekpo_zzfl_no_lote,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,REFSITE,reference_site,PROPOSED_SAP_STANDARD,ekpo_refsite,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,/SAPMP/GPOSE,mill_generic_item_number,PROPOSED_UNCERTAIN,ekpo_sapmp_gpose,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,ANGPN,,NO_NAME_MEANING_UNKNOWN,ekpo_angpn,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,ADMOI,,NO_NAME_MEANING_UNKNOWN,ekpo_admoi,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ADPRI,,NO_NAME_MEANING_UNKNOWN,ekpo_adpri,,text,1,1965021,1,8719
+purchasing document item table extract (EKPO),EKPO,LPRIO,delivery_priority,PROPOSED_SAP_STANDARD,ekpo_lprio,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,ADACN,,NO_NAME_MEANING_UNKNOWN,ekpo_adacn,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,AFPNR,,NO_NAME_MEANING_UNKNOWN,ekpo_afpnr,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,BSARK,customer_order_type,PROPOSED_UNCERTAIN,ekpo_bsark,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,AUDAT,customer_order_date,PROPOSED_UNCERTAIN,ekpo_audat,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ANGNR,quotation_number,PROPOSED_SAP_STANDARD,ekpo_angnr,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,PNSTAT,,NO_NAME_MEANING_UNKNOWN,ekpo_pnstat,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ADDNS,,NO_NAME_MEANING_UNKNOWN,ekpo_addns,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SERRU,,NO_NAME_MEANING_UNKNOWN,ekpo_serru,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SERNP,serial_number_profile,PROPOSED_SAP_STANDARD,ekpo_sernp,,text,31089,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,DISUB_SOBKZ,subcontracting_special_stock_indicator,PROPOSED_SAP_STANDARD,ekpo_disub_sobkz,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,DISUB_PSPNR,subcontracting_wbs_element,PROPOSED_SAP_STANDARD,ekpo_disub_pspnr,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,DISUB_KUNNR,subcontracting_customer_code,PROPOSED_SAP_STANDARD,ekpo_disub_kunnr,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,DISUB_VBELN,subcontracting_sales_document_number,PROPOSED_SAP_STANDARD,ekpo_disub_vbeln,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,DISUB_POSNR,subcontracting_sales_document_item,PROPOSED_SAP_STANDARD,ekpo_disub_posnr,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,DISUB_OWNER,subcontracting_stock_owner,APPROVED_OTHER,ekpo_disub_owner,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,STPAC,,NO_NAME_MEANING_UNKNOWN,ekpo_stpac,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,LGBZO,,NO_NAME_MEANING_UNKNOWN,ekpo_lgbzo,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,LGBZO_B,,NO_NAME_MEANING_UNKNOWN,ekpo_lgbzo_b,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,ADDRNUM,address_number,PROPOSED_UNCERTAIN,ekpo_addrnum,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,CONSNUM,,NO_NAME_MEANING_UNKNOWN,ekpo_consnum,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,BORGR_MISS,,NO_NAME_MEANING_UNKNOWN,ekpo_borgr_miss,,text,1,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,REF_ITEM,reference_item,PROPOSED_UNCERTAIN,ekpo_ref_item,,text,1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,SOURCE_ID,origin_profile,PROPOSED_UNCERTAIN,ekpo_source_id,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,SOURCE_KEY,source_key,PROPOSED_UNCERTAIN,ekpo_source_key,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,PUT_BACK,put_back_indicator,PROPOSED_UNCERTAIN,ekpo_put_back,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,POL_ID,,NO_NAME_MEANING_UNKNOWN,ekpo_pol_id,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,CONS_ORDER,,NO_NAME_MEANING_UNKNOWN,ekpo_cons_order,,text,0,1965021,0,8719
+purchasing document item table extract (EKPO),EKPO,AERO_EQUI,,NO_NAME_MEANING_UNKNOWN,ekpo_aero_equi,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,ZZDISTANCIA,custom_distance,PROPOSED_CUSTOM_FIELD,ekpo_zzdistancia,,"numeric(15,3)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,ZZCANTIDAD,custom_quantity,PROPOSED_CUSTOM_FIELD,ekpo_zzcantidad,,"numeric(15,3)",1965021,1965021,8719,8719
+purchasing document item table extract (EKPO),EKPO,ZZUNIDAD,custom_unit,PROPOSED_CUSTOM_FIELD,ekpo_zzunidad,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,BSART,purchasing_document_type,APPROVED_REUSE,ekko_bsart,Purchasing Doc. Type; Document Type,text,1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,BSAKZ,control_indicator,APPROVED_REUSE,ekko_bsakz,Control indicator; Control,text,983579,1965021,793,8719
+purchasing document header (EKKO),EKKO,ERNAM,created_by_username,APPROVED_OTHER,ekko_ernam,,text,1947511,1965021,8719,8719
+purchasing document header (EKKO),EKKO,PINCR,item_number_interval,PROPOSED_SAP_STANDARD,ekko_pincr,,text,1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,LPONR,last_item_number,PROPOSED_SAP_STANDARD,ekko_lponr,,text,1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,LIFNR,vendor_code,APPROVED_OTHER,ekko_lifnr,Vendor; Supplier,text,1903617,1965021,8719,8719
+purchasing document header (EKKO),EKKO,SPRAS,language_code,PROPOSED_SAP_STANDARD,ekko_spras,,text,1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,ZTERM,payment_terms_code,PROPOSED_SAP_STANDARD,ekko_zterm,Terms of Payment; PayT,text,1884960,1965021,8715,8719
+purchasing document header (EKKO),EKKO,ZBD1T,cash_discount_days_1,PROPOSED_SAP_STANDARD,ekko_zbd1t,Days 1; Day1,text,1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,ZBD2T,cash_discount_days_2,PROPOSED_SAP_STANDARD,ekko_zbd2t,Days 2; Day2,text,1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,ZBD3T,net_payment_days,PROPOSED_SAP_STANDARD,ekko_zbd3t,Days net; Net,text,1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,ZBD1P,cash_discount_percent_1,PROPOSED_SAP_STANDARD,ekko_zbd1p,Discount Percent 1; Disc.1,"numeric(15,3)",1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,ZBD2P,cash_discount_percent_2,PROPOSED_SAP_STANDARD,ekko_zbd2p,Discount Percent 2; Disc.2,"numeric(15,3)",1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,EKORG,purchasing_organization_code,APPROVED_REUSE,ekko_ekorg,Purch. Organization; Purchasing Org.,varchar(10),1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,EKGRP,purchasing_group_code,APPROVED_REUSE,ekko_ekgrp,Purchasing Group; Purch. Group,varchar(10),1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,WAERS,document_currency_code,APPROVED_REUSE,ekko_currency,Currency; Document Currency,varchar(3),1965000,1965021,8719,8719
+purchasing document header (EKKO),EKKO,WKURS,exchange_rate,PROPOSED_SAP_STANDARD,ekko_wkurs,,text,1965000,1965021,8719,8719
+purchasing document header (EKKO),EKKO,KUFIX,exchange_rate_fixed_indicator,PROPOSED_SAP_STANDARD,ekko_kufix,,text,979,1965021,0,8719
+purchasing document header (EKKO),EKKO,BEDAT,purchase_order_date,APPROVED_REUSE,ekko_document_date,Document Date; Doc. Date,date,1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,KDATB,validity_period_start_date,APPROVED_REUSE,ekko_kdatb,Validity Per. Start; Validity Start,date,92224,1965021,0,8719
+purchasing document header (EKKO),EKKO,KDATE,validity_period_end_date,APPROVED_REUSE,ekko_kdate,Validity Period End; Validity End,date,92221,1965021,0,8719
+purchasing document header (EKKO),EKKO,BWBDT,bid_submission_deadline_date,PROPOSED_SAP_STANDARD,ekko_bwbdt,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,ANGDT,quotation_deadline_date,PROPOSED_SAP_STANDARD,ekko_angdt,,date,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,BNDDT,binding_period_end_date,PROPOSED_SAP_STANDARD,ekko_bnddt,,date,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,GWLDT,warranty_date,PROPOSED_SAP_STANDARD,ekko_gwldt,,date,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,AUSNR,bid_invitation_number,PROPOSED_SAP_STANDARD,ekko_ausnr,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,IHRAN,quotation_submission_date,PROPOSED_SAP_STANDARD,ekko_ihran,,date,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,IHREZ,vendor_reference,PROPOSED_SAP_STANDARD,ekko_ihrez,,text,689682,1965021,3705,8719
+purchasing document header (EKKO),EKKO,VERKF,vendor_salesperson,PROPOSED_SAP_STANDARD,ekko_verkf,,text,162021,1965021,55,8719
+purchasing document header (EKKO),EKKO,TELF1,vendor_telephone,PROPOSED_SAP_STANDARD,ekko_telf1,,text,146307,1965021,46,8719
+purchasing document header (EKKO),EKKO,LLIEF,supplying_vendor_number,APPROVED_OTHER,ekko_llief,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,ABGRU,quotation_rejection_reason_code,PROPOSED_UNCERTAIN,ekko_abgru,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,AUTLF,complete_delivery_indicator,PROPOSED_SAP_STANDARD,ekko_autlf,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,WEAKT,goods_receipt_message_indicator,PROPOSED_SAP_STANDARD,ekko_weakt,,text,368,1965021,0,8719
+purchasing document header (EKKO),EKKO,RESWK,supplying_plant_code,PROPOSED_SAP_STANDARD,ekko_reswk,,text,1048931,1965021,4917,8719
+purchasing document header (EKKO),EKKO,LBLIF,goods_supplier_code,PROPOSED_SAP_STANDARD,ekko_lblif,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,KTWRT,target_value_header_amount,APPROVED_REUSE,ekko_ktwrt,Target Val. (Header); Target Value,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,SUBMI,collective_number,APPROVED_REUSE,ekko_submi,Collective Number; Collective No.,text,228229,1965021,14,8719
+purchasing document header (EKKO),EKKO,KNUMV,pricing_condition_record_number,PROPOSED_SAP_STANDARD,ekko_knumv,,text,895942,1965021,7926,8719
+purchasing document header (EKKO),EKKO,KALSM,costing_sheet,APPROVED_OTHER,ekko_kalsm,,text,981392,1965021,7926,8719
+purchasing document header (EKKO),EKKO,LIFRE,invoicing_party_code,PROPOSED_SAP_STANDARD,ekko_lifre,,text,905807,1965021,3796,8719
+purchasing document header (EKKO),EKKO,EXNUM,foreign_trade_data_number,PROPOSED_SAP_STANDARD,ekko_exnum,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,UNSEZ,our_reference,PROPOSED_SAP_STANDARD,ekko_unsez,,text,112633,1965021,0,8719
+purchasing document header (EKKO),EKKO,LOGSY,logical_system,PROPOSED_SAP_STANDARD,ekko_logsy,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,UPINC,subitem_number_interval,PROPOSED_SAP_STANDARD,ekko_upinc,,text,1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,STAKO,time_dependent_conditions_indicator,PROPOSED_SAP_STANDARD,ekko_stako,,text,84472,1965021,0,8719
+purchasing document header (EKKO),EKKO,FRGGR,release_group,APPROVED_REUSE,ekko_frggr,Release group; Grp,text,103351,1965021,0,8719
+purchasing document header (EKKO),EKKO,FRGSX,release_strategy,APPROVED_REUSE,ekko_frgsx,Release Strategy; Rel. Strategy,text,103351,1965021,0,8719
+purchasing document header (EKKO),EKKO,FRGKE,release_indicator,APPROVED_REUSE,ekko_frgke,Release indicator; Release ind.,text,103351,1965021,0,8719
+purchasing document header (EKKO),EKKO,FRGZU,release_state,APPROVED_REUSE,ekko_frgzu,Release status; Rel.stat,text,101423,1965021,0,8719
+purchasing document header (EKKO),EKKO,FRGRL,release_incomplete_indicator,PROPOSED_SAP_STANDARD,ekko_frgrl,,text,1928,1965021,0,8719
+purchasing document header (EKKO),EKKO,LANDS,tax_return_country_code,PROPOSED_SAP_STANDARD,ekko_lands,,text,1927659,1965021,8719,8719
+purchasing document header (EKKO),EKKO,LPHIS,release_documentation_indicator,PROPOSED_SAP_STANDARD,ekko_lphis,,text,47608,1965021,0,8719
+purchasing document header (EKKO),EKKO,STCEG_L,vat_registration_country_code,PROPOSED_SAP_STANDARD,ekko_stceg_l,,text,1855944,1965021,8719,8719
+purchasing document header (EKKO),EKKO,STCEG,vat_registration_number,PROPOSED_SAP_STANDARD,ekko_stceg,,text,10033,1965021,0,8719
+purchasing document header (EKKO),EKKO,ABSGR,cancellation_reason_code,PROPOSED_UNCERTAIN,ekko_absgr,,text,1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,ADDNR,additional_document_number,PROPOSED_UNCERTAIN,ekko_addnr,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,KORNR,correction_data_indicator,PROPOSED_UNCERTAIN,ekko_kornr,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,MEMORY,incomplete_indicator,APPROVED_REUSE,ekko_memory,Incomplete; I,text,6050,1965021,0,8719
+purchasing document header (EKKO),EKKO,PROCSTAT,processing_status_code,PROPOSED_SAP_STANDARD,ekko_procstat,,text,1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,RLWRT,total_value_at_release,PROPOSED_SAP_STANDARD,ekko_rlwrt,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,REVNO,version_number,PROPOSED_SAP_STANDARD,ekko_revno,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,SCMPROC,scm_process_code,PROPOSED_UNCERTAIN,ekko_scmproc,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,MEMORYTYPE,incompleteness_category_code,PROPOSED_SAP_STANDARD,ekko_memorytype,,text,6045,1965021,0,8719
+purchasing document header (EKKO),EKKO,RETTP,retention_indicator,PROPOSED_SAP_STANDARD,ekko_rettp,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,MSR_ID,returns_process_id,PROPOSED_UNCERTAIN,ekko_msr_id,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,HIERARCHY_EXISTS,contract_hierarchy_exists_indicator,PROPOSED_SAP_STANDARD,ekko_hierarchy_exists,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,THRESHOLD_EXISTS,exchange_threshold_exists_indicator,PROPOSED_UNCERTAIN,ekko_threshold_exists,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,LEGAL_CONTRACT,legal_contract_number,PROPOSED_SAP_STANDARD,ekko_legal_contract,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,DESCRIPTION,contract_description,PROPOSED_SAP_STANDARD,ekko_description,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,RELEASE_DATE,contract_release_date,PROPOSED_SAP_STANDARD,ekko_release_date,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,SHIPCOND,shipping_conditions_code,PROPOSED_SAP_STANDARD,ekko_shipcond,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,INCOV,incoterms_version,PROPOSED_SAP_STANDARD,ekko_incov,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,FORCE_ID,force_element_id,PROPOSED_UNCERTAIN,ekko_force_id,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,FORCE_CNT,force_element_counter,PROPOSED_UNCERTAIN,ekko_force_cnt,,text,1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,RELOC_ID,relocation_id,PROPOSED_UNCERTAIN,ekko_reloc_id,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,RELOC_SEQ_ID,relocation_step_sequence,PROPOSED_UNCERTAIN,ekko_reloc_seq_id,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,PLC,,NO_NAME_MEANING_UNKNOWN,ekko_plc,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,SMB,,NO_NAME_MEANING_UNKNOWN,ekko_smb,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,ECC,,NO_NAME_MEANING_UNKNOWN,ekko_ecc,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,IPP,,NO_NAME_MEANING_UNKNOWN,ekko_ipp,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,CUR,,NO_NAME_MEANING_UNKNOWN,ekko_cur,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,ECO,,NO_NAME_MEANING_UNKNOWN,ekko_eco,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,PCO,,NO_NAME_MEANING_UNKNOWN,ekko_pco,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,DPT,,NO_NAME_MEANING_UNKNOWN,ekko_dpt,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,TOP,,NO_NAME_MEANING_UNKNOWN,ekko_top,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,SUS,,NO_NAME_MEANING_UNKNOWN,ekko_sus,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,PCN,,NO_NAME_MEANING_UNKNOWN,ekko_pcn,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,TRU,,NO_NAME_MEANING_UNKNOWN,ekko_tru,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,PCY,,NO_NAME_MEANING_UNKNOWN,ekko_pcy,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,PCD,,NO_NAME_MEANING_UNKNOWN,ekko_pcd,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,PBN,,NO_NAME_MEANING_UNKNOWN,ekko_pbn,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,AMN,,NO_NAME_MEANING_UNKNOWN,ekko_amn,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,DNO,,NO_NAME_MEANING_UNKNOWN,ekko_dno,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,POSTAT,procurement_status_code,PROPOSED_UNCERTAIN,ekko_postat,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,POHF_TYPE,seasonal_document_type,PROPOSED_UNCERTAIN,ekko_pohf_type,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,EQ_EINDT,same_delivery_date_indicator,PROPOSED_UNCERTAIN,ekko_eq_eindt,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,EQ_WERKS,same_plant_indicator,PROPOSED_UNCERTAIN,ekko_eq_werks,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,FIXPO,firm_deal_indicator,PROPOSED_UNCERTAIN,ekko_fixpo,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,EKGRP_ALLOW,purchasing_group_change_allowed_indicator,PROPOSED_UNCERTAIN,ekko_ekgrp_allow,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,WERKS_ALLOW,plant_change_allowed_indicator,PROPOSED_UNCERTAIN,ekko_werks_allow,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,CONTRACT_ALLOW,contract_change_allowed_indicator,PROPOSED_UNCERTAIN,ekko_contract_allow,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,PSTYP_ALLOW,item_category_change_allowed_indicator,PROPOSED_UNCERTAIN,ekko_pstyp_allow,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,FIXPO_ALLOW,firm_deal_change_allowed_indicator,PROPOSED_UNCERTAIN,ekko_fixpo_allow,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,KEY_ID_ALLOW,budget_key_change_allowed_indicator,PROPOSED_UNCERTAIN,ekko_key_id_allow,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,AUREL_ALLOW,allocation_relevance_change_allowed_indicator,PROPOSED_UNCERTAIN,ekko_aurel_allow,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,DELPER_ALLOW,delivery_period_change_allowed_indicator,PROPOSED_UNCERTAIN,ekko_delper_allow,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,EINDT_ALLOW,delivery_date_change_allowed_indicator,PROPOSED_UNCERTAIN,ekko_eindt_allow,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,OTB_LEVEL,otb_check_level,PROPOSED_SAP_STANDARD,ekko_otb_level,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,OTB_COND_TYPE,otb_condition_type,PROPOSED_SAP_STANDARD,ekko_otb_cond_type,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,KEY_ID,budget_key_id,PROPOSED_SAP_STANDARD,ekko_key_id,,text,1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,OTB_VALUE,otb_required_budget,PROPOSED_SAP_STANDARD,ekko_otb_value,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,OTB_CURR,otb_currency_code,PROPOSED_SAP_STANDARD,ekko_otb_curr,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,OTB_RES_VALUE,otb_reserved_budget,PROPOSED_SAP_STANDARD,ekko_otb_res_value,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,OTB_SPEC_VALUE,otb_special_release_budget,PROPOSED_SAP_STANDARD,ekko_otb_spec_value,,"numeric(23,2)",1965021,1965021,8719,8719
+purchasing document header (EKKO),EKKO,SPR_RSN_PROFILE,otb_special_release_reason_profile,PROPOSED_SAP_STANDARD,ekko_spr_rsn_profile,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,BUDG_TYPE,otb_budget_type,PROPOSED_SAP_STANDARD,ekko_budg_type,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,OTB_STATUS,otb_check_status,PROPOSED_SAP_STANDARD,ekko_otb_status,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,OTB_REASON,otb_reason_code,PROPOSED_SAP_STANDARD,ekko_otb_reason,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,CHECK_TYPE,otb_check_type,PROPOSED_SAP_STANDARD,ekko_check_type,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,CON_OTB_REQ,contract_otb_required_indicator,PROPOSED_SAP_STANDARD,ekko_con_otb_req,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,CON_PREBOOK_LEV,contract_otb_prebooking_level,PROPOSED_SAP_STANDARD,ekko_con_prebook_lev,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,CON_DISTR_LEV,contract_otb_distribution_level,PROPOSED_SAP_STANDARD,ekko_con_distr_lev,,text,0,1965021,0,8719
+purchasing document header (EKKO),EKKO,FECHCONF_COND,custom_condition_confirmation_date,PROPOSED_CUSTOM_FIELD,ekko_fechconf_cond,,date,1,1965021,0,8719
+purchasing document header (EKKO),EKKO,FECHCONF_PED,custom_order_confirmation_date,PROPOSED_CUSTOM_FIELD,ekko_fechconf_ped,,date,1,1965021,0,8719
+schedule line (EKET),EKET,EKET_COUNT,schedule_line_count,PACKAGE_DERIVED,eket_schedule_line_count,EKET schedule lines,integer,1920523,1965021,8719,8719
+schedule line (EKET),EKET,EKET_EINDT_FIRST,first_delivery_date,PACKAGE_DERIVED,eket_first_delivery_date,EKET first delivery date (EINDT),date,1907924,1965021,8719,8719
+schedule line (EKET),EKET,EKET_EINDT_LAST,last_delivery_date,PACKAGE_DERIVED,eket_last_delivery_date,EKET last delivery date (EINDT),date,1907924,1965021,8719,8719
+(lineage),LINEAGE,,source_document_currency_code,LINEAGE,source_document_currency_code,,varchar(5),1965000,1965021,8719,8719
+(lineage),LINEAGE,,record_source,LINEAGE,record_source,,varchar(32),1965021,1965021,8719,8719
+(lineage),LINEAGE,,company_code,LINEAGE,company_code,,varchar(10),1965021,1965021,8719,8719
+(lineage),LINEAGE,,source_system,LINEAGE,source_system,,varchar(32),1965021,1965021,8719,8719
+(lineage),LINEAGE,,t_code,LINEAGE,t_code,,varchar(16),1965021,1965021,8719,8719
+(lineage),LINEAGE,,dataset_id,LINEAGE,dataset_id,,varchar(32),1965021,1965021,8719,8719
+(lineage),LINEAGE,,extraction_run_id,LINEAGE,extraction_run_id,,varchar(32),1965021,1965021,8719,8719
+(lineage),LINEAGE,,source_file,LINEAGE,source_file,,text,1965021,1965021,8719,8719
+(lineage),LINEAGE,,source_row_no,LINEAGE,source_row_no,,integer,1965021,1965021,8719,8719
+schedule line (EKET),EKET,EBELN,purchasing_document_number,APPROVED_REUSE,eket_purchasing_document,Purchasing Document; Purchasing Doc.,varchar(20),2617935,2617935,10309,10309
+schedule line (EKET),EKET,EBELP,purchasing_document_item,APPROVED_REUSE,eket_item,Item; Item (EBELP),varchar(20),2617935,2617935,10309,10309
+schedule line (EKET),EKET,ETENR,schedule_line_number,PROPOSED_SAP_STANDARD,eket_schedule_line,,varchar(20),2617935,2617935,10309,10309
+schedule line (EKET),EKET,EINDT,delivery_date,PROPOSED_SAP_STANDARD,eket_delivery_date,EKET first delivery date (EINDT); EKET last delivery date (EINDT),date,2617907,2617935,10309,10309
+schedule line (EKET),EKET,SLFDT,statistical_delivery_date,PROPOSED_SAP_STANDARD,eket_stat_rel_delivery_date,,date,2613968,2617935,10309,10309
+schedule line (EKET),EKET,LPEIN,delivery_date_category,PROPOSED_SAP_STANDARD,eket_lpein,,text,2617907,2617935,10309,10309
+schedule line (EKET),EKET,MENGE,order_quantity,APPROVED_REUSE,eket_menge,Order Quantity; PO Quantity,"numeric(15,3)",2617935,2617935,10309,10309
+schedule line (EKET),EKET,AMENG,previous_quantity,PROPOSED_SAP_STANDARD,eket_ameng,,"numeric(15,3)",2617935,2617935,10309,10309
+schedule line (EKET),EKET,WEMNG,received_quantity,PROPOSED_SAP_STANDARD,eket_wemng,,"numeric(15,3)",2617935,2617935,10309,10309
+schedule line (EKET),EKET,WAMNG,issued_quantity,PROPOSED_SAP_STANDARD,eket_wamng,,"numeric(15,3)",2617935,2617935,10309,10309
+schedule line (EKET),EKET,UZEIT,delivery_time,PROPOSED_SAP_STANDARD,eket_uzeit,,time,2617935,2617935,10309,10309
+schedule line (EKET),EKET,BANFN,purchase_requisition_number,PROPOSED_SAP_STANDARD,eket_banfn,,text,437104,2617935,105,10309
+schedule line (EKET),EKET,BNFPO,purchase_requisition_item,PROPOSED_SAP_STANDARD,eket_bnfpo,,text,2617935,2617935,10309,10309
+schedule line (EKET),EKET,ESTKZ,creation_indicator,PROPOSED_SAP_STANDARD,eket_estkz,,text,2617935,2617935,10309,10309
+schedule line (EKET),EKET,QUNUM,quota_arrangement_number,PROPOSED_SAP_STANDARD,eket_qunum,,text,364934,2617935,0,10309
+schedule line (EKET),EKET,QUPOS,quota_arrangement_item,PROPOSED_SAP_STANDARD,eket_qupos,,text,2617935,2617935,10309,10309
+schedule line (EKET),EKET,MAHNZ,reminder_count,PROPOSED_SAP_STANDARD,eket_mahnz,,text,2617935,2617935,10309,10309
+schedule line (EKET),EKET,BEDAT,purchase_order_date,APPROVED_REUSE,eket_schedule_line_order_date,Document Date; Doc. Date,date,2617935,2617935,10309,10309
+schedule line (EKET),EKET,RSNUM,reservation_number,APPROVED_OTHER,eket_rsnum,,text,2617935,2617935,10309,10309
+schedule line (EKET),EKET,SERNR,bom_explosion_number,PROPOSED_SAP_STANDARD,eket_sernr,,text,0,2617935,0,10309
+schedule line (EKET),EKET,FIXKZ,schedule_line_fixed_indicator,PROPOSED_SAP_STANDARD,eket_fixkz,,text,2294572,2617935,10309,10309
+schedule line (EKET),EKET,GLMNG,delivered_quantity,PROPOSED_SAP_STANDARD,eket_glmng,,"numeric(15,3)",2617935,2617935,10309,10309
+schedule line (EKET),EKET,DABMG,mrp_reduced_quantity,PROPOSED_SAP_STANDARD,eket_dabmg,,text,2617935,2617935,10309,10309
+schedule line (EKET),EKET,CHARG,batch_number,APPROVED_OTHER,eket_charg,,text,4259,2617935,0,10309
+schedule line (EKET),EKET,LICHA,vendor_batch_number,PROPOSED_SAP_STANDARD,eket_licha,,text,1,2617935,0,10309
+schedule line (EKET),EKET,CHKOM,components_changed_indicator,PROPOSED_SAP_STANDARD,eket_chkom,,text,0,2617935,0,10309
+schedule line (EKET),EKET,VERID,production_version,APPROVED_OTHER,eket_verid,,text,22579,2617935,0,10309
+schedule line (EKET),EKET,ABART,release_type,PROPOSED_SAP_STANDARD,eket_abart,,text,0,2617935,0,10309
+schedule line (EKET),EKET,MNG02,committed_quantity,PROPOSED_SAP_STANDARD,eket_mng02,,"numeric(15,3)",2617935,2617935,10309,10309
+schedule line (EKET),EKET,DAT01,committed_date,PROPOSED_SAP_STANDARD,eket_dat01,,date,315897,2617935,3241,10309
+schedule line (EKET),EKET,ALTDT,previous_delivery_date,PROPOSED_SAP_STANDARD,eket_altdt,,date,545418,2617935,0,10309
+schedule line (EKET),EKET,AULWE,route_schedule,PROPOSED_SAP_STANDARD,eket_aulwe,,text,11491,2617935,427,10309
+schedule line (EKET),EKET,MBDAT,material_availability_date,PROPOSED_SAP_STANDARD,eket_mbdat,,date,286490,2617935,2502,10309
+schedule line (EKET),EKET,MBUHR,material_staging_time,PROPOSED_SAP_STANDARD,eket_mbuhr,,time,2617935,2617935,10309,10309
+schedule line (EKET),EKET,LDDAT,loading_date,PROPOSED_SAP_STANDARD,eket_lddat,,date,284935,2617935,2502,10309
+schedule line (EKET),EKET,LDUHR,loading_time,PROPOSED_SAP_STANDARD,eket_lduhr,,time,2617935,2617935,10309,10309
+schedule line (EKET),EKET,TDDAT,transportation_planning_date,PROPOSED_SAP_STANDARD,eket_tddat,,date,284935,2617935,2502,10309
+schedule line (EKET),EKET,TDUHR,transportation_planning_time,PROPOSED_SAP_STANDARD,eket_tduhr,,time,2617935,2617935,10309,10309
+schedule line (EKET),EKET,WADAT,goods_issue_date,PROPOSED_SAP_STANDARD,eket_wadat,,date,284935,2617935,2502,10309
+schedule line (EKET),EKET,WAUHR,goods_issue_time,PROPOSED_SAP_STANDARD,eket_wauhr,,time,2617935,2617935,10309,10309
+schedule line (EKET),EKET,ELDAT,goods_receipt_end_date,PROPOSED_SAP_STANDARD,eket_eldat,,date,284924,2617935,2502,10309
+schedule line (EKET),EKET,ELUHR,goods_receipt_end_time,PROPOSED_SAP_STANDARD,eket_eluhr,,time,2617935,2617935,10309,10309
+schedule line (EKET),EKET,ANZSN,serial_number_count,PROPOSED_SAP_STANDARD,eket_anzsn,,text,2617935,2617935,10309,10309
+schedule line (EKET),EKET,NODISP,reservation_not_mrp_relevant_indicator,PROPOSED_SAP_STANDARD,eket_nodisp,,text,0,2617935,0,10309
+schedule line (EKET),EKET,GEO_ROUTE,geographical_route,PROPOSED_SAP_STANDARD,eket_geo_route,,text,0,2617935,0,10309
+schedule line (EKET),EKET,ROUTE_GTS,gts_route_code,PROPOSED_SAP_STANDARD,eket_route_gts,,text,0,2617935,0,10309
+schedule line (EKET),EKET,GTS_IND,goods_traffic_type,PROPOSED_SAP_STANDARD,eket_gts_ind,,text,0,2617935,0,10309
+schedule line (EKET),EKET,TSP,transportation_service_provider,PROPOSED_SAP_STANDARD,eket_tsp,,text,0,2617935,0,10309
+schedule line (EKET),EKET,CD_LOCNO,cross_docking_location_number,PROPOSED_SAP_STANDARD,eket_cd_locno,,text,0,2617935,0,10309
+schedule line (EKET),EKET,CD_LOCTYPE,cross_docking_location_type,PROPOSED_SAP_STANDARD,eket_cd_loctype,,text,0,2617935,0,10309
+schedule line (EKET),EKET,HANDOVERDATE,handover_date,PROPOSED_SAP_STANDARD,eket_handoverdate,,text,0,2617935,0,10309
+schedule line (EKET),EKET,HANDOVERTIME,handover_time,PROPOSED_SAP_STANDARD,eket_handovertime,,time,2617935,2617935,10309,10309
+schedule line (EKET),EKET,SEL,,NO_NAME_MEANING_UNKNOWN,eket_sel,,text,2617935,2617935,10309,10309
+schedule line (EKET),EKET,CCI,,NO_NAME_MEANING_UNKNOWN,eket_cci,,text,0,2617935,0,10309
+schedule line (EKET),EKET,SEN,,NO_NAME_MEANING_UNKNOWN,eket_sen,,text,2617935,2617935,10309,10309
+schedule line (EKET),EKET,PSEL,,NO_NAME_MEANING_UNKNOWN,eket_psel,,text,2617935,2617935,10309,10309
+schedule line (EKET),EKET,PCCI,,NO_NAME_MEANING_UNKNOWN,eket_pcci,,text,0,2617935,0,10309
+schedule line (EKET),EKET,PSEN,,NO_NAME_MEANING_UNKNOWN,eket_psen,,text,2617935,2617935,10309,10309
+schedule line (EKET),EKET,DNO,,NO_NAME_MEANING_UNKNOWN,eket_dno,,text,0,2617935,0,10309
+schedule line (EKET),EKET,SHM,,NO_NAME_MEANING_UNKNOWN,eket_shm,,text,0,2617935,0,10309
+schedule line (EKET),EKET,SMB,,NO_NAME_MEANING_UNKNOWN,eket_smb,,text,0,2617935,0,10309
+schedule line (EKET),EKET,ECC,,NO_NAME_MEANING_UNKNOWN,eket_ecc,,text,0,2617935,0,10309
+schedule line (EKET),EKET,PLC,,NO_NAME_MEANING_UNKNOWN,eket_plc,,text,0,2617935,0,10309
+schedule line (EKET),EKET,KEY_ID,budget_key_id,PROPOSED_SAP_STANDARD,eket_key_id,,text,2617935,2617935,10309,10309
+schedule line (EKET),EKET,OTB_VALUE,otb_required_budget,PROPOSED_SAP_STANDARD,eket_otb_value,,text,2617935,2617935,10309,10309
+schedule line (EKET),EKET,OTB_CURR,otb_currency_code,PROPOSED_SAP_STANDARD,eket_otb_curr,,text,0,2617935,0,10309
+schedule line (EKET),EKET,OTB_RES_VALUE,otb_reserved_budget,PROPOSED_SAP_STANDARD,eket_otb_res_value,,text,2617935,2617935,10309,10309
+schedule line (EKET),EKET,OTB_SPEC_VALUE,otb_special_release_budget,PROPOSED_SAP_STANDARD,eket_otb_spec_value,,text,2617935,2617935,10309,10309
+schedule line (EKET),EKET,SPR_RSN_PROFILE,otb_special_release_reason_profile,PROPOSED_SAP_STANDARD,eket_spr_rsn_profile,,text,0,2617935,0,10309
+schedule line (EKET),EKET,BUDG_TYPE,otb_budget_type,PROPOSED_SAP_STANDARD,eket_budg_type,,text,0,2617935,0,10309
+schedule line (EKET),EKET,OTB_STATUS,otb_check_status,PROPOSED_SAP_STANDARD,eket_otb_status,,text,0,2617935,0,10309
+schedule line (EKET),EKET,OTB_REASON,otb_reason_code,PROPOSED_SAP_STANDARD,eket_otb_reason,,text,0,2617935,0,10309
+schedule line (EKET),EKET,CHECK_TYPE,otb_check_type,PROPOSED_SAP_STANDARD,eket_check_type,,text,0,2617935,0,10309
+schedule line (EKET),EKET,DL_ID,,NO_NAME_MEANING_UNKNOWN,eket_dl_id,,text,0,2617935,0,10309
+schedule line (EKET),EKET,HANDOVER_DATE,,NO_NAME_MEANING_UNKNOWN,eket_handover_date,,text,0,2617935,0,10309
+schedule line (EKET),EKET,NO_SCEM,no_event_management_indicator,PROPOSED_SAP_STANDARD,eket_no_scem,,text,0,2617935,0,10309
+schedule line (EKET),EKET,DNG_DATE,reminder_creation_date,PROPOSED_SAP_STANDARD,eket_dng_date,,text,0,2617935,0,10309
+schedule line (EKET),EKET,DNG_TIME,reminder_creation_time,PROPOSED_SAP_STANDARD,eket_dng_time,,time,2617935,2617935,10309,10309
+schedule line (EKET),EKET,CNCL_ANCMNT_DONE,cancellation_announcement_done_indicator,PROPOSED_SAP_STANDARD,eket_cncl_ancmnt_done,,text,0,2617935,0,10309
+schedule line (EKET),EKET,DATESHIFT_NUMBER,date_shift_count,PROPOSED_SAP_STANDARD,eket_dateshift_number,,text,2617935,2617935,10309,10309
+(lineage),LINEAGE,,company_code,LINEAGE,company_code,,varchar(10),2617935,2617935,10309,10309
+(lineage),LINEAGE,,source_system,LINEAGE,source_system,,varchar(32),2617935,2617935,10309,10309
+(lineage),LINEAGE,,t_code,LINEAGE,t_code,,varchar(16),2617935,2617935,10309,10309
+(lineage),LINEAGE,,dataset_id,LINEAGE,dataset_id,,varchar(32),2617935,2617935,10309,10309
+(lineage),LINEAGE,,extraction_run_id,LINEAGE,extraction_run_id,,varchar(32),2617935,2617935,10309,10309
+(lineage),LINEAGE,,source_file,LINEAGE,source_file,,text,2617935,2617935,10309,10309
+(lineage),LINEAGE,,source_row_no,LINEAGE,source_row_no,,integer,2617935,2617935,10309,10309

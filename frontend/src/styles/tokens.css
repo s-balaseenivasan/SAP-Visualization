@@ -1,0 +1,293 @@
+/* ==========================================================================
+   tokens.css — the single source of design values.
+
+   Rule (docs/frontend/design_standards.md §4): colour, spacing, type and radius
+   are defined ONCE here as custom properties. A component never writes a literal
+   colour or a one-off pixel size. If a value is needed and not here, add it here.
+
+   Light theme, desktop-first. This is a finance back-office tool read on bad
+   monitors in bright rooms, so every text/background pair below targets
+   WCAG 2.1 AA (4.5:1 body, 3:1 large text).
+   ========================================================================== */
+
+:root {
+  /* ----------------------------------------------------------------------
+     Brand scales
+     Navy is the Vayona primary (sidebar, headings, chrome).
+     Green is the Vayona action colour (Execute, Sign In, success).
+     Sampled from the Vayona reference artwork in UI Refer/.
+     ---------------------------------------------------------------------- */
+  --navy-50:  #eef3fb;
+  --navy-100: #d6e2f4;
+  --navy-200: #adc3e6;
+  --navy-300: #7b9bd3;
+  --navy-400: #4a72bd;
+  --navy-500: #1f4f9e;
+  --navy-600: #143d80;
+  --navy-700: #14334f;
+  --navy-800: #0b2343;  /* header navy */
+  --navy-900: #0b1d33;
+  --navy-950: #030e1f;
+
+  --green-50:  #e8f8ef;
+  --green-100: #c7efd9;
+  --green-200: #91dfb5;
+  --green-300: #5bcd91;
+  --green-400: #22b972;
+  --green-500: #00a651;  /* primary brand green */
+  --green-600: #00854a;
+  --green-700: #007a3d;  /* action surface under white text, 5.45:1 */
+  --green-800: #05562c;
+  --green-900: #063f22;
+  --brand-lime: #b5e600;
+
+  /* Neutral grey-blue scale — the content surface family.
+     Deliberately cool-tinted so it sits with the navy rather than fighting it. */
+  --grey-0:   #ffffff;
+  --grey-25:  #fbfcfe;
+  --grey-50:  #f5f7fa;  /* page background */
+  --grey-100: #eceff4;
+  --grey-200: #dde3ea;
+  --grey-300: #c5ccd8;
+  --grey-400: #9aa4b4;
+  --grey-500: #64748b;  /* spec secondary; 4.76:1 on white ONLY */
+  --grey-600: #5b6779;  /* secondary text on any surface, 5.34:1 on page bg */
+  --grey-700: #3e4753;
+  --grey-800: #2b323c;
+  --grey-900: #10243b;
+
+  /* ----------------------------------------------------------------------
+     Semantic colour
+     Never encode meaning in colour alone (design_standards §4) — these pair
+     with an icon or a text label at every use site.
+     ---------------------------------------------------------------------- */
+  --color-success:        var(--green-600);
+  --color-success-bg:     var(--green-50);
+  --color-success-border: var(--green-200);
+  /* TEXT on the success tint. green-600 on green-50 is 4.05:1, below AA
+     for text; green-700 is 4.96:1 (frontend audit F8, computed). */
+  --color-success-text:   var(--green-700);
+
+  --color-warning:        #a15c00;
+  --color-warning-bg:     #fff6e6;
+  --color-warning-border: #f5d49a;
+
+  --color-danger:         #c62828;
+  --color-danger-bg:      #fdeceb;
+  --color-danger-border:  #f3bdb9;
+  --color-danger-hover:   #8f1d17;
+
+  --color-info:           var(--navy-500);
+  --color-info-bg:        var(--navy-50);
+  --color-info-border:    var(--navy-200);
+
+  --color-neutral:        var(--grey-600);
+  --color-neutral-bg:     var(--grey-100);
+  --color-neutral-border: var(--grey-300);
+
+  /* ----------------------------------------------------------------------
+     Surfaces and text
+     ---------------------------------------------------------------------- */
+  --surface-page:     var(--grey-50);
+  --surface-card:     var(--grey-0);
+  --surface-raised:   var(--grey-0);
+  --surface-sunken:   var(--grey-100);
+  --surface-header:   var(--grey-25);
+  --surface-hover:    var(--grey-50);
+  --surface-selected: #e5effa;
+  --surface-row-alt: #f7f9fc;
+  --surface-row-hover: #eef3f8;
+  --surface-row-selected: #e8f3ed;
+  --surface-grid-header: var(--navy-900);
+  --surface-grid-header-hover: var(--navy-700);
+  --border-grid-header: #1d3c5e;
+  --surface-sidebar:  var(--navy-900);
+  --surface-sidebar-active: var(--navy-700);
+  --surface-topbar:   var(--grey-0);
+  --surface-disabled: var(--grey-100);
+
+  --border-subtle:  var(--grey-200);
+  --border-default: var(--grey-300);
+  --border-strong:  var(--grey-400);
+  --border-control: #7f8ca0;
+  --border-focus:   var(--navy-500);
+
+  --text-primary:    var(--grey-900);
+  --text-secondary:  var(--grey-600);
+  /* Was grey-500 (#64748b): 4.43:1 on the page background and 4.13:1 on
+     sunken surfaces - below AA for the hint, placeholder and empty-cell
+     text it is used for. grey-600 is 5.34:1 / 4.98:1 (frontend audit F8).
+     Tertiary is now distinguished from secondary by size and weight, not
+     by a contrast that fails. */
+  --text-tertiary:   var(--grey-600);
+  --text-disabled:   var(--grey-400);
+  --text-inverse:    var(--grey-0);
+  --text-on-navy:    #e4ecf8;
+  --text-on-navy-dim: #9fb3d4;
+  --text-link:       var(--navy-500);
+  --text-link-hover: var(--navy-700);
+
+  --text-accent: var(--navy-700);
+
+  /* ----------------------------------------------------------------------
+     Gradients — the Vayona navy -> green signature.
+     ---------------------------------------------------------------------- */
+  /* FLAT since the 2026-12-06 redesign ("no gradients"). Kept as tokens so
+     every existing use resolves to a plain colour, not to nothing. The
+     sign-in hero keeps its gradient: it is artwork, not a working screen. */
+  --gradient-brand: linear-gradient(var(--navy-700), var(--navy-700));
+  --gradient-brand-hover: linear-gradient(var(--navy-800), var(--navy-800));
+  --gradient-hero: linear-gradient(155deg, var(--navy-900) 0%, var(--navy-700) 38%, var(--navy-500) 70%, var(--green-600) 100%);
+  --gradient-sidebar: linear-gradient(var(--navy-900), var(--navy-900));
+  --gradient-banner: linear-gradient(var(--navy-700), var(--navy-700));
+
+  /* ----------------------------------------------------------------------
+     Spacing scale — 4px base. Dense enterprise sizing, not consumer airiness.
+     ---------------------------------------------------------------------- */
+  --space-0:  0;
+  --space-1:  2px;
+  --space-2:  4px;
+  --space-3:  6px;
+  --space-4:  8px;
+  --space-5:  12px;
+  --space-6:  16px;
+  --space-7:  20px;
+  --space-8:  24px;
+  --space-9:  32px;
+  --space-10: 40px;
+  --space-11: 48px;
+  --space-12: 64px;
+
+  /* ----------------------------------------------------------------------
+     Typography
+     One family throughout with a system fallback stack (design_standards §3).
+     No webfont download: it would be an unaudited external dependency.
+     ---------------------------------------------------------------------- */
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Cascadia Mono", "Consolas", "SFMono-Regular", "Liberation Mono", monospace;
+
+  --text-2xs: 10px;
+  --text-xs:  11px;
+  --text-sm:  12px;
+  --text-md:  13px;   /* body default — dense enterprise */
+  --text-lg:  15px;
+  --text-xl:  18px;
+  --text-2xl: 22px;
+  --text-3xl: 28px;
+  --text-4xl: 34px;
+
+  --leading-tight:  1.2;
+  --leading-snug:   1.35;
+  --leading-normal: 1.5;
+  --leading-loose:  1.65;
+
+  --weight-regular:  400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+  /* No light weights for data: they fail contrast on projectors and in print. */
+
+  --tracking-wide:  0.04em;
+  --tracking-wider: 0.1em;
+
+  /* ----------------------------------------------------------------------
+     Control sizing — dense. Grid rows 32px standard (owner brief 2026-12-07),
+     28px in the compact density.
+     ---------------------------------------------------------------------- */
+  --control-height-sm: 24px;
+  --control-height-md: 30px;
+  --control-height-lg: 36px;
+  --control-height-xl: 42px;
+
+  --topbar-height:  54px;  /* 52-56px enterprise header; sticky offsets key on it */
+  --subbar-height:  34px;
+  --sidebar-width:  248px;
+  --sidebar-width-collapsed: 52px;
+  --sidebar-row-height: 32px;
+  --toolbar-height: 36px;
+  --grid-header-height: 34px;
+  --grid-row-height: 28px;  /* compact default (26-30px); standard 34px */
+  --grid-footer-height: 34px;
+  --admin-row-height: 44px;
+  --admin-control-height: 36px;
+  --admin-drawer-width: 448px;
+
+  /* ----------------------------------------------------------------------
+     Radii
+     ---------------------------------------------------------------------- */
+  --radius-xs:   2px;
+  --radius-sm:   3px;
+  --radius-md:   4px;   /* 2-4px everywhere on working screens */
+  --radius-lg:   4px;
+  --radius-xl:   4px;
+  --radius-2xl:  6px;
+  --radius-pill: 999px;
+
+  /* ----------------------------------------------------------------------
+     Shadows
+     ---------------------------------------------------------------------- */
+  --shadow-xs: none;  /* flat working screens (redesign 2026-12-06) */
+  --shadow-sm: 0 1px 2px rgba(9, 29, 53, 0.06);
+  --shadow-md: 0 4px 10px rgba(5, 22, 47, 0.10), 0 1px 3px rgba(5, 22, 47, 0.06);
+  --shadow-lg: 0 10px 28px rgba(5, 22, 47, 0.14), 0 2px 6px rgba(5, 22, 47, 0.08);
+  --shadow-xl: 0 24px 60px rgba(5, 22, 47, 0.22);
+  --shadow-focus: 0 0 0 3px rgba(31, 79, 158, 0.22);
+
+  /* ----------------------------------------------------------------------
+     Focus ring — accessibility is non-negotiable: every interactive element
+     must show this. Defined once so it cannot drift.
+     ---------------------------------------------------------------------- */
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 2px;
+  --focus-ring-color: var(--navy-500);
+  --focus-ring-color-on-navy: #8fd6ff;
+
+  /* ----------------------------------------------------------------------
+     Z-index scale — named layers, never ad-hoc numbers.
+     ---------------------------------------------------------------------- */
+  --z-base:      0;
+  --z-sticky:    100;   /* sticky table headers */
+  --z-sidebar:   200;
+  --z-topbar:    300;
+  --z-dropdown:  400;
+  --z-overlay:   500;   /* modal scrim */
+  --z-modal:     600;
+  --z-toast:     700;
+  --z-tooltip:   800;
+  --z-skiplink:  900;
+
+  /* ----------------------------------------------------------------------
+     Motion — short and functional. Respected reduced-motion below.
+     ---------------------------------------------------------------------- */
+  --duration-fast:   100ms;
+  --duration-normal: 160ms;
+  --duration-slow:   240ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0.2, 1);
+  --ease-out:      cubic-bezier(0, 0, 0.2, 1);
+}
+
+/* A user who asks for less motion gets none of ours. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-normal: 0ms;
+    --duration-slow: 0ms;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Windows High Contrast / forced colours: let the OS win, but keep the ring. */
+@media (forced-colors: active) {
+  :root {
+    --focus-ring-color: Highlight;
+    --focus-ring-color-on-navy: Highlight;
+  }
+}

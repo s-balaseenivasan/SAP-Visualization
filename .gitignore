@@ -1,0 +1,166 @@
+# Secrets - never commit
+.env
+.env.*
+*.env
+.envrc
+!/config/env/.env.example
+!/config/env/.env.production.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.ppk
+*.jks
+*.keystore
+.pgpass
+pgpass.conf
+secrets/
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+.vite/
+*.log
+
+# ---------------------------------------------------------------------------
+# Real SAP source data - NEVER COMMIT.
+# These directories hold the original extracts (multiple GB) and the customer's
+# report templates. The project constraints require that original SAP source
+# files are never modified, never committed, and never uploaded as CI
+# artifacts. Listing them here is the first of those controls; the CI secret
+# scan independently reads only an allowlist of source directories, so no CI
+# tooling opens these files even if this entry were removed.
+# ---------------------------------------------------------------------------
+Data/
+Templates/
+UI Refer/
+
+# The extraction tools that PRODUCED the archive (owner decision 2026-12-05 §1).
+# Read-only technical references. They carry extraction scripts, their own
+# documentation, and secret-bearing configuration (`backend/.env`), plus
+# installed dependency trees (node_modules, a Python venv). Never modified,
+# never executed, never committed. Directory names verified byte-exact before
+# this entry was written. The visualization application must not depend on
+# them at runtime.
+SAP-ECC-Integration/
+SAP-ECC-Integration-main-2/
+SAP-ECC-Integration-3/
+SAP-ECC-Integration-4/
+Attachments/
+/historical_data/
+
+# Derived from the source data - regenerable, and may contain SAP values
+*.parquet
+*.csv.gz
+quarantine/
+etl/_work/
+etl/checkpoints/
+
+# Test, scan and report output
+test-results/
+playwright-report/
+trace.zip
+.secrets.scan.json
+coverage.xml
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Local tooling
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Measured source-header inventories are evidence, NOT source data: they contain
+# only column header text (no SAP records), so they are committed deliberately.
+!docs/reports/measured-source-headers-*.json
+
+# ---------------------------------------------------------------------------
+# Owner decision 2026-12-05 §3 - additional exclusions reviewed before the
+# first commit. Every path below is PRESERVED ON DISK; this file controls what
+# version control tracks, nothing else.
+# ---------------------------------------------------------------------------
+
+# Database dumps and storage. A dump of sap_bench or sap_provision_test holds
+# real SAP financial records - the same data as Data/, in a different wrapper.
+*.dump
+*.pgdump
+*.sql.gz
+*.sql.bz2
+*.backup
+*.bak
+pgdata/
+pg_data/
+
+# Generated exports. Produced by the export pipeline FROM archive records, so
+# an export is archive data however it is formatted. The Templates/ workbooks
+# are excluded separately as client material.
+exports/
+export_output/
+*.part[0-9]*.csv
+
+# Local backups, including the retired vanilla frontend. That backup lives
+# outside the project by design; these entries stop a future in-tree copy
+# being committed by accident.
+backup/
+backups/
+*-backup/
+*.old
+
+# Temporary and editor state
+tmp/
+.tmp/
+*.tmp
+*.pid
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Spreadsheets anywhere in the tree. The ONLY xlsx files in this project are
+# client SAP templates, UI reference material and generated exports - all
+# confidential. An allowlist entry is required to commit one deliberately.
+*.xlsx
+*.xls
+*.XLSX
+*.XLS
+
+# Scratch evidence captured during verification runs
+/e2e/screenshots/
+/e2e/evidence/
+*.trace.zip
+/backend/ck.txt
+/docs/evidence/*.pptx
+/docs/evidence/zqm36-multiple-selection/
+
+# Local production notes, database audit output, and extracted inventories.
+/CLAUDE.md
+/docs/reports/database-audit/
+/docs/reports/checksum-*.txt
+/docs/reports/*checksum-table-before-rebuild-*.tsv
+/docs/reports/rebuild_checksums-*.sql
+/docs/reports/*registration-rows-before-removal-*.tsv
+/docs/reports/zqm36-me80fn-inventory-*.json
+
+# Export-format evidence. The ONE xlsx that is not confidential: its Manifest
+# sheet records `sap_synthetic.fbl1n_line_item_synthetic` as the source, so it
+# holds 400 SYNTHETIC rows and no archived SAP record. It is the Q21 evidence
+# that an export is a real server-produced workbook, so it is committed
+# deliberately - named individually, never by a pattern that could widen.
+!docs/evidence/FBL1N_6400_export_sample.xlsx

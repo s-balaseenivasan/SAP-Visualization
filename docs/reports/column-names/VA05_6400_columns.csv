@@ -1,0 +1,1303 @@
+list,position,source_heading,sap_technical_name,column_name,repeat_group,repeat_count,occurrence
+Orders (VBAK),1,Sales Document,VBELN,sales_document1,sales_document,8,1
+Orders (VBAK),2,Created on,ERDAT,created_on1,created_on,6,1
+Orders (VBAK),3,Time,ERZET,time1,time,6,1
+Orders (VBAK),4,Created by,ERNAM,created_by1,created_by,6,1
+Orders (VBAK),5,Quotation valid from,ANGDT,quotation_valid_from1,quotation_valid_from,2,1
+Orders (VBAK),6,Quotation valid to,BNDDT,quotation_valid_to1,quotation_valid_to,2,1
+Orders (VBAK),7,Document Date,AUDAT,document_date1,document_date,4,1
+Orders (VBAK),8,Document cat.,VBTYP,document_cat1,document_cat,4,1
+Orders (VBAK),9,Transact.group,TRVOG,transact_group1,transact_group,2,1
+Orders (VBAK),10,Sales Doc. Type,AUART,sales_doc_type1,sales_doc_type,4,1
+Orders (VBAK),11,Order reason,AUGRU,order_reason1,order_reason,4,1
+Orders (VBAK),12,Warranty Start,GWLDT,warranty_start1,warranty_start,2,1
+Orders (VBAK),13,Collective no.,SUBMI,collective_no1,collective_no,2,1
+Orders (VBAK),14,Delivery block,LIFSK,delivery_block1,delivery_block,6,1
+Orders (VBAK),15,Billing block,FAKSK,billing_block1,billing_block,6,1
+Orders (VBAK),16,Net value,NETWR,net_value1,net_value,6,1
+Orders (VBAK),17,Doc. Currency,WAERK,doc_currency1,doc_currency,6,1
+Orders (VBAK),18,Sales Org.,VKORG,sales_org1,sales_org,4,1
+Orders (VBAK),19,Distr. Channel,VTWEG,distr_channel1,distr_channel,4,1
+Orders (VBAK),20,Division,SPART,division1,division,6,1
+Orders (VBAK),21,Sales Group,VKGRP,sales_group1,sales_group,4,1
+Orders (VBAK),22,Sales Office,VKBUR,sales_office1,sales_office,4,1
+Orders (VBAK),23,Business Area,GSBER,business_area1,business_area,4,1
+Orders (VBAK),24,Business area (2),GSKST,business_area_21,business_area_2,2,1
+Orders (VBAK),25,Valid-from date,GUEBG,valid_from_date1,valid_from_date,2,1
+Orders (VBAK),26,Valid-to date,GUEEN,valid_to_date1,valid_to_date,2,1
+Orders (VBAK),27,Doc. condition,KNUMV,doc_condition1,doc_condition,2,1
+Orders (VBAK),28,Request.dlv.dt,VDATU,request_dlv_dt1,request_dlv_dt,2,1
+Orders (VBAK),29,Prop.date type,VPRGR,prop_date_type1,prop_date_type,2,1
+Orders (VBAK),30,Complete dlv.,AUTLF,complete_dlv1,complete_dlv,2,1
+Orders (VBAK),31,Original system,VBKLA,original_system1,original_system,2,1
+Orders (VBAK),32,Indicator,VBKLT,indicator1,indicator,2,1
+Orders (VBAK),33,Pric. procedure,KALSM,pric_procedure1,pric_procedure,2,1
+Orders (VBAK),34,Shipping Cond.,VSBED,shipping_cond1,shipping_cond,2,1
+Orders (VBAK),35,Ord-rel.bill.ty,FKARA,ord_rel_bill_ty1,ord_rel_bill_ty,2,1
+Orders (VBAK),36,Probability,AWAHR,probability1,probability,4,1
+Orders (VBAK),37,Description,KTEXT,description1,description,6,1
+Orders (VBAK),38,PO Number,BSTNK,po_number1,po_number,4,1
+Orders (VBAK),39,Pur. ord. type,BSARK,pur_ord_type1,pur_ord_type,2,1
+Orders (VBAK),40,PO date,BSTDK,po_date1,po_date,2,1
+Orders (VBAK),41,Supplement,BSTZD,supplement1,supplement,2,1
+Orders (VBAK),42,Your Reference,IHREZ,your_reference1,your_reference,2,1
+Orders (VBAK),43,Name,BNAME,name1,name,4,1
+Orders (VBAK),44,Telephone,TELF1,telephone1,telephone,2,1
+Orders (VBAK),45,No.of contacts,MAHZA,no_of_contacts1,no_of_contacts,2,1
+Orders (VBAK),46,Last contact dt,MAHDT,last_contact_dt1,last_contact_dt,2,1
+Orders (VBAK),47,Sold-to party,KUNNR,sold_to_party1,sold_to_party,4,1
+Orders (VBAK),48,Cost Center,KOSTL,cost_center1,cost_center,4,1
+Orders (VBAK),49,Update group,STAFO,update_group1,update_group,4,1
+Orders (VBAK),50,Stats Currency,STWAE,stats_currency1,stats_currency,2,1
+Orders (VBAK),51,Changed on,AEDAT,changed_on1,changed_on,4,1
+Orders (VBAK),52,Main Billed Mil,KVGR1,main_billed_mil1,main_billed_mil,2,1
+Orders (VBAK),53,Country ZLP Ord,KVGR2,country_zlp_ord1,country_zlp_ord,2,1
+Orders (VBAK),54,Type of Contr.,KVGR3,type_of_contr1,type_of_contr,2,1
+Orders (VBAK),55,Customer grp 4,KVGR4,customer_grp_41,customer_grp_4,2,1
+Orders (VBAK),56,Category,KVGR5,category1,category,2,1
+Orders (VBAK),57,Agreement,KNUMA,agreement1,agreement,2,1
+Orders (VBAK),58,CO Area,KOKRS,co_area1,co_area,2,1
+Orders (VBAK),59,WBS Element,PS_PSP_PNR,wbs_element1,wbs_element,4,1
+Orders (VBAK),60,Exch. Rate Type,KURST,exch_rate_type1,exch_rate_type,4,1
+Orders (VBAK),61,Cred.Contr.Area,KKBER,cred_contr_area1,cred_contr_area,2,1
+Orders (VBAK),62,Credit account,KNKLI,credit_account1,credit_account,2,1
+Orders (VBAK),63,Cust.cred.grp,GRUPP,cust_cred_grp1,cust_cred_grp,2,1
+Orders (VBAK),64,Cred.rep.grp,SBGRP,cred_rep_grp1,cred_rep_grp,2,1
+Orders (VBAK),65,Risk category,CTLPC,risk_category1,risk_category,2,1
+Orders (VBAK),66,Currency,CMWAE,currency1,currency,2,1
+Orders (VBAK),67,Release date,CMFRE,release_date1,release_date,2,1
+Orders (VBAK),68,Next check,CMNUP,next_check1,next_check,2,1
+Orders (VBAK),69,Next date,CMNGV,next_date1,next_date,2,1
+Orders (VBAK),70,Credit value,AMTBL,credit_value1,credit_value,2,1
+Orders (VBAK),71,HierTypePricing,HITYP_PR,hiertypepricing1,hiertypepricing,2,1
+Orders (VBAK),72,Usage,ABRVW,usage1,usage,4,1
+Orders (VBAK),73,MRP for DS type,ABDIS,mrp_for_ds_type1,mrp_for_ds_type,2,1
+Orders (VBAK),74,Reference doc.,VGBEL,reference_doc1,reference_doc,4,1
+Orders (VBAK),75,Object no. hdr,OBJNR,object_no_hdr1,object_no_hdr,2,1
+Orders (VBAK),76,CCodeToBeBilled,BUKRS_VF,ccodetobebilled1,ccodetobebilled,2,1
+Orders (VBAK),77,Alt.tax class.,TAXK1,alt_tax_class1,alt_tax_class,2,1
+Orders (VBAK),78,TaxClass2-Cust.,TAXK2,taxclass2_cust1,taxclass2_cust,2,1
+Orders (VBAK),79,TaxClass3-Cust.,TAXK3,taxclass3_cust1,taxclass3_cust,2,1
+Orders (VBAK),80,TaxClass4-Cust.,TAXK4,taxclass4_cust1,taxclass4_cust,2,1
+Orders (VBAK),81,TaxClass5-Cust.,TAXK5,taxclass5_cust1,taxclass5_cust,2,1
+Orders (VBAK),82,TaxClass6-Cust.,TAXK6,taxclass6_cust1,taxclass6_cust,2,1
+Orders (VBAK),83,TaxClass7-Cust.,TAXK7,taxclass7_cust1,taxclass7_cust,2,1
+Orders (VBAK),84,TaxClass8-Cust.,TAXK8,taxclass8_cust1,taxclass8_cust,2,1
+Orders (VBAK),85,TaxClass9-Cust.,TAXK9,taxclass9_cust1,taxclass9_cust,2,1
+Orders (VBAK),86,Reference,XBLNR,reference1,reference,2,1
+Orders (VBAK),87,Assignment,ZUONR,assignment1,assignment,2,1
+Orders (VBAK),88,Prec.doc.categ.,VGTYP,prec_doc_categ1,prec_doc_categ,4,1
+Orders (VBAK),89,Search proced.,KALSM_CH,search_proced1,search_proced,2,1
+Orders (VBAK),90,Accrual period,AGRZR,accrual_period1,accrual_period,2,1
+Orders (VBAK),91,Order,AUFNR,order1,order,6,1
+Orders (VBAK),92,Notification,QMNUM,notification1,notification,4,1
+Orders (VBAK),93,Master contract,VBELN_GRP,master_contract1,master_contract,2,1
+Orders (VBAK),94,Ref.procedure,SCHEME_GRP,ref_procedure1,ref_procedure,2,1
+Orders (VBAK),95,Check partner,ABRUF_PART,check_partner1,check_partner,2,1
+Orders (VBAK),96,Pick up date,ABHOD,pick_up_date1,pick_up_date,2,1
+Orders (VBAK),97,Pick up time,ABHOV,pick_up_time1,pick_up_time,2,1
+Orders (VBAK),98,Pick up time (2),ABHOB,pick_up_time_21,pick_up_time_2,2,1
+Orders (VBAK),99,Paym.ca.pl.no.,RPLNR,paym_ca_pl_no1,paym_ca_pl_no,2,1
+Orders (VBAK),100,Req. dely time,VZEIT,req_dely_time1,req_dely_time,2,1
+Orders (VBAK),101,Tax dest. cntry,STCEG_L,tax_dest_cntry1,tax_dest_cntry,2,1
+Orders (VBAK),102,Tax depart. cty,LANDTX,tax_depart_cty1,tax_depart_cty,2,1
+Orders (VBAK),103,EU triang. deal,XEGDR,eu_triang_deal1,eu_triang_deal,2,1
+Orders (VBAK),104,Block master contr. until all lower level contracts updated,ENQUEUE_GRP,block_master_contr_until_all_lower_level_contracts_updated1,block_master_contr_until_all_lower_level_contracts_updated,2,1
+Orders (VBAK),105,CmlQtyDate,DAT_FZAU,cmlqtydate1,cmlqtydate,2,1
+Orders (VBAK),106,Mat.Avail.Date,FMBDAT,mat_avail_date1,mat_avail_date,4,1
+Orders (VBAK),107,Version,VSNMR_V,version1,version,2,1
+Orders (VBAK),108,Int.ID,HANDLE,int_id1,int_id,2,1
+Orders (VBAK),109,DG mgmt profile,PROLI,dg_mgmt_profile1,dg_mgmt_profile,2,1
+Orders (VBAK),110,Contains DG,CONT_DG,contains_dg1,contains_dg,2,1
+Orders (VBAK),111,Char 70,CRM_GUID,char_701,char_70,2,1
+Orders (VBAK),112,Time Stamp,UPD_TMSTMP,time_stamp1,time_stamp,2,1
+Orders (VBAK),113,Process ID No.,MSR_ID,process_id_no1,process_id_no,2,1
+Orders (VBAK),114,Ctrl Key,TM_CTRL_KEY,ctrl_key1,ctrl_key,2,1
+Orders (VBAK),115,Handover Location,HANDOVERLOC,handover_location1,handover_location,4,1
+Orders (VBAK),116,BillingPlanType,FPART,billingplantype1,billingplantype,2,1
+Orders (VBAK),117,Classification,VCLASSIFIC,classification1,classification,2,1
+Orders (VBAK),118,A&D Bill. rule,AD01FAREG,a_d_bill_rule1,a_d_bill_rule,2,1
+Orders (VBAK),119,Initial doc.,AD01BASDOC,initial_doc1,initial_doc,2,1
+Orders (VBAK),120,Last voucher,LASTVCHR,last_voucher1,last_voucher,2,1
+Orders (VBAK),121,PLC,PLC,plc1,plc,4,1
+Orders (VBAK),122,SMB,SMB,smb1,smb,4,1
+Orders (VBAK),123,ECC,ECC,ecc1,ecc,6,1
+Orders (VBAK),124,IPPN,IPP,ippn1,ippn,4,1
+Orders (VBAK),125,CUR,CUR,cur1,cur,2,1
+Orders (VBAK),126,ECO,ECO,eco1,eco,2,1
+Orders (VBAK),127,PCO,PCO,pco1,pco,2,1
+Orders (VBAK),128,DPT,DPT,dpt1,dpt,2,1
+Orders (VBAK),129,TOP,TOP,top1,top,2,1
+Orders (VBAK),130,SUS,SUS,sus1,sus,2,1
+Orders (VBAK),131,PCN,PCN,pcn1,pcn,2,1
+Orders (VBAK),132,CUTRN,TRU,cutrn1,cutrn,4,1
+Orders (VBAK),133,PCY,PCY,pcy1,pcy,2,1
+Orders (VBAK),134,PCD,PCD,pcd1,pcd,2,1
+Orders (VBAK),135,PBN,PBN,pbn1,pbn,2,1
+Orders (VBAK),136,AMN,AMN,amn1,amn,4,1
+Orders (VBAK),137,DNO,DNO,dno1,dno,6,1
+Orders (VBAK),138,Posting Date,PSM_BUDAT,posting_date1,posting_date,2,1
+Orders (VBAK),139,Bus. entity,SWENR,bus_entity1,bus_entity,2,1
+Orders (VBAK),140,Sales Unit,SMENR,sales_unit1,sales_unit,8,1
+Orders (VBAK),141,Sal. Phase,PHASE,sal_phase1,sal_phase,2,1
+Orders (VBAK),142,Target Incom,MTLAUR,target_incom1,target_incom,2,1
+Orders (VBAK),143,Construction stage,STAGE,construction_stage1,construction_stage,2,1
+Orders (VBAK),144,Contingency,HB_CONT_REASON,contingency1,contingency,2,1
+Orders (VBAK),145,Expiration date,HB_EXPDATE,expiration_date1,expiration_date,2,1
+Orders (VBAK),146,Resolution date,HB_RESDATE,resolution_date1,resolution_date,2,1
+Orders (VBAK),147,ETM-rel. ind.,J_3GKBAUL,etm_rel_ind1,etm_rel_ind,2,1
+Orders (VBAK),148,Application ID,MILL_APPL_ID,application_id1,application_id,2,1
+Orders (VBAK),149,Logical system,LOGSYSB,logical_system1,logical_system,4,1
+Orders (VBAK),150,Proc. Camp.Det.,KALCD,proc_camp_det1,proc_camp_det,2,1
+Orders (VBAK),151,Multiple Promotions,MULTI,multiple_promotions1,multiple_promotions,2,1
+Orders (VBAK),152,PaymMethod,SPPAYM,paymmethod1,paymmethod,2,1
+Orders (VBAK),153,Claim Header,WTYSC_CLM_HDR,claim_header1,claim_header,2,1
+Orders (VBAK),154,Project def.,COD_PARQUE,project_def1,project_def,2,1
+Orders (VBAK),155,Description (2),DESC_PARQUE,description_21,description_2,4,1
+Orders (VBAK),156,Date Contract Signat,ZZFECHA_CONTRATO,date_contract_signat1,date_contract_signat,2,1
+Orders (VBAK),157,Agree.date,ZZFECHA_ACEP,agree_date1,agree_date,2,1
+Orders (VBAK),158,Planned d.,ZZFECHA_INI_MON,planned_d1,planned_d,2,1
+Orders (VBAK),159,Planned d. (2),ZZFECHA_FIN_MON,planned_d_21,planned_d_2,2,1
+Orders (VBAK),160,Rebate,ZZRAPPEL,rebate1,rebate,2,1
+Orders (VBAK),161,Commission,ZZCOMISIONES,commission1,commission,2,1
+Orders (VBAK),162,N.guar.ye.,ZZNUM_ANIOS,n_guar_ye1,n_guar_ye,2,1
+Orders (VBAK),163,Complete,ZZCOMPLETO,complete1,complete,2,1
+Orders (VBAK),164,Transport,ZZTRANSPORTE,transport1,transport,2,1
+Orders (VBAK),165,Civil Work,ZZOBRA_CIVIL,civil_work1,civil_work,2,1
+Orders (VBAK),166,Tran.plant,ZZCENTRO_TRANS,tran_plant1,tran_plant,2,1
+Orders (VBAK),167,Guarantee Start D.,ZZFECHA_INI_GAR,guarantee_start_d1,guarantee_start_d,2,1
+Orders (VBAK),168,Guarantee End Date,ZZFECHA_FIN_GAR,guarantee_end_date1,guarantee_end_date,2,1
+Orders (VBAK),169,Length guarantee,ZZDURACION_GAR,length_guarantee1,length_guarantee,2,1
+Orders (VBAK),170,Contract End Date,ZZFECHA_FIN_CON,contract_end_date1,contract_end_date,2,1
+Orders (VBAK),171,Type of Renewal,ZZTIPO_RENOV,type_of_renewal1,type_of_renewal,2,1
+Orders (VBAK),172,Response time,ZZTIEMPO_RESP,response_time1,response_time,2,1
+Orders (VBAK),173,Reidi Date,ZZFECHA_REIDI,reidi_date1,reidi_date,2,1
+Orders (VBAK),174,Repaired at,ZZREPARADA_EN,repaired_at1,repaired_at,2,1
+Orders (VBAK),175,OF,ZZOF,of1,of,2,1
+Orders (VBAK),176,Wind Farm,ZZPARQUE,wind_farm1,wind_farm,2,1
+Orders (VBAK),177,Property,ZZPROPIEDAD,property1,property,2,1
+Orders (VBAK),178,Damege Level,ZZNIVEL_DANYO,damege_level1,damege_level,2,1
+Orders (VBAK),179,Turbine,ZZAERO_TELEM,turbine1,turbine,2,1
+Orders (VBAK),180,Series number,ZZNUM_SERIE,series_number1,series_number,2,1
+Items (VBAP),1,Sales Document,VBELN,sales_document2,sales_document,8,2
+Items (VBAP),2,Sales Document Item,POSNR,sales_document_item1,sales_document_item,2,1
+Items (VBAP),3,Material,MATNR,material1,material,4,1
+Items (VBAP),4,MaterialEntered,MATWA,materialentered1,materialentered,2,1
+Items (VBAP),5,Pr. Ref. Matl,PMATN,pr_ref_matl1,pr_ref_matl,2,1
+Items (VBAP),6,Batch,CHARG,batch1,batch,4,1
+Items (VBAP),7,Material Group,MATKL,material_group1,material_group,2,1
+Items (VBAP),8,Description,ARKTX,description2,description,6,2
+Items (VBAP),9,Item category,PSTYV,item_category1,item_category,2,1
+Items (VBAP),10,Item type,POSAR,item_type1,item_type,2,1
+Items (VBAP),11,Item rel.f.dlv.,LFREL,item_rel_f_dlv1,item_rel_f_dlv,4,1
+Items (VBAP),12,Relev.for Bill.,FKREL,relev_for_bill1,relev_for_bill,2,1
+Items (VBAP),13,Higher-lev.item,UEPOS,higher_lev_item1,higher_lev_item,2,1
+Items (VBAP),14,Altern. to item,GRPOS,altern_to_item1,altern_to_item,2,1
+Items (VBAP),15,RejectionReason,ABGRU,rejectionreason1,rejectionreason,4,1
+Items (VBAP),16,Prod.hierarchy,PRODH,prod_hierarchy1,prod_hierarchy,2,1
+Items (VBAP),17,Target Value,ZWERT,target_value1,target_value,2,1
+Items (VBAP),18,Target quantity,ZMENG,target_quantity1,target_quantity,2,1
+Items (VBAP),19,Target qty UoM,ZIEME,target_qty_uom1,target_qty_uom,2,1
+Items (VBAP),20,Conversion factor,UMZIZ,conversion_factor1,conversion_factor,2,1
+Items (VBAP),21,Conversion factor (2),UMZIN,conversion_factor_21,conversion_factor_2,2,1
+Items (VBAP),22,Base Unit,MEINS,base_unit1,base_unit,6,1
+Items (VBAP),23,Scale quantity,SMENG,scale_quantity1,scale_quantity,2,1
+Items (VBAP),24,Rounding qty,ABLFZ,rounding_qty1,rounding_qty,2,1
+Items (VBAP),25,Reconcil. Date,ABDAT,reconcil_date1,reconcil_date,2,1
+Items (VBAP),26,Absolute deviation,ABSFZ,absolute_deviation1,absolute_deviation,2,1
+Items (VBAP),27,PO item,POSEX,po_item1,po_item,2,1
+Items (VBAP),28,Cust. Material,KDMAT,cust_material1,cust_material,2,1
+Items (VBAP),29,% deviation,KBVER,deviation1,deviation,2,1
+Items (VBAP),30,Dev. days,KEVER,dev_days1,dev_days,2,1
+Items (VBAP),31,Class. of Items,VKGRU,class_of_items1,class_of_items,2,1
+Items (VBAP),32,Usage,VKAUS,usage2,usage,4,2
+Items (VBAP),33,Delivery group,GRKOR,delivery_group1,delivery_group,2,1
+Items (VBAP),34,Qty is Fixed,FMENG,qty_is_fixed1,qty_is_fixed,2,1
+Items (VBAP),35,Unlimited tol.,UEBTK,unlimited_tol1,unlimited_tol,2,1
+Items (VBAP),36,Overdeliv. Tol.,UEBTO,overdeliv_tol1,overdeliv_tol,2,1
+Items (VBAP),37,Underdel. Tol.,UNTTO,underdel_tol1,underdel_tol,2,1
+Items (VBAP),38,Billing block,FAKSP,billing_block2,billing_block,6,2
+Items (VBAP),39,Replacemt part,ATPKZ,replacemt_part1,replacemt_part,2,1
+Items (VBAP),40,Bill.meth.CO/PPC,RKFKF,bill_meth_co_ppc1,bill_meth_co_ppc,2,1
+Items (VBAP),41,Division,SPART,division2,division,6,2
+Items (VBAP),42,Business Area,GSBER,business_area2,business_area,4,2
+Items (VBAP),43,Net value,NETWR,net_value2,net_value,6,2
+Items (VBAP),44,Doc. Currency,WAERK,doc_currency2,doc_currency,6,2
+Items (VBAP),45,Max.Part.Deliv.,ANTLF,max_part_deliv1,max_part_deliv,2,1
+Items (VBAP),46,Part.dlv./item,KZTLF,part_dlv_item1,part_dlv_item,2,1
+Items (VBAP),47,Batch split,CHSPL,batch_split1,batch_split,2,1
+Items (VBAP),48,Order quantity,KWMENG,order_quantity1,order_quantity,6,1
+Items (VBAP),49,Required DlvQty,LSMENG,required_dlvqty1,required_dlvqty,2,1
+Items (VBAP),50,Cumul.confirmed qty,KBMENG,cumul_confirmed_qty1,cumul_confirmed_qty,2,1
+Items (VBAP),51,Cumul.confirmed qty (2),KLMENG,cumul_confirmed_qty_21,cumul_confirmed_qty_2,2,1
+Items (VBAP),52,Sales unit,VRKME,sales_unit2,sales_unit,8,2
+Items (VBAP),53,Numerator,UMVKZ,numerator1,numerator,4,1
+Items (VBAP),54,Denominat.,UMVKN,denominat1,denominat,4,1
+Items (VBAP),55,Gross weight,BRGEW,gross_weight1,gross_weight,2,1
+Items (VBAP),56,Net weight,NTGEW,net_weight1,net_weight,2,1
+Items (VBAP),57,Weight unit,GEWEI,weight_unit1,weight_unit,2,1
+Items (VBAP),58,Volume,VOLUM,volume1,volume,2,1
+Items (VBAP),59,Volume unit,VOLEH,volume_unit1,volume_unit,2,1
+Items (VBAP),60,Originating doc,VBELV,originating_doc1,originating_doc,2,1
+Items (VBAP),61,Item,POSNV,item1,item,6,1
+Items (VBAP),62,Reference doc.,VGBEL,reference_doc2,reference_doc,4,2
+Items (VBAP),63,Reference item,VGPOS,reference_item1,reference_item,2,1
+Items (VBAP),64,Complete refer.,VOREF,complete_refer1,complete_refer,2,1
+Items (VBAP),65,Update doc.flow,UPFLU,update_doc_flow1,update_doc_flow,2,1
+Items (VBAP),66,Completion rule,ERLRE,completion_rule1,completion_rule,2,1
+Items (VBAP),67,Delivery Prior.,LPRIO,delivery_prior1,delivery_prior,2,1
+Items (VBAP),68,Plant,WERKS,plant1,plant,4,1
+Items (VBAP),69,Stor. Location,LGORT,stor_location1,stor_location,4,1
+Items (VBAP),70,Shipping Point,VSTEL,shipping_point1,shipping_point,4,1
+Items (VBAP),71,Route,ROUTE,route1,route,2,1
+Items (VBAP),72,BOM origin,STKEY,bom_origin1,bom_origin,2,1
+Items (VBAP),73,BOM key date,STDAT,bom_key_date1,bom_key_date,2,1
+Items (VBAP),74,BOM,STLNR,bom1,bom,2,1
+Items (VBAP),75,BOM Item Number,STPOS,bom_item_number1,bom_item_number,2,1
+Items (VBAP),76,Order probab.,AWAHR,order_probab1,order_probab,2,1
+Items (VBAP),77,Created on,ERDAT,created_on2,created_on,6,2
+Items (VBAP),78,Created by,ERNAM,created_by2,created_by,6,2
+Items (VBAP),79,Time,ERZET,time2,time,6,2
+Items (VBAP),80,Tax classification,TAXM1,tax_classification1,tax_classification,2,1
+Items (VBAP),81,Tax classification (2),TAXM2,tax_classification_21,tax_classification_2,2,1
+Items (VBAP),82,Tax classification (3),TAXM3,tax_classification_31,tax_classification_3,2,1
+Items (VBAP),83,Tax classification (4),TAXM4,tax_classification_41,tax_classification_4,2,1
+Items (VBAP),84,Tax classification (5),TAXM5,tax_classification_51,tax_classification_5,2,1
+Items (VBAP),85,Tax classification (6),TAXM6,tax_classification_61,tax_classification_6,2,1
+Items (VBAP),86,Tax classification (7),TAXM7,tax_classification_71,tax_classification_7,2,1
+Items (VBAP),87,Tax classification (8),TAXM8,tax_classification_81,tax_classification_8,2,1
+Items (VBAP),88,Tax classification (9),TAXM9,tax_classification_91,tax_classification_9,2,1
+Items (VBAP),89,Fixed proc.time,VBEAF,fixed_proc_time1,fixed_proc_time,2,1
+Items (VBAP),90,Var. proc. time,VBEAV,var_proc_time1,var_proc_time,2,1
+Items (VBAP),91,Preced. with ref.,VGREF,preced_with_ref1,preced_with_ref,2,1
+Items (VBAP),92,Net price,NETPR,net_price1,net_price,4,1
+Items (VBAP),93,Pricing unit,KPEIN,pricing_unit1,pricing_unit,4,1
+Items (VBAP),94,Unit of measure,KMEIN,unit_of_measure1,unit_of_measure,4,1
+Items (VBAP),95,Returns,SHKZG,returns1,returns,2,1
+Items (VBAP),96,Cash discount,SKTOF,cash_discount1,cash_discount,2,1
+Items (VBAP),97,Avail. check,MTVFP,avail_check1,avail_check,2,1
+Items (VBAP),98,Req'mt totals.,SUMBD,req_mt_totals1,req_mt_totals,2,1
+Items (VBAP),99,Mat.pricing grp,KONDM,mat_pricing_grp1,mat_pricing_grp,2,1
+Items (VBAP),100,AcctAssmtGrpMat,KTGRM,acctassmtgrpmat1,acctassmtgrpmat,2,1
+Items (VBAP),101,Vol. rebate grp,BONUS,vol_rebate_grp1,vol_rebate_grp,2,1
+Items (VBAP),102,Commission grp,PROVG,commission_grp1,commission_grp,2,1
+Items (VBAP),103,EAN number,EANNR,ean_number1,ean_number,2,1
+Items (VBAP),104,Pricing,PRSOK,pricing1,pricing,2,1
+Items (VBAP),105,Valuation Type,BWTAR,valuation_type1,valuation_type,2,1
+Items (VBAP),106,Separate val.,BWTEX,separate_val1,separate_val,2,1
+Items (VBAP),107,BatchManagement,XCHPF,batchmanagement1,batchmanagement,2,1
+Items (VBAP),108,Batches,XCHAR,batches1,batches,2,1
+Items (VBAP),109,Min. dely qty,LFMNG,min_dely_qty1,min_dely_qty,2,1
+Items (VBAP),110,Update group,STAFO,update_group2,update_group,4,2
+Items (VBAP),111,Cost,WAVWR,cost1,cost,2,1
+Items (VBAP),112,Subtotal 1,KZWI1,subtotal_11,subtotal_1,2,1
+Items (VBAP),113,Subtotal 2,KZWI2,subtotal_21,subtotal_2,2,1
+Items (VBAP),114,Subtotal 3,KZWI3,subtotal_31,subtotal_3,2,1
+Items (VBAP),115,Subtotal 4,KZWI4,subtotal_41,subtotal_4,2,1
+Items (VBAP),116,Subtotal 5,KZWI5,subtotal_51,subtotal_5,2,1
+Items (VBAP),117,Subtotal 6,KZWI6,subtotal_61,subtotal_6,2,1
+Items (VBAP),118,Exch.rate stats,STCUR,exch_rate_stats1,exch_rate_stats,2,1
+Items (VBAP),119,Changed on,AEDAT,changed_on2,changed_on,4,2
+Items (VBAP),120,EAN/UPC,EAN11,ean_upc1,ean_upc,2,1
+Items (VBAP),121,Fix qty/date,FIXMG,fix_qty_date1,fix_qty_date,2,1
+Items (VBAP),122,Profit Center,PRCTR,profit_center1,profit_center,2,1
+Items (VBAP),123,MaterialGroup 1,MVGR1,materialgroup_11,materialgroup_1,2,1
+Items (VBAP),124,MaterialGroup 2,MVGR2,materialgroup_21,materialgroup_2,2,1
+Items (VBAP),125,MaterialGroup 3,MVGR3,materialgroup_31,materialgroup_3,2,1
+Items (VBAP),126,MaterialGroup 4,MVGR4,materialgroup_41,materialgroup_4,2,1
+Items (VBAP),127,MaterialGroup 5,MVGR5,materialgroup_51,materialgroup_5,2,1
+Items (VBAP),128,Quantity,KMPMG,quantity1,quantity,2,1
+Items (VBAP),129,Reasn,SUGRD,reasn1,reasn,2,1
+Items (VBAP),130,Special Stock,SOBKZ,special_stock1,special_stock,2,1
+Items (VBAP),131,Allocation ind.,VPZUO,allocation_ind1,allocation_ind,2,1
+Items (VBAP),132,Profit. segment,PAOBJNR,profit_segment1,profit_segment,2,1
+Items (VBAP),133,WBS Element,PS_PSP_PNR,wbs_element2,wbs_element,4,2
+Items (VBAP),134,Order,AUFNR,order2,order,6,2
+Items (VBAP),135,Plng material,VPMAT,plng_material1,plng_material,2,1
+Items (VBAP),136,Planning plant,VPWRK,planning_plant1,planning_plant,2,1
+Items (VBAP),137,Prod. grp unit,PRBME,prod_grp_unit1,prod_grp_unit,2,1
+Items (VBAP),138,Conversion,UMREF,conversion1,conversion,2,1
+Items (VBAP),139,Acct Assgt Cat.,KNTTP,acct_assgt_cat1,acct_assgt_cat,2,1
+Items (VBAP),140,Consumption,KZVBR,consumption1,consumption,2,1
+Items (VBAP),141,BOM expl.number,SERNR,bom_expl_number1,bom_expl_number,4,1
+Items (VBAP),142,ObjNo  Item,OBJNR,objno_item1,objno_item,2,1
+Items (VBAP),143,RA Key,ABGRS,ra_key1,ra_key,2,1
+Items (VBAP),144,Reqmts type,BEDAE,reqmts_type1,reqmts_type,2,1
+Items (VBAP),145,Credit price,CMPRE,credit_price1,credit_price,2,1
+Items (VBAP),146,Partial release,CMTFG,partial_release1,partial_release,2,1
+Items (VBAP),147,Credit active,CMPNT,credit_active1,credit_active,2,1
+Items (VBAP),148,Exchange rate,CMKUA,exchange_rate1,exchange_rate,4,1
+Items (VBAP),149,Configuration,CUOBJ,configuration1,configuration,2,1
+Items (VBAP),150,Int.object no.,CUOBJ_CH,int_object_no1,int_object_no,2,1
+Items (VBAP),151,Expected price,CEPOK,expected_price1,expected_price,2,1
+Items (VBAP),152,Condit.update,KOUPD,condit_update1,condit_update,2,1
+Items (VBAP),153,SerialNoProfile,SERAIL,serialnoprofile1,serialnoprofile,2,1
+Items (VBAP),154,No.serial no.,ANZSN,no_serial_no1,no_serial_no,2,1
+Items (VBAP),155,No GR posted,NACHL,no_gr_posted1,no_gr_posted,2,1
+Items (VBAP),156,Matl Grp Pckmat,MAGRV,matl_grp_pckmat1,matl_grp_pckmat,2,1
+Items (VBAP),157,Manual price,MPROK,manual_price1,manual_price,2,1
+Items (VBAP),158,Prec.doc.categ.,VGTYP,prec_doc_categ2,prec_doc_categ,4,2
+Items (VBAP),159,MatDetermActive,PROSA,matdetermactive1,matdetermactive,2,1
+Items (VBAP),160,Usage HL item,UEPVW,usage_hl_item1,usage_hl_item,2,1
+Items (VBAP),161,Cost EstimateNo,KALNR,cost_estimateno1,cost_estimateno,2,1
+Items (VBAP),162,Costing Variant,KLVAR,costing_variant1,costing_variant,2,1
+Items (VBAP),163,Item Number,SPOSN,item_number1,item_number,2,1
+Items (VBAP),164,Statist.value,KOWRR,statist_value1,statist_value,2,1
+Items (VBAP),165,Statistics date,STADAT,statistics_date1,statistics_date,2,1
+Items (VBAP),166,BusTransactType,EXART,bustransacttype1,bustransacttype,2,1
+Items (VBAP),167,Pref. available,PREFE,pref_available1,pref_available,2,1
+Items (VBAP),168,NoCondRec.Batch,KNUMH,nocondrec_batch1,nocondrec_batch,2,1
+Items (VBAP),169,Int class no.,CLINT,int_class_no1,int_class_no,2,1
+Items (VBAP),170,Qty proposal,CHMVS,qty_proposal1,qty_proposal,2,1
+Items (VBAP),171,BOM category,STLTY,bom_category1,bom_category,2,1
+Items (VBAP),172,Item node,STLKN,item_node1,item_node,2,1
+Items (VBAP),173,Counter,STPOZ,counter1,counter,2,1
+Items (VBAP),174,Inconsist. conf,STMAN,inconsist_conf1,inconsist_conf,2,1
+Items (VBAP),175,Overhead key,ZSCHL_K,overhead_key1,overhead_key,2,1
+Items (VBAP),176,Costing Sheet,KALSM_K,costing_sheet1,costing_sheet,2,1
+Items (VBAP),177,Costing Variant (2),KALVAR,costing_variant_21,costing_variant_2,2,1
+Items (VBAP),178,Prod.allocation,KOSCH,prod_allocation1,prod_allocation,2,1
+Items (VBAP),179,MnItm PrRefMatl,UPMAT,mnitm_prrefmatl1,mnitm_prrefmatl,2,1
+Items (VBAP),180,MnItem MatPrcGr,UKONM,mnitem_matprcgr1,mnitem_matprcgr,2,1
+Items (VBAP),181,Mat.freight grp,MFRGR,mat_freight_grp1,mat_freight_grp,2,1
+Items (VBAP),182,PlanDelSchedIns,PLAVO,plandelschedins1,plandelschedins,2,1
+Items (VBAP),183,Sequence number,KANNR,sequence_number1,sequence_number,2,1
+Items (VBAP),184,Credit price (2),CMPRE_FLT,credit_price_21,credit_price_2,2,1
+Items (VBAP),185,PaytGuarantForm,ABFOR,paytguarantform1,paytguarantform,2,1
+Items (VBAP),186,Guaranteed,ABGES,guaranteed1,guaranteed,4,1
+Items (VBAP),187,CFOP,J_1BCFOP,cfop1,cfop,2,1
+Items (VBAP),188,ICMS law,J_1BTAXLW1,icms_law1,icms_law,2,1
+Items (VBAP),189,IPI law,J_1BTAXLW2,ipi_law1,ipi_law,2,1
+Items (VBAP),190,Tax code,J_1BTXSDC,tax_code1,tax_code,2,1
+Items (VBAP),191,Value contract no.,WKTNR,value_contract_no1,value_contract_no,2,1
+Items (VBAP),192,Val. cont.item,WKTPS,val_cont_item1,val_cont_item,2,1
+Items (VBAP),193,Module,SKOPF,module1,module,2,1
+Items (VBAP),194,Valuation,KZBWS,valuation1,valuation,2,1
+Items (VBAP),195,MatGroup 1,WGRU1,matgroup_11,matgroup_1,2,1
+Items (VBAP),196,MatGroup 2,WGRU2,matgroup_21,matgroup_2,2,1
+Items (VBAP),197,Promotion,KNUMA_PI,promotion1,promotion,2,1
+Items (VBAP),198,Sales deal,KNUMA_AG,sales_deal1,sales_deal,2,1
+Items (VBAP),199,Leading UoM,KZFME,leading_uom1,leading_uom,2,1
+Items (VBAP),200,FreeGoods DelyContrl,LSTANR,freegoods_delycontrl1,freegoods_delycontrl,2,1
+Items (VBAP),201,StandardVariant,TECHS,standardvariant1,standardvariant,2,1
+Items (VBAP),202,Tax amount,MWSBP,tax_amount1,tax_amount,2,1
+Items (VBAP),203,MRP Area,BERID,mrp_area1,mrp_area,2,1
+Items (VBAP),204,Profit Ctr Bill,PCTRF,profit_ctr_bill1,profit_ctr_bill,2,1
+Items (VBAP),205,Logical system,LOGSYS_EXT,logical_system2,logical_system,4,2
+Items (VBAP),206,ISS Law,J_1BTAXLW3,iss_law1,iss_law,2,1
+Items (VBAP),207,COFINS Law,J_1BTAXLW4,cofins_law1,cofins_law,2,1
+Items (VBAP),208,PIS Law,J_1BTAXLW5,pis_law1,pis_law,2,1
+Items (VBAP),209,Location,STOCKLOC,location1,location,2,1
+Items (VBAP),210,Location Type,SLOCTYPE,location_type1,location_type,2,1
+Items (VBAP),211,Return Reason,MSR_RET_REASON,return_reason1,return_reason,2,1
+Items (VBAP),212,Refund Code,MSR_REFUND_CODE,refund_code1,refund_code,2,1
+Items (VBAP),213,Approval,MSR_APPROV_BLOCK,approval1,approval,2,1
+Items (VBAP),214,Cond.record no.,NRAB_KNUMH,cond_record_no1,cond_record_no,2,1
+Items (VBAP),215,Risk Relevancy,TRMRISK_RELEVANT,risk_relevancy1,risk_relevancy,2,1
+Items (VBAP),216,Reqmnt Segment,SGT_RCAT,reqmnt_segment1,reqmnt_segment,4,1
+Items (VBAP),217,Handover Location,HANDOVERLOC,handover_location2,handover_location,4,2
+Items (VBAP),218,Handover Date,HANDOVERDATE,handover_date1,handover_date,4,1
+Items (VBAP),219,Handover Time,HANDOVERTIME,handover_time1,handover_time,4,1
+Items (VBAP),220,TC Auto. Det.,TC_AUT_DET,tc_auto_det1,tc_auto_det,2,1
+Items (VBAP),221,Man. TC Reason,MANUAL_TC_REASON,man_tc_reason1,man_tc_reason,2,1
+Items (VBAP),222,Tax Incent Type,FISCAL_INCENTIVE,tax_incent_type1,tax_incent_type,2,1
+Items (VBAP),223,Tax Subj. to ST,TAX_SUBJECT_ST,tax_subj_to_st1,tax_subj_to_st,2,1
+Items (VBAP),224,Incentive ID,FISCAL_INCENTIVE_ID,incentive_id1,incentive_id,2,1
+Items (VBAP),225,NF Special Case,SPCSTO,nf_special_case1,nf_special_case,2,1
+Items (VBAP),226,Rev.Acc. Ref ID,REVACC_REFID,rev_acc_ref_id1,rev_acc_ref_id,2,1
+Items (VBAP),227,Rev.Acc. Ref Type,REVACC_REFTYPE,rev_acc_ref_type1,rev_acc_ref_type,2,1
+Items (VBAP),228,/BEV1/SRFUND (Ana./RfRej),,bev1_srfund_ana_rfrej1,bev1_srfund_ana_rfrej,2,1
+Items (VBAP),229,Opertn task list no.,AUFPL_OLC,opertn_task_list_no1,opertn_task_list_no,2,1
+Items (VBAP),230,Counter (2),APLZL_OLC,counter_21,counter_2,2,1
+Items (VBAP),231,Price protection pd.,PLAUFZ,price_protection_pd1,price_protection_pd,2,1
+Items (VBAP),232,Price prot. unit,PLAUEZ,price_prot_unit1,price_prot_unit,2,1
+Items (VBAP),233,Contract number,CONTNBR,contract_number1,contract_number,2,1
+Items (VBAP),234,contract item,CONTITM,contract_item1,contract_item,2,1
+Items (VBAP),235,Doc. item date,AUDAT,doc_item_date1,doc_item_date,2,1
+Items (VBAP),236,DIP Profile,AD01PROFNR,dip_profile1,dip_profile,2,1
+Items (VBAP),237,Model ID code,ADMOI,model_id_code1,model_id_code,2,1
+Items (VBAP),238,Interchang.Code,ADICC,interchang_code1,interchang_code,2,1
+Items (VBAP),239,Order priority,ADPRI,order_priority1,order_priority,2,1
+Items (VBAP),240,DoNotSub,ADDNS,donotsub1,donotsub,2,1
+Items (VBAP),241,AircraftReg.No.,ADACN,aircraftreg_no1,aircraftreg_no,2,1
+Items (VBAP),242,Segment Level,SEL,segment_level1,segment_level,4,1
+Items (VBAP),243,Contractor/Customer Indicator,CCI,contractor_customer_indicator1,contractor_customer_indicator,4,1
+Items (VBAP),244,Segment Sequence Number,SEN,segment_sequence_number1,segment_sequence_number,4,1
+Items (VBAP),245,Segment Level (2),PSEL,segment_level_21,segment_level_2,4,1
+Items (VBAP),246,Contractor/Customer Indicator (2),PCCI,contractor_customer_indicator_21,contractor_customer_indicator_2,4,1
+Items (VBAP),247,Segment Sequence Number (2),PSEN,segment_sequence_number_21,segment_sequence_number_2,4,1
+Items (VBAP),248,CAN,CAN,can1,can,2,1
+Items (VBAP),249,ICY,ICY,icy1,icy,2,1
+Items (VBAP),250,Item Type (2),ITY,item_type_21,item_type_2,2,1
+Items (VBAP),251,Keyword,KWD,keyword1,keyword,2,1
+Items (VBAP),252,AGERD,AGE,agerd1,agerd,2,1
+Items (VBAP),253,SPQ,SPQ,spq1,spq,2,1
+Items (VBAP),254,PLT,PLT,plt1,plt,2,1
+Items (VBAP),255,DMC,DMC,dmc1,dmc,2,1
+Items (VBAP),256,MSQ,MSQ,msq1,msq,2,1
+Items (VBAP),257,PCA,PCA,pca1,pca,2,1
+Items (VBAP),258,UDC,UDC,udc1,udc,2,1
+Items (VBAP),259,SHM,SHM,shm1,shm,4,1
+Items (VBAP),260,CAR,CAR,car1,car,2,1
+Items (VBAP),261,SHF,SHF,shf1,shf,2,1
+Items (VBAP),262,COP,COP,cop1,cop,2,1
+Items (VBAP),263,IPPN,IPP,ippn2,ippn,4,2
+Items (VBAP),264,SIN,SIN,sin1,sin,2,1
+Items (VBAP),265,CUTRN,TRU,cutrn2,cutrn,4,2
+Items (VBAP),266,AMN,AMN,amn2,amn,4,2
+Items (VBAP),267,ECC,ECC,ecc2,ecc,6,2
+Items (VBAP),268,DNO,DNO,dno2,dno,6,2
+Items (VBAP),269,STAT,STATUS,stat1,stat,2,1
+Items (VBAP),270,FcstDelSched EDI Ind,LABSG,fcstdelsched_edi_ind1,fcstdelsched_edi_ind,2,1
+Items (VBAP),271,JITDSchdEDI Ind,FABSG,jitdschdedi_ind1,jitdschdedi_ind,2,1
+Items (VBAP),272,Comp.FctDS-FctDS,PR_L_L,comp_fctds_fctds1,comp_fctds_fctds,2,1
+Items (VBAP),273,Comp. JITDS-JITDS,PR_F_F,comp_jitds_jitds1,comp_jitds_jitds,2,1
+Items (VBAP),274,Comp.JITDS-FcstDS,PR_F_L,comp_jitds_fcstds1,comp_jitds_fcstds,2,1
+Items (VBAP),275,Reg. indicator,FERC_IND,reg_indicator1,reg_indicator,2,1
+Items (VBAP),276,Cost Center,KOSTL,cost_center2,cost_center,4,2
+Items (VBAP),277,Fund,FONDS,fund1,fund,2,1
+Items (VBAP),278,Funds Center,FISTL,funds_center1,funds_center,2,1
+Items (VBAP),279,Functional Area,FKBER,functional_area1,functional_area,2,1
+Items (VBAP),280,Grant,GRANT_NBR,grant1,grant,2,1
+Items (VBAP),281,Fit List,FITLIST,fit_list1,fit_list,2,1
+Items (VBAP),282,Rule Check,RULECHECK,rule_check1,rule_check,2,1
+Items (VBAP),283,IUID Cust. Rel.,IUID_RELEVANT,iuid_cust_rel1,iuid_cust_rel,2,1
+Items (VBAP),284,Equipment,EQUNR,equipment1,equipment,2,1
+Items (VBAP),285,Object type,EQART,object_type1,object_type,2,1
+Items (VBAP),286,Activity type,J_3GLVART,activity_type1,activity_type,2,1
+Items (VBAP),287,From date,J_3GDATVO,from_date1,from_date,2,1
+Items (VBAP),288,To date,J_3GDATBI,to_date1,to_date,2,1
+Items (VBAP),289,Document number,J_3GBELNRI,document_number1,document_number,2,1
+Items (VBAP),290,Item number (2),J_3GPOSNRI,item_number_21,item_number_2,2,1
+Items (VBAP),291,Global Item,MILL_SE_GPOSN,global_item1,global_item,2,1
+Items (VBAP),292,Mill BSelInd,MILL_BATCH_SEL_F,mill_bselind1,mill_bselind,2,1
+Items (VBAP),293,Eng.Mgmt: Object Nr,PRS_OBJNR,eng_mgmt_object_nr1,eng_mgmt_object_nr,2,1
+Items (VBAP),294,Std WBS Element,PRS_SD_SPSNR,std_wbs_element1,std_wbs_element,2,1
+Items (VBAP),295,Work Period,PRS_WORK_PERIOD,work_period1,work_period,2,1
+Items (VBAP),296,Trdg Part.BA,PARGB,trdg_part_ba1,trdg_part_ba,2,1
+Items (VBAP),297,Opertn task list no. (2),AUFPL_OAA,opertn_task_list_no_21,opertn_task_list_no_2,2,1
+Items (VBAP),298,Counter (3),APLZL_OAA,counter_31,counter_3,2,1
+Items (VBAP),299,Service Contract Number,SCNBR,service_contract_number1,service_contract_number,2,1
+Items (VBAP),300,Contract Item Number,SCITEM,contract_item_number1,contract_item_number,2,1
+Items (VBAP),301,Service Material,SCMATNR,service_material1,service_material,2,1
+Items (VBAP),302,Sel. profile,PROFILE,sel_profile1,sel_profile,2,1
+Items (VBAP),303,Variant,VARIANT,variant1,variant,2,1
+Items (VBAP),304,End Customer,VLCENDCU,end_customer1,end_customer,2,1
+Items (VBAP),305,Reservation,ARSNUM,reservation1,reservation,4,1
+Items (VBAP),306,Item No.,ARSPOS,item_no1,item_no,2,1
+Items (VBAP),307,Claim Item No.,WTYSC_CLMITEM,claim_item_no1,claim_item_no,2,1
+Items (VBAP),308,Type of Work Code,COD_TIPOTRAB,type_of_work_code1,type_of_work_code,2,1
+Items (VBAP),309,Windturbine Model,MODELOAEROG,windturbine_model1,windturbine_model,2,1
+Items (VBAP),310,Ass.Targ.D,ZZFECHA_OBJETIVO,ass_targ_d1,ass_targ_d,2,1
+Items (VBAP),311,Notification,ZZQMNUM,notification2,notification,4,2
+Items (VBAP),312,ZZREFER_OT1,ZZREFER_OT1,zzrefer_ot11,zzrefer_ot1,2,1
+Items (VBAP),313,ZZREFER_OT2,ZZREFER_OT2,zzrefer_ot21,zzrefer_ot2,2,1
+Items (VBAP),314,Functional loc.,ZZTPLNR,functional_loc1,functional_loc,4,1
+Items (VBAP),315,Notif./Order,ZZAUFNR_QMNUM,notif_order1,notif_order,2,1
+Items (VBAP),316,% IPCA,ZZIPCA,ipca1,ipca,2,1
+Items (VBAP),317,IPCA Date,ZZFECHA_IPCA,ipca_date1,ipca_date,2,1
+Items (VBAP),318,Date from,ZFEFACT_DESDE,date_from1,date_from,2,1
+Items (VBAP),319,Date to,ZFEFACT_HASTA,date_to1,date_to,2,1
+Items (VBAP),320,Sales Document Item (2),ZUEPOS,sales_document_item_21,sales_document_item_2,2,1
+,1,Sales Document,VBELN,sales_document3,sales_document,8,3
+,1,Sales Document,VBELN,sales_document4,sales_document,8,4
+,1,Sales Document,VBELN,sales_document5,sales_document,8,5
+,1,Sales Document,VBELN,sales_document6,sales_document,8,6
+,2,Created on,ERDAT,created_on3,created_on,6,3
+,2,Sales Document Item,POSNR,sales_document_item2,sales_document_item,2,2
+,2,Item,POSNR,item2,item,6,2
+,2,Item,POSNR,item3,item,6,3
+,3,Time,ERZET,time3,time,6,3
+,3,Material,MATNR,material2,material,4,2
+,3,Schedule Line,ETENR,schedule_line1,schedule_line,4,1
+,3,Schedule Line Number,ETENR,schedule_line_number1,schedule_line_number,2,1
+,4,Created by,ERNAM,created_by3,created_by,6,3
+,4,MaterialEntered,MATWA,materialentered2,materialentered,2,2
+,4,Description,ARKTX,description3,description,6,3
+,4,Sched.line cat.,ETTYP,sched_line_cat1,sched_line_cat,2,1
+,5,Quotation valid from,ANGDT,quotation_valid_from2,quotation_valid_from,2,2
+,5,Pr. Ref. Matl,PMATN,pr_ref_matl2,pr_ref_matl,2,2
+,5,Sales Doc. Type,AUART,sales_doc_type2,sales_doc_type,4,2
+,5,Item rel.f.dlv.,LFREL,item_rel_f_dlv2,item_rel_f_dlv,4,2
+,6,Quotation valid to,BNDDT,quotation_valid_to2,quotation_valid_to,2,2
+,6,Batch,CHARG,batch2,batch,4,2
+,6,Document Date,AUDAT,document_date2,document_date,4,2
+,6,Delivery Date,EDATU,delivery_date1,delivery_date,4,1
+,7,Document Date,AUDAT,document_date3,document_date,4,3
+,7,Material Group,MATKL,material_group2,material_group,2,2
+,7,Confirmed Qty,BMENG,confirmed_qty1,confirmed_qty,4,1
+,7,Arrival time,EZEIT,arrival_time1,arrival_time,2,1
+,8,Document cat.,VBTYP,document_cat2,document_cat,4,2
+,8,Description,ARKTX,description4,description,6,4
+,8,Purchase order no.,BSTNK,purchase_order_no1,purchase_order_no,2,1
+,8,Order quantity,WMENG,order_quantity2,order_quantity,6,2
+,9,Transact.group,TRVOG,transact_group2,transact_group,2,2
+,9,Item category,PSTYV,item_category2,item_category,2,2
+,9,PO number,BSTKD,po_number2,po_number,4,2
+,9,Confirmed Qty,BMENG,confirmed_qty2,confirmed_qty,4,2
+,10,Sales Doc. Type,AUART,sales_doc_type3,sales_doc_type,4,3
+,10,Item type,POSAR,item_type2,item_type,2,2
+,10,Batch,CHARG,batch3,batch,4,3
+,10,Sales unit,VRKME,sales_unit3,sales_unit,8,3
+,11,Order reason,AUGRU,order_reason2,order_reason,4,2
+,11,Item rel.f.dlv.,LFREL,item_rel_f_dlv3,item_rel_f_dlv,4,3
+,11,Valid from,DATAB,valid_from1,valid_from,2,1
+,11,Required qty,LMENG,required_qty1,required_qty,2,1
+,12,Warranty Start,GWLDT,warranty_start2,warranty_start,2,2
+,12,Relev.for Bill.,FKREL,relev_for_bill2,relev_for_bill,2,2
+,12,Valid to,DATBI,valid_to1,valid_to,2,1
+,12,Base Unit,MEINS,base_unit2,base_unit,6,2
+,13,Collective no.,SUBMI,collective_no2,collective_no,2,2
+,13,Higher-lev.item,UEPOS,higher_lev_item2,higher_lev_item,2,2
+,13,Delivery Date,EDATU,delivery_date2,delivery_date,4,2
+,13,Requirement dte,BDDAT,requirement_dte1,requirement_dte,2,1
+,14,Delivery block,LIFSK,delivery_block2,delivery_block,6,2
+,14,Altern. to item,GRPOS,altern_to_item2,altern_to_item,2,2
+,14,Created by,ERNAM,created_by4,created_by,6,4
+,14,RequirementType,BDART,requirementtype1,requirementtype,2,1
+,15,Billing block,FAKSK,billing_block3,billing_block,6,3
+,15,RejectionReason,ABGRU,rejectionreason2,rejectionreason,4,2
+,15,Billing block,FAKSK,billing_block4,billing_block,6,4
+,15,Planning type,PLART,planning_type1,planning_type,2,1
+,16,Net value,NETWR,net_value3,net_value,6,3
+,16,Prod.hierarchy,PRODH,prod_hierarchy2,prod_hierarchy,2,2
+,16,Sold-to party,KUNNR,sold_to_party2,sold_to_party,4,2
+,16,Business docum.,VBELE,business_docum1,business_docum,2,1
+,17,Doc. Currency,WAERK,doc_currency3,doc_currency,6,3
+,17,Target Value,ZWERT,target_value2,target_value,2,2
+,17,Exchange Rate,KURSK,exchange_rate2,exchange_rate,4,2
+,17,Items,POSNE,items1,items,2,1
+,18,Sales Org.,VKORG,sales_org2,sales_org,4,2
+,18,Target quantity,ZMENG,target_quantity2,target_quantity,2,2
+,18,Order Quantity,KWMENG,order_quantity3,order_quantity,6,3
+,18,Schedule line,ETENE,schedule_line2,schedule_line,4,2
+,19,Distr. Channel,VTWEG,distr_channel2,distr_channel,4,2
+,19,Target qty UoM,ZIEME,target_qty_uom2,target_qty_uom,2,2
+,19,Stor. Location,LGORT,stor_location2,stor_location,4,2
+,19,Reservation,RSDAT,reservation2,reservation,4,2
+,20,Division,SPART,division3,division,6,3
+,20,Conversion factor,UMZIZ,conversion_factor2,conversion_factor,2,2
+,20,Delivery block,LIFSK,delivery_block3,delivery_block,6,3
+,20,Maintenance req,IDNNR,maintenance_req1,maintenance_req,2,1
+,21,Sales Group,VKGRP,sales_group2,sales_group,4,2
+,21,Conversion factor (2),UMZIN,conversion_factor_22,conversion_factor_2,2,2
+,21,Material,MATNR,material3,material,4,3
+,21,Purchase Req.,BANFN,purchase_req1,purchase_req,2,1
+,22,Sales Office,VKBUR,sales_office2,sales_office,4,2
+,22,Base Unit,MEINS,base_unit3,base_unit,6,3
+,22,Base Unit,MEINS,base_unit4,base_unit,6,4
+,22,Order Type,BSART,order_type1,order_type,2,1
+,23,Business Area,GSBER,business_area3,business_area,4,3
+,23,Scale quantity,SMENG,scale_quantity2,scale_quantity,2,2
+,23,Name,NAME1,name2,name,4,2
+,23,Doc. Category,BSTYP,doc_category1,doc_category,2,1
+,24,Business area (2),GSKST,business_area_22,business_area_2,2,2
+,24,Rounding qty,ABLFZ,rounding_qty2,rounding_qty,2,2
+,24,Customer price,CSEPR,customer_price1,customer_price,2,1
+,24,Confirm status,WEPOS,confirm_status1,confirm_status,2,1
+,25,Valid-from date,GUEBG,valid_from_date2,valid_from_date,2,2
+,25,Reconcil. Date,ABDAT,reconcil_date2,reconcil_date,2,2
+,25,CP price unit,CSEIN,cp_price_unit1,cp_price_unit,2,1
+,25,Invoice Receipt,REPOS,invoice_receipt1,invoice_receipt,2,1
+,26,Valid-to date,GUEEN,valid_to_date2,valid_to_date,2,2
+,26,Absolute deviation,ABSFZ,absolute_deviation2,absolute_deviation,2,2
+,26,CP unit,CMEIN,cp_unit1,cp_unit,2,1
+,26,ReturnPackaging,LRGDT,returnpackaging1,returnpackaging,2,1
+,27,Doc. condition,KNUMV,doc_condition2,doc_condition,2,2
+,27,PO item,POSEX,po_item2,po_item,2,2
+,27,Cond.currency,CWAER,cond_currency1,cond_currency,2,1
+,27,Date type,PRGRS,date_type1,date_type,2,1
+,28,Request.dlv.dt,VDATU,request_dlv_dt2,request_dlv_dt,2,2
+,28,Cust. Material,KDMAT,cust_material2,cust_material,2,2
+,28,Net price,NETPR,net_price2,net_price,4,2
+,28,TranspPlngDate,TDDAT,transpplngdate1,transpplngdate,2,1
+,29,Prop.date type,VPRGR,prop_date_type2,prop_date_type,2,2
+,29,% deviation,KBVER,deviation2,deviation,2,2
+,29,Pricing unit,KPEIN,pricing_unit2,pricing_unit,4,2
+,29,Mat.Avail.Date,MBDAT,mat_avail_date2,mat_avail_date,4,2
+,30,Complete dlv.,AUTLF,complete_dlv2,complete_dlv,2,2
+,30,Dev. days,KEVER,dev_days2,dev_days,2,2
+,30,Unit of measure,KMEIN,unit_of_measure2,unit_of_measure,4,2
+,30,Loading Date,LDDAT,loading_date1,loading_date,2,1
+,31,Original system,VBKLA,original_system2,original_system,2,2
+,31,Class. of Items,VKGRU,class_of_items2,class_of_items,2,2
+,31,Net value,NETWR_AK,net_value4,net_value,6,4
+,31,Goods Issue,WADAT,goods_issue1,goods_issue,4,1
+,32,Indicator,VBKLT,indicator2,indicator,2,2
+,32,Usage,VKAUS,usage3,usage,4,3
+,32,Net Value (2),NETWR,net_value_21,net_value_2,2,1
+,32,Corr.qty,CMENG,corr_qty1,corr_qty,2,1
+,33,Pric. procedure,KALSM,pric_procedure2,pric_procedure,2,2
+,33,Delivery group,GRKOR,delivery_group2,delivery_group,2,2
+,33,Division,SPART,division4,division,6,4
+,33,Delivery block,LIFSP,delivery_block4,delivery_block,6,4
+,34,Shipping Cond.,VSBED,shipping_cond2,shipping_cond,2,2
+,34,Qty is Fixed,FMENG,qty_is_fixed2,qty_is_fixed,2,2
+,34,Status,STATUS,status1,status,2,1
+,34,GrpDefn of StrucData,GRSTR,grpdefn_of_strucdata1,grpdefn_of_strucdata,2,1
+,35,Ord-rel.bill.ty,FKARA,ord_rel_bill_ty2,ord_rel_bill_ty,2,2
+,35,Unlimited tol.,UEBTK,unlimited_tol2,unlimited_tol,2,2
+,35,Status (2),STATU,status_21,status_2,2,1
+,35,Release type,ABART,release_type1,release_type,2,1
+,36,Probability,AWAHR,probability2,probability,4,2
+,36,Overdeliv. Tol.,UEBTO,overdeliv_tol2,overdeliv_tol,2,2
+,36,Sales Office,VKBUR,sales_office3,sales_office,4,3
+,36,F. dlv. sched.,ABRUF,f_dlv_sched1,f_dlv_sched,2,1
+,37,Description,KTEXT,description5,description,6,5
+,37,Underdel. Tol.,UNTTO,underdel_tol2,underdel_tol,2,2
+,37,Sales Group,VKGRP,sales_group3,sales_group,4,3
+,37,Committed qty,ROMS1,committed_qty1,committed_qty,2,1
+,38,PO Number,BSTNK,po_number3,po_number,4,3
+,38,Billing block,FAKSP,billing_block5,billing_block,6,5
+,38,Sales Org.,VKORG,sales_org3,sales_org,4,3
+,38,Size 2,ROMS2,size_21,size_2,2,1
+,39,Pur. ord. type,BSARK,pur_ord_type2,pur_ord_type,2,2
+,39,Replacemt part,ATPKZ,replacemt_part2,replacemt_part,2,2
+,39,Sales unit,VRKME,sales_unit4,sales_unit,8,4
+,39,Size 3,ROMS3,size_31,size_3,2,1
+,40,PO date,BSTDK,po_date2,po_date,2,2
+,40,Bill.meth.CO/PPC,RKFKF,bill_meth_co_ppc2,bill_meth_co_ppc,2,2
+,40,Shipping Point,VSTEL,shipping_point2,shipping_point,4,2
+,40,Size unit,ROMEI,size_unit1,size_unit,2,1
+,41,Supplement,BSTZD,supplement2,supplement,2,2
+,41,Division,SPART,division5,division,6,5
+,41,Distr. Channel,VTWEG,distr_channel3,distr_channel,4,3
+,41,Formula key,RFORM,formula_key1,formula_key,2,1
+,42,Your Reference,IHREZ,your_reference2,your_reference,2,2
+,42,Business Area,GSBER,business_area4,business_area,4,4
+,42,Goods Issue,WADAT,goods_issue2,goods_issue,4,2
+,42,Numerator,UMVKZ,numerator2,numerator,4,2
+,43,Name,BNAME,name3,name,4,3
+,43,Net value,NETWR,net_value5,net_value,6,5
+,43,Doc. Currency,WAERK,doc_currency4,doc_currency,6,4
+,43,Denominat.,UMVKN,denominat2,denominat,4,2
+,44,Telephone,TELF1,telephone2,telephone,2,2
+,44,Doc. Currency,WAERK,doc_currency5,doc_currency,6,5
+,44,Plant,WERKS,plant2,plant,4,2
+,44,Avail. confirm.,VERFP,avail_confirm1,avail_confirm,2,1
+,45,No.of contacts,MAHZA,no_of_contacts2,no_of_contacts,2,2
+,45,Max.Part.Deliv.,ANTLF,max_part_deliv2,max_part_deliv,2,2
+,45,Order quantity (2),WMENG,order_quantity_21,order_quantity_2,2,1
+,45,Movement Type,BWART,movement_type1,movement_type,2,1
+,46,Last contact dt,MAHDT,last_contact_dt2,last_contact_dt,2,2
+,46,Part.dlv./item,KZTLF,part_dlv_item2,part_dlv_item,2,2
+,46,Description (2),KTEXT,description_22,description_2,4,2
+,46,Requisn Item,BNFPO,requisn_item1,requisn_item,2,1
+,47,Sold-to party,KUNNR,sold_to_party3,sold_to_party,4,3
+,47,Batch split,CHSPL,batch_split2,batch_split,2,2
+,47,Order reason,AUGRU,order_reason3,order_reason,4,3
+,47,Sched.line type,ETART,sched_line_type1,sched_line_type,2,1
+,48,Cost Center,KOSTL,cost_center3,cost_center,4,3
+,48,Order quantity,KWMENG,order_quantity4,order_quantity,6,4
+,48,RejectionReason,ABGRU,rejectionreason3,rejectionreason,4,3
+,48,Order,AUFNR,order3,order,6,3
+,49,Update group,STAFO,update_group3,update_group,4,3
+,49,Required DlvQty,LSMENG,required_dlvqty2,required_dlvqty,2,2
+,49,Probability,AWAHR,probability3,probability,4,3
+,49,Planned order,PLNUM,planned_order1,planned_order,2,1
+,50,Stats Currency,STWAE,stats_currency2,stats_currency,2,2
+,50,Cumul.confirmed qty,KBMENG,cumul_confirmed_qty2,cumul_confirmed_qty,2,2
+,50,Sold-to address,ADRNR,sold_to_address1,sold_to_address,2,1
+,50,BOM expl.number,SERNR,bom_expl_number2,bom_expl_number,4,2
+,51,Changed on,AEDAT,changed_on3,changed_on,4,3
+,51,Cumul.confirmed qty (2),KLMENG,cumul_confirmed_qty_22,cumul_confirmed_qty_2,2,2
+,51,Document cat.,VBTYP,document_cat3,document_cat,4,3
+,51,Engin. change,AESKD,engin_change1,engin_change,2,1
+,52,Main Billed Mil,KVGR1,main_billed_mil2,main_billed_mil,2,2
+,52,Sales unit,VRKME,sales_unit5,sales_unit,8,5
+,52,Debit/Credit,SHKZG,debit_credit1,debit_credit,2,1
+,52,Guaranteed,ABGES,guaranteed2,guaranteed,4,2
+,53,Country ZLP Ord,KVGR2,country_zlp_ord2,country_zlp_ord,2,2
+,53,Numerator,UMVKZ,numerator3,numerator,4,3
+,53,List Lev.,ACTIV,list_lev1,list_lev,2,1
+,53,Matl Staging Tme,MBUHR,matl_staging_tme1,matl_staging_tme,2,1
+,54,Type of Contr.,KVGR3,type_of_contr2,type_of_contr,2,2
+,54,Denominat.,UMVKN,denominat3,denominat,4,3
+,54,Pricing date,PRSDT,pricing_date1,pricing_date,2,1
+,54,Tr. Plan. Time,TDUHR,tr_plan_time1,tr_plan_time,2,1
+,55,Customer grp 4,KVGR4,customer_grp_42,customer_grp_4,2,2
+,55,Gross weight,BRGEW,gross_weight2,gross_weight,2,2
+,55,Translation Date,KURSK_DAT,translation_date1,translation_date,2,1
+,55,Loading Time,LDUHR,loading_time1,loading_time,2,1
+,56,Category,KVGR5,category2,category,2,2
+,56,Net weight,NTGEW,net_weight2,net_weight,2,2
+,56,Translation Date (2),KURRF_DAT,translation_date_21,translation_date_2,2,1
+,56,GI Time,WAUHR,gi_time1,gi_time,2,1
+,57,Agreement,KNUMA,agreement2,agreement,2,2
+,57,Weight unit,GEWEI,weight_unit2,weight_unit,2,2
+,57,Exch. Rate Type,KURST,exch_rate_type2,exch_rate_type,4,2
+,57,Route Schedule,AULWE,route_schedule1,route_schedule,2,1
+,58,CO Area,KOKRS,co_area2,co_area,2,2
+,58,Volume,VOLUM,volume2,volume,2,2
+,58,Reqmnt Segment,SGT_RCAT,reqmnt_segment2,reqmnt_segment,4,2
+,58,Handover Date,HANDOVERDATE,handover_date2,handover_date,4,2
+,59,WBS Element,PS_PSP_PNR,wbs_element3,wbs_element,4,3
+,59,Volume unit,VOLEH,volume_unit2,volume_unit,2,2
+,59,Validity period,VLAUFZ,validity_period1,validity_period,2,1
+,59,Handover Time,HANDOVERTIME,handover_time2,handover_time,4,2
+,60,Exch. Rate Type,KURST,exch_rate_type3,exch_rate_type,4,3
+,60,Originating doc,VBELV,originating_doc2,originating_doc,2,2
+,60,Unit val.period,VLAUEZ,unit_val_period1,unit_val_period,2,1
+,60,Segment Level,SEL,segment_level2,segment_level,4,2
+,61,Cred.Contr.Area,KKBER,cred_contr_area2,cred_contr_area,2,2
+,61,Item,POSNV,item4,item,6,4
+,61,Val.per.cat.,VLAUFK,val_per_cat1,val_per_cat,2,1
+,61,Contractor/Customer Indicator,CCI,contractor_customer_indicator2,contractor_customer_indicator,4,2
+,62,Credit account,KNKLI,credit_account2,credit_account,2,2
+,62,Reference doc.,VGBEL,reference_doc3,reference_doc,4,3
+,62,Installat.date,VINSDAT,installat_date1,installat_date,2,1
+,62,Segment Sequence Number,SEN,segment_sequence_number2,segment_sequence_number,4,2
+,63,Cust.cred.grp,GRUPP,cust_cred_grp2,cust_cred_grp,2,2
+,63,Reference item,VGPOS,reference_item2,reference_item,2,2
+,63,Acceptance date,VABNDAT,acceptance_date1,acceptance_date,2,1
+,63,Segment Level (2),PSEL,segment_level_22,segment_level_2,4,2
+,64,Cred.rep.grp,SBGRP,cred_rep_grp2,cred_rep_grp,2,2
+,64,Complete refer.,VOREF,complete_refer2,complete_refer,2,2
+,64,Contract signed,VUNTDAT,contract_signed1,contract_signed,2,1
+,64,Contractor/Customer Indicator (2),PCCI,contractor_customer_indicator_22,contractor_customer_indicator_2,4,2
+,65,Risk category,CTLPC,risk_category2,risk_category,2,2
+,65,Update doc.flow,UPFLU,update_doc_flow2,update_doc_flow,2,2
+,65,Canc.proced.,VKUESCH,canc_proced1,canc_proced,2,1
+,65,Segment Sequence Number (2),PSEN,segment_sequence_number_22,segment_sequence_number_2,4,2
+,66,Currency,CMWAE,currency2,currency,2,2
+,66,Completion rule,ERLRE,completion_rule2,completion_rule,2,2
+,66,Action,VAKTSCH,action1,action,2,1
+,66,DNO,DNO,dno3,dno,6,3
+,67,Release date,CMFRE,release_date2,release_date,2,2
+,67,Delivery Prior.,LPRIO,delivery_prior2,delivery_prior,2,2
+,67,Receipt of canc,VEINDAT,receipt_of_canc1,receipt_of_canc,2,1
+,67,SHM,SHM,shm2,shm,4,2
+,68,Next check,CMNUP,next_check2,next_check,2,2
+,68,Plant,WERKS,plant3,plant,4,3
+,68,Req.canc.date,VWUNDAT,req_canc_date1,req_canc_date,2,1
+,68,SMB,SMB,smb2,smb,4,2
+,69,Next date,CMNGV,next_date2,next_date,2,2
+,69,Stor. Location,LGORT,stor_location3,stor_location,4,3
+,69,Cancellat.party,VKUEPAR,cancellat_party1,cancellat_party,2,1
+,69,ECC,ECC,ecc3,ecc,6,3
+,70,Credit value,AMTBL,credit_value2,credit_value,2,2
+,70,Shipping Point,VSTEL,shipping_point3,shipping_point,4,3
+,70,Reason f.canc.,VKUEGRU,reason_f_canc1,reason_f_canc,2,1
+,70,PLC,PLC,plc2,plc,4,2
+,71,HierTypePricing,HITYP_PR,hiertypepricing2,hiertypepricing,2,2
+,71,Route,ROUTE,route2,route,2,2
+,71,Cancel.document,VBELKUE,cancel_document1,cancel_document,2,1
+,71,Mat.Av.Date TPP,MBDAT_DRS,mat_av_date_tpp1,mat_av_date_tpp,2,1
+,72,Usage,ABRVW,usage4,usage,4,4
+,72,BOM origin,STKEY,bom_origin2,bom_origin,2,2
+,72,Canc.doc.date,VBEDKUE,canc_doc_date1,canc_doc_date,2,1
+,73,MRP for DS type,ABDIS,mrp_for_ds_type2,mrp_for_ds_type,2,2
+,73,BOM key date,STDAT,bom_key_date2,bom_key_date,2,2
+,73,DismantlingDate,VDEMDAT,dismantlingdate1,dismantlingdate,2,1
+,74,Reference doc.,VGBEL,reference_doc4,reference_doc,4,4
+,74,BOM,STLNR,bom2,bom,2,2
+,74,Action date,VASDA,action_date1,action_date,2,1
+,75,Object no. hdr,OBJNR,object_no_hdr2,object_no_hdr,2,2
+,75,BOM Item Number,STPOS,bom_item_number2,bom_item_number,2,2
+,75,Action (2),AKTVT,action_21,action_2,2,1
+,76,CCodeToBeBilled,BUKRS_VF,ccodetobebilled2,ccodetobebilled,2,2
+,76,Order probab.,AWAHR,order_probab2,order_probab,2,2
+,76,Description (3),BEZEI,description_31,description_3,2,1
+,77,Alt.tax class.,TAXK1,alt_tax_class2,alt_tax_class,2,2
+,77,Created on,ERDAT,created_on4,created_on,6,4
+,77,Functional loc.,ZZTPLNR,functional_loc2,functional_loc,4,2
+,78,TaxClass2-Cust.,TAXK2,taxclass2_cust2,taxclass2_cust,2,2
+,78,Created by,ERNAM,created_by5,created_by,6,5
+,78,FunctLocDescrip.,ZZPLTXT,functlocdescrip1,functlocdescrip,2,1
+,79,TaxClass3-Cust.,TAXK3,taxclass3_cust2,taxclass3_cust,2,2
+,79,Time,ERZET,time4,time,6,4
+,79,Created on,ERDAT,created_on5,created_on,6,5
+,80,TaxClass4-Cust.,TAXK4,taxclass4_cust2,taxclass4_cust,2,2
+,80,Tax classification,TAXM1,tax_classification2,tax_classification,2,2
+,80,Time,ERZET,time5,time,6,5
+,81,TaxClass5-Cust.,TAXK5,taxclass5_cust2,taxclass5_cust,2,2
+,81,Tax classification (2),TAXM2,tax_classification_22,tax_classification_2,2,2
+,82,TaxClass6-Cust.,TAXK6,taxclass6_cust2,taxclass6_cust,2,2
+,82,Tax classification (3),TAXM3,tax_classification_32,tax_classification_3,2,2
+,83,TaxClass7-Cust.,TAXK7,taxclass7_cust2,taxclass7_cust,2,2
+,83,Tax classification (4),TAXM4,tax_classification_42,tax_classification_4,2,2
+,84,TaxClass8-Cust.,TAXK8,taxclass8_cust2,taxclass8_cust,2,2
+,84,Tax classification (5),TAXM5,tax_classification_52,tax_classification_5,2,2
+,85,TaxClass9-Cust.,TAXK9,taxclass9_cust2,taxclass9_cust,2,2
+,85,Tax classification (6),TAXM6,tax_classification_62,tax_classification_6,2,2
+,86,Reference,XBLNR,reference2,reference,2,2
+,86,Tax classification (7),TAXM7,tax_classification_72,tax_classification_7,2,2
+,87,Assignment,ZUONR,assignment2,assignment,2,2
+,87,Tax classification (8),TAXM8,tax_classification_82,tax_classification_8,2,2
+,88,Prec.doc.categ.,VGTYP,prec_doc_categ3,prec_doc_categ,4,3
+,88,Tax classification (9),TAXM9,tax_classification_92,tax_classification_9,2,2
+,89,Search proced.,KALSM_CH,search_proced2,search_proced,2,2
+,89,Fixed proc.time,VBEAF,fixed_proc_time2,fixed_proc_time,2,2
+,90,Accrual period,AGRZR,accrual_period2,accrual_period,2,2
+,90,Var. proc. time,VBEAV,var_proc_time2,var_proc_time,2,2
+,91,Order,AUFNR,order4,order,6,4
+,91,Preced. with ref.,VGREF,preced_with_ref2,preced_with_ref,2,2
+,92,Notification,QMNUM,notification3,notification,4,3
+,92,Net price,NETPR,net_price3,net_price,4,3
+,93,Master contract,VBELN_GRP,master_contract2,master_contract,2,2
+,93,Pricing unit,KPEIN,pricing_unit3,pricing_unit,4,3
+,94,Ref.procedure,SCHEME_GRP,ref_procedure2,ref_procedure,2,2
+,94,Unit of measure,KMEIN,unit_of_measure3,unit_of_measure,4,3
+,95,Check partner,ABRUF_PART,check_partner2,check_partner,2,2
+,95,Returns,SHKZG,returns2,returns,2,2
+,96,Pick up date,ABHOD,pick_up_date2,pick_up_date,2,2
+,96,Cash discount,SKTOF,cash_discount2,cash_discount,2,2
+,97,Pick up time,ABHOV,pick_up_time2,pick_up_time,2,2
+,97,Avail. check,MTVFP,avail_check2,avail_check,2,2
+,98,Pick up time (2),ABHOB,pick_up_time_22,pick_up_time_2,2,2
+,98,Req'mt totals.,SUMBD,req_mt_totals2,req_mt_totals,2,2
+,99,Paym.ca.pl.no.,RPLNR,paym_ca_pl_no2,paym_ca_pl_no,2,2
+,99,Mat.pricing grp,KONDM,mat_pricing_grp2,mat_pricing_grp,2,2
+,100,Req. dely time,VZEIT,req_dely_time2,req_dely_time,2,2
+,100,AcctAssmtGrpMat,KTGRM,acctassmtgrpmat2,acctassmtgrpmat,2,2
+,101,Tax dest. cntry,STCEG_L,tax_dest_cntry2,tax_dest_cntry,2,2
+,101,Vol. rebate grp,BONUS,vol_rebate_grp2,vol_rebate_grp,2,2
+,102,Tax depart. cty,LANDTX,tax_depart_cty2,tax_depart_cty,2,2
+,102,Commission grp,PROVG,commission_grp2,commission_grp,2,2
+,103,EU triang. deal,XEGDR,eu_triang_deal2,eu_triang_deal,2,2
+,103,EAN number,EANNR,ean_number2,ean_number,2,2
+,104,Block master contr. until all lower level contracts updated,ENQUEUE_GRP,block_master_contr_until_all_lower_level_contracts_updated2,block_master_contr_until_all_lower_level_contracts_updated,2,2
+,104,Pricing,PRSOK,pricing2,pricing,2,2
+,105,CmlQtyDate,DAT_FZAU,cmlqtydate2,cmlqtydate,2,2
+,105,Valuation Type,BWTAR,valuation_type2,valuation_type,2,2
+,106,Mat.Avail.Date,FMBDAT,mat_avail_date3,mat_avail_date,4,3
+,106,Separate val.,BWTEX,separate_val2,separate_val,2,2
+,107,Version,VSNMR_V,version2,version,2,2
+,107,BatchManagement,XCHPF,batchmanagement2,batchmanagement,2,2
+,108,Int.ID,HANDLE,int_id2,int_id,2,2
+,108,Batches,XCHAR,batches2,batches,2,2
+,109,DG mgmt profile,PROLI,dg_mgmt_profile2,dg_mgmt_profile,2,2
+,109,Min. dely qty,LFMNG,min_dely_qty2,min_dely_qty,2,2
+,110,Contains DG,CONT_DG,contains_dg2,contains_dg,2,2
+,110,Update group,STAFO,update_group4,update_group,4,4
+,111,Char 70,CRM_GUID,char_702,char_70,2,2
+,111,Cost,WAVWR,cost2,cost,2,2
+,112,Time Stamp,UPD_TMSTMP,time_stamp2,time_stamp,2,2
+,112,Subtotal 1,KZWI1,subtotal_12,subtotal_1,2,2
+,113,Process ID No.,MSR_ID,process_id_no2,process_id_no,2,2
+,113,Subtotal 2,KZWI2,subtotal_22,subtotal_2,2,2
+,114,Ctrl Key,TM_CTRL_KEY,ctrl_key2,ctrl_key,2,2
+,114,Subtotal 3,KZWI3,subtotal_32,subtotal_3,2,2
+,115,Handover Location,HANDOVERLOC,handover_location3,handover_location,4,3
+,115,Subtotal 4,KZWI4,subtotal_42,subtotal_4,2,2
+,116,BillingPlanType,FPART,billingplantype2,billingplantype,2,2
+,116,Subtotal 5,KZWI5,subtotal_52,subtotal_5,2,2
+,117,Classification,VCLASSIFIC,classification2,classification,2,2
+,117,Subtotal 6,KZWI6,subtotal_62,subtotal_6,2,2
+,118,A&D Bill. rule,AD01FAREG,a_d_bill_rule2,a_d_bill_rule,2,2
+,118,Exch.rate stats,STCUR,exch_rate_stats2,exch_rate_stats,2,2
+,119,Initial doc.,AD01BASDOC,initial_doc2,initial_doc,2,2
+,119,Changed on,AEDAT,changed_on4,changed_on,4,4
+,120,Last voucher,LASTVCHR,last_voucher2,last_voucher,2,2
+,120,EAN/UPC,EAN11,ean_upc2,ean_upc,2,2
+,121,PLC,PLC,plc3,plc,4,3
+,121,Fix qty/date,FIXMG,fix_qty_date2,fix_qty_date,2,2
+,122,SMB,SMB,smb3,smb,4,3
+,122,Profit Center,PRCTR,profit_center2,profit_center,2,2
+,123,ECC,ECC,ecc4,ecc,6,4
+,123,MaterialGroup 1,MVGR1,materialgroup_12,materialgroup_1,2,2
+,124,IPPN,IPP,ippn3,ippn,4,3
+,124,MaterialGroup 2,MVGR2,materialgroup_22,materialgroup_2,2,2
+,125,CUR,CUR,cur2,cur,2,2
+,125,MaterialGroup 3,MVGR3,materialgroup_32,materialgroup_3,2,2
+,126,ECO,ECO,eco2,eco,2,2
+,126,MaterialGroup 4,MVGR4,materialgroup_42,materialgroup_4,2,2
+,127,PCO,PCO,pco2,pco,2,2
+,127,MaterialGroup 5,MVGR5,materialgroup_52,materialgroup_5,2,2
+,128,DPT,DPT,dpt2,dpt,2,2
+,128,Quantity,KMPMG,quantity2,quantity,2,2
+,129,TOP,TOP,top2,top,2,2
+,129,Reasn,SUGRD,reasn2,reasn,2,2
+,130,SUS,SUS,sus2,sus,2,2
+,130,Special Stock,SOBKZ,special_stock2,special_stock,2,2
+,131,PCN,PCN,pcn2,pcn,2,2
+,131,Allocation ind.,VPZUO,allocation_ind2,allocation_ind,2,2
+,132,CUTRN,TRU,cutrn3,cutrn,4,3
+,132,Profit. segment,PAOBJNR,profit_segment2,profit_segment,2,2
+,133,PCY,PCY,pcy2,pcy,2,2
+,133,WBS Element,PS_PSP_PNR,wbs_element4,wbs_element,4,4
+,134,PCD,PCD,pcd2,pcd,2,2
+,134,Order,AUFNR,order5,order,6,5
+,135,PBN,PBN,pbn2,pbn,2,2
+,135,Plng material,VPMAT,plng_material2,plng_material,2,2
+,136,AMN,AMN,amn3,amn,4,3
+,136,Planning plant,VPWRK,planning_plant2,planning_plant,2,2
+,137,DNO,DNO,dno4,dno,6,4
+,137,Prod. grp unit,PRBME,prod_grp_unit2,prod_grp_unit,2,2
+,138,Posting Date,PSM_BUDAT,posting_date2,posting_date,2,2
+,138,Conversion,UMREF,conversion2,conversion,2,2
+,139,Bus. entity,SWENR,bus_entity2,bus_entity,2,2
+,139,Acct Assgt Cat.,KNTTP,acct_assgt_cat2,acct_assgt_cat,2,2
+,140,Sales Unit,SMENR,sales_unit6,sales_unit,8,6
+,140,Consumption,KZVBR,consumption2,consumption,2,2
+,141,Sal. Phase,PHASE,sal_phase2,sal_phase,2,2
+,141,BOM expl.number,SERNR,bom_expl_number3,bom_expl_number,4,3
+,142,Target Incom,MTLAUR,target_incom2,target_incom,2,2
+,142,ObjNo  Item,OBJNR,objno_item2,objno_item,2,2
+,143,Construction stage,STAGE,construction_stage2,construction_stage,2,2
+,143,RA Key,ABGRS,ra_key2,ra_key,2,2
+,144,Contingency,HB_CONT_REASON,contingency2,contingency,2,2
+,144,Reqmts type,BEDAE,reqmts_type2,reqmts_type,2,2
+,145,Expiration date,HB_EXPDATE,expiration_date2,expiration_date,2,2
+,145,Credit price,CMPRE,credit_price2,credit_price,2,2
+,146,Resolution date,HB_RESDATE,resolution_date2,resolution_date,2,2
+,146,Partial release,CMTFG,partial_release2,partial_release,2,2
+,147,ETM-rel. ind.,J_3GKBAUL,etm_rel_ind2,etm_rel_ind,2,2
+,147,Credit active,CMPNT,credit_active2,credit_active,2,2
+,148,Application ID,MILL_APPL_ID,application_id2,application_id,2,2
+,148,Exchange rate,CMKUA,exchange_rate3,exchange_rate,4,3
+,149,Logical system,LOGSYSB,logical_system3,logical_system,4,3
+,149,Configuration,CUOBJ,configuration2,configuration,2,2
+,150,Proc. Camp.Det.,KALCD,proc_camp_det2,proc_camp_det,2,2
+,150,Int.object no.,CUOBJ_CH,int_object_no2,int_object_no,2,2
+,151,Multiple Promotions,MULTI,multiple_promotions2,multiple_promotions,2,2
+,151,Expected price,CEPOK,expected_price2,expected_price,2,2
+,152,PaymMethod,SPPAYM,paymmethod2,paymmethod,2,2
+,152,Condit.update,KOUPD,condit_update2,condit_update,2,2
+,153,Claim Header,WTYSC_CLM_HDR,claim_header2,claim_header,2,2
+,153,SerialNoProfile,SERAIL,serialnoprofile2,serialnoprofile,2,2
+,154,Project def.,COD_PARQUE,project_def2,project_def,2,2
+,154,No.serial no.,ANZSN,no_serial_no2,no_serial_no,2,2
+,155,Description (2),DESC_PARQUE,description_23,description_2,4,3
+,155,No GR posted,NACHL,no_gr_posted2,no_gr_posted,2,2
+,156,Date Contract Signat,ZZFECHA_CONTRATO,date_contract_signat2,date_contract_signat,2,2
+,156,Matl Grp Pckmat,MAGRV,matl_grp_pckmat2,matl_grp_pckmat,2,2
+,157,Agree.date,ZZFECHA_ACEP,agree_date2,agree_date,2,2
+,157,Manual price,MPROK,manual_price2,manual_price,2,2
+,158,Planned d.,ZZFECHA_INI_MON,planned_d2,planned_d,2,2
+,158,Prec.doc.categ.,VGTYP,prec_doc_categ4,prec_doc_categ,4,4
+,159,Planned d. (2),ZZFECHA_FIN_MON,planned_d_22,planned_d_2,2,2
+,159,MatDetermActive,PROSA,matdetermactive2,matdetermactive,2,2
+,160,Rebate,ZZRAPPEL,rebate2,rebate,2,2
+,160,Usage HL item,UEPVW,usage_hl_item2,usage_hl_item,2,2
+,161,Commission,ZZCOMISIONES,commission2,commission,2,2
+,161,Cost EstimateNo,KALNR,cost_estimateno2,cost_estimateno,2,2
+,162,N.guar.ye.,ZZNUM_ANIOS,n_guar_ye2,n_guar_ye,2,2
+,162,Costing Variant,KLVAR,costing_variant2,costing_variant,2,2
+,163,Complete,ZZCOMPLETO,complete2,complete,2,2
+,163,Item Number,SPOSN,item_number2,item_number,2,2
+,164,Transport,ZZTRANSPORTE,transport2,transport,2,2
+,164,Statist.value,KOWRR,statist_value2,statist_value,2,2
+,165,Civil Work,ZZOBRA_CIVIL,civil_work2,civil_work,2,2
+,165,Statistics date,STADAT,statistics_date2,statistics_date,2,2
+,166,Tran.plant,ZZCENTRO_TRANS,tran_plant2,tran_plant,2,2
+,166,BusTransactType,EXART,bustransacttype2,bustransacttype,2,2
+,167,Guarantee Start D.,ZZFECHA_INI_GAR,guarantee_start_d2,guarantee_start_d,2,2
+,167,Pref. available,PREFE,pref_available2,pref_available,2,2
+,168,Guarantee End Date,ZZFECHA_FIN_GAR,guarantee_end_date2,guarantee_end_date,2,2
+,168,NoCondRec.Batch,KNUMH,nocondrec_batch2,nocondrec_batch,2,2
+,169,Length guarantee,ZZDURACION_GAR,length_guarantee2,length_guarantee,2,2
+,169,Int class no.,CLINT,int_class_no2,int_class_no,2,2
+,170,Contract End Date,ZZFECHA_FIN_CON,contract_end_date2,contract_end_date,2,2
+,170,Qty proposal,CHMVS,qty_proposal2,qty_proposal,2,2
+,171,Type of Renewal,ZZTIPO_RENOV,type_of_renewal2,type_of_renewal,2,2
+,171,BOM category,STLTY,bom_category2,bom_category,2,2
+,172,Response time,ZZTIEMPO_RESP,response_time2,response_time,2,2
+,172,Item node,STLKN,item_node2,item_node,2,2
+,173,Reidi Date,ZZFECHA_REIDI,reidi_date2,reidi_date,2,2
+,173,Counter,STPOZ,counter2,counter,2,2
+,174,Repaired at,ZZREPARADA_EN,repaired_at2,repaired_at,2,2
+,174,Inconsist. conf,STMAN,inconsist_conf2,inconsist_conf,2,2
+,175,OF,ZZOF,of2,of,2,2
+,175,Overhead key,ZSCHL_K,overhead_key2,overhead_key,2,2
+,176,Wind Farm,ZZPARQUE,wind_farm2,wind_farm,2,2
+,176,Costing Sheet,KALSM_K,costing_sheet2,costing_sheet,2,2
+,177,Property,ZZPROPIEDAD,property2,property,2,2
+,177,Costing Variant (2),KALVAR,costing_variant_22,costing_variant_2,2,2
+,178,Damege Level,ZZNIVEL_DANYO,damege_level2,damege_level,2,2
+,178,Prod.allocation,KOSCH,prod_allocation2,prod_allocation,2,2
+,179,Turbine,ZZAERO_TELEM,turbine2,turbine,2,2
+,179,MnItm PrRefMatl,UPMAT,mnitm_prrefmatl2,mnitm_prrefmatl,2,2
+,180,Series number,ZZNUM_SERIE,series_number2,series_number,2,2
+,180,MnItem MatPrcGr,UKONM,mnitem_matprcgr2,mnitem_matprcgr,2,2
+,181,Mat.freight grp,MFRGR,mat_freight_grp2,mat_freight_grp,2,2
+,182,PlanDelSchedIns,PLAVO,plandelschedins2,plandelschedins,2,2
+,183,Sequence number,KANNR,sequence_number2,sequence_number,2,2
+,184,Credit price (2),CMPRE_FLT,credit_price_22,credit_price_2,2,2
+,185,PaytGuarantForm,ABFOR,paytguarantform2,paytguarantform,2,2
+,186,Guaranteed,ABGES,guaranteed3,guaranteed,4,3
+,187,CFOP,J_1BCFOP,cfop2,cfop,2,2
+,188,ICMS law,J_1BTAXLW1,icms_law2,icms_law,2,2
+,189,IPI law,J_1BTAXLW2,ipi_law2,ipi_law,2,2
+,190,Tax code,J_1BTXSDC,tax_code2,tax_code,2,2
+,191,Value contract no.,WKTNR,value_contract_no2,value_contract_no,2,2
+,192,Val. cont.item,WKTPS,val_cont_item2,val_cont_item,2,2
+,193,Module,SKOPF,module2,module,2,2
+,194,Valuation,KZBWS,valuation2,valuation,2,2
+,195,MatGroup 1,WGRU1,matgroup_12,matgroup_1,2,2
+,196,MatGroup 2,WGRU2,matgroup_22,matgroup_2,2,2
+,197,Promotion,KNUMA_PI,promotion2,promotion,2,2
+,198,Sales deal,KNUMA_AG,sales_deal2,sales_deal,2,2
+,199,Leading UoM,KZFME,leading_uom2,leading_uom,2,2
+,200,FreeGoods DelyContrl,LSTANR,freegoods_delycontrl2,freegoods_delycontrl,2,2
+,201,StandardVariant,TECHS,standardvariant2,standardvariant,2,2
+,202,Tax amount,MWSBP,tax_amount2,tax_amount,2,2
+,203,MRP Area,BERID,mrp_area2,mrp_area,2,2
+,204,Profit Ctr Bill,PCTRF,profit_ctr_bill2,profit_ctr_bill,2,2
+,205,Logical system,LOGSYS_EXT,logical_system4,logical_system,4,4
+,206,ISS Law,J_1BTAXLW3,iss_law2,iss_law,2,2
+,207,COFINS Law,J_1BTAXLW4,cofins_law2,cofins_law,2,2
+,208,PIS Law,J_1BTAXLW5,pis_law2,pis_law,2,2
+,209,Location,STOCKLOC,location2,location,2,2
+,210,Location Type,SLOCTYPE,location_type2,location_type,2,2
+,211,Return Reason,MSR_RET_REASON,return_reason2,return_reason,2,2
+,212,Refund Code,MSR_REFUND_CODE,refund_code2,refund_code,2,2
+,213,Approval,MSR_APPROV_BLOCK,approval2,approval,2,2
+,214,Cond.record no.,NRAB_KNUMH,cond_record_no2,cond_record_no,2,2
+,215,Risk Relevancy,TRMRISK_RELEVANT,risk_relevancy2,risk_relevancy,2,2
+,216,Reqmnt Segment,SGT_RCAT,reqmnt_segment3,reqmnt_segment,4,3
+,217,Handover Location,HANDOVERLOC,handover_location4,handover_location,4,4
+,218,Handover Date,HANDOVERDATE,handover_date3,handover_date,4,3
+,219,Handover Time,HANDOVERTIME,handover_time3,handover_time,4,3
+,220,TC Auto. Det.,TC_AUT_DET,tc_auto_det2,tc_auto_det,2,2
+,221,Man. TC Reason,MANUAL_TC_REASON,man_tc_reason2,man_tc_reason,2,2
+,222,Tax Incent Type,FISCAL_INCENTIVE,tax_incent_type2,tax_incent_type,2,2
+,223,Tax Subj. to ST,TAX_SUBJECT_ST,tax_subj_to_st2,tax_subj_to_st,2,2
+,224,Incentive ID,FISCAL_INCENTIVE_ID,incentive_id2,incentive_id,2,2
+,225,NF Special Case,SPCSTO,nf_special_case2,nf_special_case,2,2
+,226,Rev.Acc. Ref ID,REVACC_REFID,rev_acc_ref_id2,rev_acc_ref_id,2,2
+,227,Rev.Acc. Ref Type,REVACC_REFTYPE,rev_acc_ref_type2,rev_acc_ref_type,2,2
+,228,/BEV1/SRFUND (Ana./RfRej),,bev1_srfund_ana_rfrej2,bev1_srfund_ana_rfrej,2,2
+,229,Opertn task list no.,AUFPL_OLC,opertn_task_list_no2,opertn_task_list_no,2,2
+,230,Counter (2),APLZL_OLC,counter_22,counter_2,2,2
+,231,Price protection pd.,PLAUFZ,price_protection_pd2,price_protection_pd,2,2
+,232,Price prot. unit,PLAUEZ,price_prot_unit2,price_prot_unit,2,2
+,233,Contract number,CONTNBR,contract_number2,contract_number,2,2
+,234,contract item,CONTITM,contract_item2,contract_item,2,2
+,235,Doc. item date,AUDAT,doc_item_date2,doc_item_date,2,2
+,236,DIP Profile,AD01PROFNR,dip_profile2,dip_profile,2,2
+,237,Model ID code,ADMOI,model_id_code2,model_id_code,2,2
+,238,Interchang.Code,ADICC,interchang_code2,interchang_code,2,2
+,239,Order priority,ADPRI,order_priority2,order_priority,2,2
+,240,DoNotSub,ADDNS,donotsub2,donotsub,2,2
+,241,AircraftReg.No.,ADACN,aircraftreg_no2,aircraftreg_no,2,2
+,242,Segment Level,SEL,segment_level3,segment_level,4,3
+,243,Contractor/Customer Indicator,CCI,contractor_customer_indicator3,contractor_customer_indicator,4,3
+,244,Segment Sequence Number,SEN,segment_sequence_number3,segment_sequence_number,4,3
+,245,Segment Level (2),PSEL,segment_level_23,segment_level_2,4,3
+,246,Contractor/Customer Indicator (2),PCCI,contractor_customer_indicator_23,contractor_customer_indicator_2,4,3
+,247,Segment Sequence Number (2),PSEN,segment_sequence_number_23,segment_sequence_number_2,4,3
+,248,CAN,CAN,can2,can,2,2
+,249,ICY,ICY,icy2,icy,2,2
+,250,Item Type (2),ITY,item_type_22,item_type_2,2,2
+,251,Keyword,KWD,keyword2,keyword,2,2
+,252,AGERD,AGE,agerd2,agerd,2,2
+,253,SPQ,SPQ,spq2,spq,2,2
+,254,PLT,PLT,plt2,plt,2,2
+,255,DMC,DMC,dmc2,dmc,2,2
+,256,MSQ,MSQ,msq2,msq,2,2
+,257,PCA,PCA,pca2,pca,2,2
+,258,UDC,UDC,udc2,udc,2,2
+,259,SHM,SHM,shm3,shm,4,3
+,260,CAR,CAR,car2,car,2,2
+,261,SHF,SHF,shf2,shf,2,2
+,262,COP,COP,cop2,cop,2,2
+,263,IPPN,IPP,ippn4,ippn,4,4
+,264,SIN,SIN,sin2,sin,2,2
+,265,CUTRN,TRU,cutrn4,cutrn,4,4
+,266,AMN,AMN,amn4,amn,4,4
+,267,ECC,ECC,ecc5,ecc,6,5
+,268,DNO,DNO,dno5,dno,6,5
+,269,STAT,STATUS,stat2,stat,2,2
+,270,FcstDelSched EDI Ind,LABSG,fcstdelsched_edi_ind2,fcstdelsched_edi_ind,2,2
+,271,JITDSchdEDI Ind,FABSG,jitdschdedi_ind2,jitdschdedi_ind,2,2
+,272,Comp.FctDS-FctDS,PR_L_L,comp_fctds_fctds2,comp_fctds_fctds,2,2
+,273,Comp. JITDS-JITDS,PR_F_F,comp_jitds_jitds2,comp_jitds_jitds,2,2
+,274,Comp.JITDS-FcstDS,PR_F_L,comp_jitds_fcstds2,comp_jitds_fcstds,2,2
+,275,Reg. indicator,FERC_IND,reg_indicator2,reg_indicator,2,2
+,276,Cost Center,KOSTL,cost_center4,cost_center,4,4
+,277,Fund,FONDS,fund2,fund,2,2
+,278,Funds Center,FISTL,funds_center2,funds_center,2,2
+,279,Functional Area,FKBER,functional_area2,functional_area,2,2
+,280,Grant,GRANT_NBR,grant2,grant,2,2
+,281,Fit List,FITLIST,fit_list2,fit_list,2,2
+,282,Rule Check,RULECHECK,rule_check2,rule_check,2,2
+,283,IUID Cust. Rel.,IUID_RELEVANT,iuid_cust_rel2,iuid_cust_rel,2,2
+,284,Equipment,EQUNR,equipment2,equipment,2,2
+,285,Object type,EQART,object_type2,object_type,2,2
+,286,Activity type,J_3GLVART,activity_type2,activity_type,2,2
+,287,From date,J_3GDATVO,from_date2,from_date,2,2
+,288,To date,J_3GDATBI,to_date2,to_date,2,2
+,289,Document number,J_3GBELNRI,document_number2,document_number,2,2
+,290,Item number (2),J_3GPOSNRI,item_number_22,item_number_2,2,2
+,291,Global Item,MILL_SE_GPOSN,global_item2,global_item,2,2
+,292,Mill BSelInd,MILL_BATCH_SEL_F,mill_bselind2,mill_bselind,2,2
+,293,Eng.Mgmt: Object Nr,PRS_OBJNR,eng_mgmt_object_nr2,eng_mgmt_object_nr,2,2
+,294,Std WBS Element,PRS_SD_SPSNR,std_wbs_element2,std_wbs_element,2,2
+,295,Work Period,PRS_WORK_PERIOD,work_period2,work_period,2,2
+,296,Trdg Part.BA,PARGB,trdg_part_ba2,trdg_part_ba,2,2
+,297,Opertn task list no. (2),AUFPL_OAA,opertn_task_list_no_22,opertn_task_list_no_2,2,2
+,298,Counter (3),APLZL_OAA,counter_32,counter_3,2,2
+,299,Service Contract Number,SCNBR,service_contract_number2,service_contract_number,2,2
+,300,Contract Item Number,SCITEM,contract_item_number2,contract_item_number,2,2
+,301,Service Material,SCMATNR,service_material2,service_material,2,2
+,302,Sel. profile,PROFILE,sel_profile2,sel_profile,2,2
+,303,Variant,VARIANT,variant2,variant,2,2
+,304,End Customer,VLCENDCU,end_customer2,end_customer,2,2
+,305,Reservation,ARSNUM,reservation3,reservation,4,3
+,306,Item No.,ARSPOS,item_no2,item_no,2,2
+,307,Claim Item No.,WTYSC_CLMITEM,claim_item_no2,claim_item_no,2,2
+,308,Type of Work Code,COD_TIPOTRAB,type_of_work_code2,type_of_work_code,2,2
+,309,Windturbine Model,MODELOAEROG,windturbine_model2,windturbine_model,2,2
+,310,Ass.Targ.D,ZZFECHA_OBJETIVO,ass_targ_d2,ass_targ_d,2,2
+,311,Notification,ZZQMNUM,notification4,notification,4,4
+,312,ZZREFER_OT1,ZZREFER_OT1,zzrefer_ot12,zzrefer_ot1,2,2
+,313,ZZREFER_OT2,ZZREFER_OT2,zzrefer_ot22,zzrefer_ot2,2,2
+,314,Functional loc.,ZZTPLNR,functional_loc3,functional_loc,4,3
+,315,Notif./Order,ZZAUFNR_QMNUM,notif_order2,notif_order,2,2
+,316,% IPCA,ZZIPCA,ipca2,ipca,2,2
+,317,IPCA Date,ZZFECHA_IPCA,ipca_date2,ipca_date,2,2
+,318,Date from,ZFEFACT_DESDE,date_from2,date_from,2,2
+,319,Date to,ZFEFACT_HASTA,date_to2,date_to,2,2
+,320,Sales Document Item (2),ZUEPOS,sales_document_item_22,sales_document_item_2,2,2
+"Schedule lines (VA05, 81 fld)",1,Sales Document,VBELN,sales_document7,sales_document,8,7
+"Schedule lines (VA05, 81 fld)",2,Item,POSNR,item5,item,6,5
+"Schedule lines (VA05, 81 fld)",3,Schedule Line,ETENR,schedule_line3,schedule_line,4,3
+"Schedule lines (VA05, 81 fld)",4,Description,ARKTX,description6,description,6,6
+"Schedule lines (VA05, 81 fld)",5,Sales Doc. Type,AUART,sales_doc_type4,sales_doc_type,4,4
+"Schedule lines (VA05, 81 fld)",6,Document Date,AUDAT,document_date4,document_date,4,4
+"Schedule lines (VA05, 81 fld)",7,Confirmed Qty,BMENG,confirmed_qty3,confirmed_qty,4,3
+"Schedule lines (VA05, 81 fld)",8,Purchase order no.,BSTNK,purchase_order_no2,purchase_order_no,2,2
+"Schedule lines (VA05, 81 fld)",9,PO number,BSTKD,po_number4,po_number,4,4
+"Schedule lines (VA05, 81 fld)",10,Batch,CHARG,batch4,batch,4,4
+"Schedule lines (VA05, 81 fld)",11,Valid from,DATAB,valid_from2,valid_from,2,2
+"Schedule lines (VA05, 81 fld)",12,Valid to,DATBI,valid_to2,valid_to,2,2
+"Schedule lines (VA05, 81 fld)",13,Delivery Date,EDATU,delivery_date3,delivery_date,4,3
+"Schedule lines (VA05, 81 fld)",14,Created by,ERNAM,created_by6,created_by,6,6
+"Schedule lines (VA05, 81 fld)",15,Billing block,FAKSK,billing_block6,billing_block,6,6
+"Schedule lines (VA05, 81 fld)",16,Sold-to party,KUNNR,sold_to_party4,sold_to_party,4,4
+"Schedule lines (VA05, 81 fld)",17,Exchange Rate,KURSK,exchange_rate4,exchange_rate,4,4
+"Schedule lines (VA05, 81 fld)",18,Order Quantity,KWMENG,order_quantity5,order_quantity,6,5
+"Schedule lines (VA05, 81 fld)",19,Stor. Location,LGORT,stor_location4,stor_location,4,4
+"Schedule lines (VA05, 81 fld)",20,Delivery block,LIFSK,delivery_block5,delivery_block,6,5
+"Schedule lines (VA05, 81 fld)",21,Material,MATNR,material4,material,4,4
+"Schedule lines (VA05, 81 fld)",22,Base Unit,MEINS,base_unit5,base_unit,6,5
+"Schedule lines (VA05, 81 fld)",23,Name,NAME1,name4,name,4,4
+"Schedule lines (VA05, 81 fld)",24,Customer price,CSEPR,customer_price2,customer_price,2,2
+"Schedule lines (VA05, 81 fld)",25,CP price unit,CSEIN,cp_price_unit2,cp_price_unit,2,2
+"Schedule lines (VA05, 81 fld)",26,CP unit,CMEIN,cp_unit2,cp_unit,2,2
+"Schedule lines (VA05, 81 fld)",27,Cond.currency,CWAER,cond_currency2,cond_currency,2,2
+"Schedule lines (VA05, 81 fld)",28,Net price,NETPR,net_price4,net_price,4,4
+"Schedule lines (VA05, 81 fld)",29,Pricing unit,KPEIN,pricing_unit4,pricing_unit,4,4
+"Schedule lines (VA05, 81 fld)",30,Unit of measure,KMEIN,unit_of_measure4,unit_of_measure,4,4
+"Schedule lines (VA05, 81 fld)",31,Net value,NETWR_AK,net_value6,net_value,6,6
+"Schedule lines (VA05, 81 fld)",32,Net Value (2),NETWR,net_value_22,net_value_2,2,2
+"Schedule lines (VA05, 81 fld)",33,Division,SPART,division6,division,6,6
+"Schedule lines (VA05, 81 fld)",34,Status,STATUS,status2,status,2,2
+"Schedule lines (VA05, 81 fld)",35,Status (2),STATU,status_22,status_2,2,2
+"Schedule lines (VA05, 81 fld)",36,Sales Office,VKBUR,sales_office4,sales_office,4,4
+"Schedule lines (VA05, 81 fld)",37,Sales Group,VKGRP,sales_group4,sales_group,4,4
+"Schedule lines (VA05, 81 fld)",38,Sales Org.,VKORG,sales_org4,sales_org,4,4
+"Schedule lines (VA05, 81 fld)",39,Sales unit,VRKME,sales_unit7,sales_unit,8,7
+"Schedule lines (VA05, 81 fld)",40,Shipping Point,VSTEL,shipping_point4,shipping_point,4,4
+"Schedule lines (VA05, 81 fld)",41,Distr. Channel,VTWEG,distr_channel4,distr_channel,4,4
+"Schedule lines (VA05, 81 fld)",42,Goods Issue,WADAT,goods_issue3,goods_issue,4,3
+"Schedule lines (VA05, 81 fld)",43,Doc. Currency,WAERK,doc_currency6,doc_currency,6,6
+"Schedule lines (VA05, 81 fld)",44,Plant,WERKS,plant4,plant,4,4
+"Schedule lines (VA05, 81 fld)",45,Order quantity (2),WMENG,order_quantity_22,order_quantity_2,2,2
+"Schedule lines (VA05, 81 fld)",46,Description (2),KTEXT,description_24,description_2,4,4
+"Schedule lines (VA05, 81 fld)",47,Order reason,AUGRU,order_reason4,order_reason,4,4
+"Schedule lines (VA05, 81 fld)",48,RejectionReason,ABGRU,rejectionreason4,rejectionreason,4,4
+"Schedule lines (VA05, 81 fld)",49,Probability,AWAHR,probability4,probability,4,4
+"Schedule lines (VA05, 81 fld)",50,Sold-to address,ADRNR,sold_to_address2,sold_to_address,2,2
+"Schedule lines (VA05, 81 fld)",51,Document cat.,VBTYP,document_cat4,document_cat,4,4
+"Schedule lines (VA05, 81 fld)",52,Debit/Credit,SHKZG,debit_credit2,debit_credit,2,2
+"Schedule lines (VA05, 81 fld)",53,List Lev.,ACTIV,list_lev2,list_lev,2,2
+"Schedule lines (VA05, 81 fld)",54,Pricing date,PRSDT,pricing_date2,pricing_date,2,2
+"Schedule lines (VA05, 81 fld)",55,Translation Date,KURSK_DAT,translation_date2,translation_date,2,2
+"Schedule lines (VA05, 81 fld)",56,Translation Date (2),KURRF_DAT,translation_date_22,translation_date_2,2,2
+"Schedule lines (VA05, 81 fld)",57,Exch. Rate Type,KURST,exch_rate_type4,exch_rate_type,4,4
+"Schedule lines (VA05, 81 fld)",58,Reqmnt Segment,SGT_RCAT,reqmnt_segment4,reqmnt_segment,4,4
+"Schedule lines (VA05, 81 fld)",59,Validity period,VLAUFZ,validity_period2,validity_period,2,2
+"Schedule lines (VA05, 81 fld)",60,Unit val.period,VLAUEZ,unit_val_period2,unit_val_period,2,2
+"Schedule lines (VA05, 81 fld)",61,Val.per.cat.,VLAUFK,val_per_cat2,val_per_cat,2,2
+"Schedule lines (VA05, 81 fld)",62,Installat.date,VINSDAT,installat_date2,installat_date,2,2
+"Schedule lines (VA05, 81 fld)",63,Acceptance date,VABNDAT,acceptance_date2,acceptance_date,2,2
+"Schedule lines (VA05, 81 fld)",64,Contract signed,VUNTDAT,contract_signed2,contract_signed,2,2
+"Schedule lines (VA05, 81 fld)",65,Canc.proced.,VKUESCH,canc_proced2,canc_proced,2,2
+"Schedule lines (VA05, 81 fld)",66,Action,VAKTSCH,action2,action,2,2
+"Schedule lines (VA05, 81 fld)",67,Receipt of canc,VEINDAT,receipt_of_canc2,receipt_of_canc,2,2
+"Schedule lines (VA05, 81 fld)",68,Req.canc.date,VWUNDAT,req_canc_date2,req_canc_date,2,2
+"Schedule lines (VA05, 81 fld)",69,Cancellat.party,VKUEPAR,cancellat_party2,cancellat_party,2,2
+"Schedule lines (VA05, 81 fld)",70,Reason f.canc.,VKUEGRU,reason_f_canc2,reason_f_canc,2,2
+"Schedule lines (VA05, 81 fld)",71,Cancel.document,VBELKUE,cancel_document2,cancel_document,2,2
+"Schedule lines (VA05, 81 fld)",72,Canc.doc.date,VBEDKUE,canc_doc_date2,canc_doc_date,2,2
+"Schedule lines (VA05, 81 fld)",73,DismantlingDate,VDEMDAT,dismantlingdate2,dismantlingdate,2,2
+"Schedule lines (VA05, 81 fld)",74,Action date,VASDA,action_date2,action_date,2,2
+"Schedule lines (VA05, 81 fld)",75,Action (2),AKTVT,action_22,action_2,2,2
+"Schedule lines (VA05, 81 fld)",76,Description (3),BEZEI,description_32,description_3,2,2
+"Schedule lines (VA05, 81 fld)",77,Functional loc.,ZZTPLNR,functional_loc4,functional_loc,4,4
+"Schedule lines (VA05, 81 fld)",78,FunctLocDescrip.,ZZPLTXT,functlocdescrip2,functlocdescrip,2,2
+"Schedule lines (VA05, 81 fld)",79,Created on,ERDAT,created_on6,created_on,6,6
+"Schedule lines (VA05, 81 fld)",80,Time,ERZET,time6,time,6,6
+ZAGT items - VBEP,1,Sales Document,VBELN,sales_document8,sales_document,8,8
+ZAGT items - VBEP,2,Item,POSNR,item6,item,6,6
+ZAGT items - VBEP,3,Schedule Line Number,ETENR,schedule_line_number2,schedule_line_number,2,2
+ZAGT items - VBEP,4,Sched.line cat.,ETTYP,sched_line_cat2,sched_line_cat,2,2
+ZAGT items - VBEP,5,Item rel.f.dlv.,LFREL,item_rel_f_dlv4,item_rel_f_dlv,4,4
+ZAGT items - VBEP,6,Delivery Date,EDATU,delivery_date4,delivery_date,4,4
+ZAGT items - VBEP,7,Arrival time,EZEIT,arrival_time2,arrival_time,2,2
+ZAGT items - VBEP,8,Order quantity,WMENG,order_quantity6,order_quantity,6,6
+ZAGT items - VBEP,9,Confirmed Qty,BMENG,confirmed_qty4,confirmed_qty,4,4
+ZAGT items - VBEP,10,Sales unit,VRKME,sales_unit8,sales_unit,8,8
+ZAGT items - VBEP,11,Required qty,LMENG,required_qty2,required_qty,2,2
+ZAGT items - VBEP,12,Base Unit,MEINS,base_unit6,base_unit,6,6
+ZAGT items - VBEP,13,Requirement dte,BDDAT,requirement_dte2,requirement_dte,2,2
+ZAGT items - VBEP,14,RequirementType,BDART,requirementtype2,requirementtype,2,2
+ZAGT items - VBEP,15,Planning type,PLART,planning_type2,planning_type,2,2
+ZAGT items - VBEP,16,Business docum.,VBELE,business_docum2,business_docum,2,2
+ZAGT items - VBEP,17,Items,POSNE,items2,items,2,2
+ZAGT items - VBEP,18,Schedule line,ETENE,schedule_line4,schedule_line,4,4
+ZAGT items - VBEP,19,Reservation,RSDAT,reservation4,reservation,4,4
+ZAGT items - VBEP,20,Maintenance req,IDNNR,maintenance_req2,maintenance_req,2,2
+ZAGT items - VBEP,21,Purchase Req.,BANFN,purchase_req2,purchase_req,2,2
+ZAGT items - VBEP,22,Order Type,BSART,order_type2,order_type,2,2
+ZAGT items - VBEP,23,Doc. Category,BSTYP,doc_category2,doc_category,2,2
+ZAGT items - VBEP,24,Confirm status,WEPOS,confirm_status2,confirm_status,2,2
+ZAGT items - VBEP,25,Invoice Receipt,REPOS,invoice_receipt2,invoice_receipt,2,2
+ZAGT items - VBEP,26,ReturnPackaging,LRGDT,returnpackaging2,returnpackaging,2,2
+ZAGT items - VBEP,27,Date type,PRGRS,date_type2,date_type,2,2
+ZAGT items - VBEP,28,TranspPlngDate,TDDAT,transpplngdate2,transpplngdate,2,2
+ZAGT items - VBEP,29,Mat.Avail.Date,MBDAT,mat_avail_date4,mat_avail_date,4,4
+ZAGT items - VBEP,30,Loading Date,LDDAT,loading_date2,loading_date,2,2
+ZAGT items - VBEP,31,Goods Issue,WADAT,goods_issue4,goods_issue,4,4
+ZAGT items - VBEP,32,Corr.qty,CMENG,corr_qty2,corr_qty,2,2
+ZAGT items - VBEP,33,Delivery block,LIFSP,delivery_block6,delivery_block,6,6
+ZAGT items - VBEP,34,GrpDefn of StrucData,GRSTR,grpdefn_of_strucdata2,grpdefn_of_strucdata,2,2
+ZAGT items - VBEP,35,Release type,ABART,release_type2,release_type,2,2
+ZAGT items - VBEP,36,F. dlv. sched.,ABRUF,f_dlv_sched2,f_dlv_sched,2,2
+ZAGT items - VBEP,37,Committed qty,ROMS1,committed_qty2,committed_qty,2,2
+ZAGT items - VBEP,38,Size 2,ROMS2,size_22,size_2,2,2
+ZAGT items - VBEP,39,Size 3,ROMS3,size_32,size_3,2,2
+ZAGT items - VBEP,40,Size unit,ROMEI,size_unit2,size_unit,2,2
+ZAGT items - VBEP,41,Formula key,RFORM,formula_key2,formula_key,2,2
+ZAGT items - VBEP,42,Numerator,UMVKZ,numerator4,numerator,4,4
+ZAGT items - VBEP,43,Denominat.,UMVKN,denominat4,denominat,4,4
+ZAGT items - VBEP,44,Avail. confirm.,VERFP,avail_confirm2,avail_confirm,2,2
+ZAGT items - VBEP,45,Movement Type,BWART,movement_type2,movement_type,2,2
+ZAGT items - VBEP,46,Requisn Item,BNFPO,requisn_item2,requisn_item,2,2
+ZAGT items - VBEP,47,Sched.line type,ETART,sched_line_type2,sched_line_type,2,2
+ZAGT items - VBEP,48,Order,AUFNR,order6,order,6,6
+ZAGT items - VBEP,49,Planned order,PLNUM,planned_order2,planned_order,2,2
+ZAGT items - VBEP,50,BOM expl.number,SERNR,bom_expl_number4,bom_expl_number,4,4
+ZAGT items - VBEP,51,Engin. change,AESKD,engin_change2,engin_change,2,2
+ZAGT items - VBEP,52,Guaranteed,ABGES,guaranteed4,guaranteed,4,4
+ZAGT items - VBEP,53,Matl Staging Tme,MBUHR,matl_staging_tme2,matl_staging_tme,2,2
+ZAGT items - VBEP,54,Tr. Plan. Time,TDUHR,tr_plan_time2,tr_plan_time,2,2
+ZAGT items - VBEP,55,Loading Time,LDUHR,loading_time2,loading_time,2,2
+ZAGT items - VBEP,56,GI Time,WAUHR,gi_time2,gi_time,2,2
+ZAGT items - VBEP,57,Route Schedule,AULWE,route_schedule2,route_schedule,2,2
+ZAGT items - VBEP,58,Handover Date,HANDOVERDATE,handover_date4,handover_date,4,4
+ZAGT items - VBEP,59,Handover Time,HANDOVERTIME,handover_time4,handover_time,4,4
+ZAGT items - VBEP,60,Segment Level,SEL,segment_level4,segment_level,4,4
+ZAGT items - VBEP,61,Contractor/Customer Indicator,CCI,contractor_customer_indicator4,contractor_customer_indicator,4,4
+ZAGT items - VBEP,62,Segment Sequence Number,SEN,segment_sequence_number4,segment_sequence_number,4,4
+ZAGT items - VBEP,63,Segment Level (2),PSEL,segment_level_24,segment_level_2,4,4
+ZAGT items - VBEP,64,Contractor/Customer Indicator (2),PCCI,contractor_customer_indicator_24,contractor_customer_indicator_2,4,4
+ZAGT items - VBEP,65,Segment Sequence Number (2),PSEN,segment_sequence_number_24,segment_sequence_number_2,4,4
+ZAGT items - VBEP,66,DNO,DNO,dno6,dno,6,6
+ZAGT items - VBEP,67,SHM,SHM,shm4,shm,4,4
+ZAGT items - VBEP,68,SMB,SMB,smb4,smb,4,4
+ZAGT items - VBEP,69,ECC,ECC,ecc6,ecc,6,6
+ZAGT items - VBEP,70,PLC,PLC,plc4,plc,4,4
+ZAGT items - VBEP,71,Mat.Av.Date TPP,MBDAT_DRS,mat_av_date_tpp2,mat_av_date_tpp,2,2

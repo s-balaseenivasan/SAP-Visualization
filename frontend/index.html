@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SAP GEP Historical Data</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="description" content="SAP GEP historical data archive for retrieval, reporting and visualisation." />
+
+  <!--
+    Content-Security-Policy. The backend is also expected to send this as a
+    real response header; this tag is the development copy so the page is safe
+    when served directly.
+
+    `script-src 'self'` with NO 'unsafe-inline': Vite emits external module
+    files for a production build, so no inline script is needed. The dev
+    server does inject inline code for hot reload, which is why `npm run dev`
+    is a development tool only and the built output is what ships.
+
+    `object-src 'none'` is KEPT, and the attachment viewer uses an
+    <iframe> rather than an <object> because of it. Measured 2026-12-07 in
+    Chromium: an <object data="blob:...pdf"> is refused with *"Loading
+    plugin data from 'blob:...' violates ... object-src 'none'"*, and the
+    user saw the element's FALLBACK text ("This browser cannot display the
+    file inline") -- which reads as a browser limitation when it was really
+    this policy. Loosening `object-src` would re-admit plugin content for
+    the whole application to fix one screen; `frame-src 'self' blob:` is
+    narrower, so that is what was added. `blob:` is likewise added to
+    `img-src` for an image attachment, which is fetched by this origin and
+    rendered from an object URL.
+
+    `frame-ancestors` is intentionally omitted: it is ignored when delivered
+    via <meta> and only logs a console error. The backend must send it as a
+    genuine response header, with X-Frame-Options, to stop this page being
+    framed.
+  -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'self' blob:" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <!-- Pre-rendered boot state, so a slow module load is not a blank page. -->
+  <div id="root">
+    <div class="boot-state" role="status" aria-live="polite">
+      <p class="boot-state__text">Loading SAP GEP Historical Data&hellip;</p>
+    </div>
+  </div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>

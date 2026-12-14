@@ -1,0 +1,1278 @@
+file	position	source_column	technical_name	populated_rows	of_rows	distinct_values	class	package_column
+assigned	1	Document Date	BEDAT	3705	3705	579	IN_PACKAGE	document_date
+assigned	2	Purchasing Doc.	EBELN	3705	3705	1233	IN_PACKAGE	purchasing_document_number
+assigned	3	Vendor/suppl. plant	SUPERFIELD	3705	3705	150	LOST	
+assigned	4	Cost Center	KOSTL	980	3705	10	IN_PACKAGE	cost_center_code
+assigned	5	Short Text	TXZ01	3705	3705	2338	LOST	
+assigned	6	Material Group	MATKL	3705	3705	34	IN_PACKAGE	material_group_code
+assigned	7	Deletion Ind. (LOEKZ)	LOEKZ	267	3705	2	IN_PACKAGE	deletion_indicator
+assigned	8	Plant	WERKS	3705	3705	1	IN_PACKAGE	plant_code
+assigned	9	PO Quantity	MENGE	3705	3705	269	IN_PACKAGE	order_quantity, account_assignment_quantity
+assigned	10	Order Unit	MEINS	3705	3705	24	IN_PACKAGE	order_unit_of_measure_code, order_price_unit_code
+assigned	11	Net price	NETPR	3705	3705	1670	IN_PACKAGE	net_unit_price
+assigned	12	Currency	WAERS	3705	3705	4	IN_PACKAGE	currency_code
+assigned	13	Still to deliv.	MGLIEF	3705	3705	42	IN_PACKAGE	still_to_deliver_quantity
+assigned	14	Still to be invoiced	MGINV	3705	3705	45	IN_PACKAGE	still_to_invoice_quantity
+assigned	15	Still to be deliv.	WTLIEF	3705	3705	118	IN_PACKAGE	still_to_deliver_value
+assigned	16	Still to be inv.	WTINV	3705	3705	129	IN_PACKAGE	still_to_invoice_value
+assigned	17	Item (EBELP)	EBELP	3705	3705	89	IN_PACKAGE	purchasing_document_item_number
+assigned	18	Material	EMATN	0	3705	0	EMPTY	
+assigned	19	Acc. assgt quantity	KNTMG	3705	3705	269	IN_PACKAGE	order_quantity, account_assignment_quantity
+assigned	20	Net Value	NETWR	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	21	Open value	KTWTO	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	22	Total open value	OFZWT	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	23	WBS Element	PS_PSP_PNR	2065	3705	33	IN_PACKAGE	wbs_element_external_id
+assigned	24	Order	AUFNR	658	3705	5	IN_PACKAGE	internal_order_number
+assigned	25	Profit Center	PRCTR	3705	3705	21	IN_PACKAGE	profit_center_code
+assigned	26	G/L Account	SAKTO	3705	3705	32	IN_PACKAGE	general_ledger_account_number
+assigned	27	Vendor	VENDOR_NAME	3705	3705	149	IN_PACKAGE	vendor_display_name
+assigned	28	Purch. Group	EKGRP	3705	3705	2	IN_PACKAGE	purchasing_group_code
+assigned	29	Purchasing Org.	EKORG	3705	3705	2	IN_PACKAGE	purchasing_organization_code
+assigned	30	Recipient	WEMPF	0	3705	0	EMPTY	
+assigned	31	Lease-Out	SMIVE	0	3705	0	EMPTY	
+assigned	32	Order Price Un.	BPRME	3705	3705	24	IN_PACKAGE	order_unit_of_measure_code, order_price_unit_code
+assigned	33	WBS element	PSP_PNR	2065	3705	33	IN_PACKAGE	wbs_element_internal_id
+assigned	34	Asset	ANLN1	94	3705	94	IN_PACKAGE	asset_main_number
+assigned	35	Subnumber	ANLN2	94	3705	1	IN_PACKAGE	asset_subnumber
+assigned	36	Acct Assgt Cat.	KNTTP	3705	3705	4	IN_PACKAGE	account_assignment_category_code
+assigned	37	Activity Type	LSTAR	0	3705	0	EMPTY	
+assigned	38	Budget Period	BUDGET_PD	0	3705	0	EMPTY	
+assigned	39	Building	SGENR	0	3705	0	EMPTY	
+assigned	40	Business Area	GSBER	2357	3705	2	IN_PACKAGE	business_area_code
+assigned	41	Business Entity	SWENR	0	3705	0	EMPTY	
+assigned	42	Business Proc.	PRZNR	0	3705	0	EMPTY	
+assigned	43	Change ID	SRV_UPDKZ	0	3705	0	EMPTY	
+assigned	44	Collective No.	SUBMI	14	3705	3	IN_PACKAGE	collective_number
+assigned	45	Commitment Item	FIPOS	0	3705	0	EMPTY	
+assigned	46	Configurable ItemNo.	EXLIN	0	3705	0	EMPTY	
+assigned	47	Contract No.	RECNNR	0	3705	0	EMPTY	
+assigned	48	Control	BSAKZ	0	3705	0	EMPTY	
+assigned	49	CO Area	KOKRS	3705	3705	1	IN_PACKAGE	controlling_area_code
+assigned	50	Corr.Items	SBERI	0	3705	0	EMPTY	
+assigned	51	Corr.Object	TCNO	0	3705	0	EMPTY	
+assigned	52	Counter (APLZL)	APLZL	0	3705	0	EMPTY	
+assigned	53	Counter (APLZL_ORD)	APLZL_ORD	0	3705	0	EMPTY	
+assigned	54	Created on	AEDAT	3495	3705	513	IN_PACKAGE	record_changed_date
+assigned	55	Deletion Ind. (LOEKZ_K)	LOEKZ_K	0	3705	0	EMPTY	
+assigned	56	Distribution	VPROZ	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	57	Document item	KBLPOS	0	3705	0	EMPTY	
+assigned	58	Earmarked Funds	KBLNR	0	3705	0	EMPTY	
+assigned	59	Ext.Hierarchy Cat.	EHTYP	0	3705	0	EMPTY	
+assigned	60	External Sort No.	EXSNR	0	3705	0	EMPTY	
+assigned	61	Functional Area	FKBER	0	3705	0	EMPTY	
+assigned	62	Fund	GEBER	0	3705	0	EMPTY	
+assigned	63	Funds Center	FISTL	0	3705	0	EMPTY	
+assigned	64	Grant	GRANT_NBR	0	3705	0	EMPTY	
+assigned	65	Incomplete	MEMORY	0	3705	0	EMPTY	
+assigned	66	Iss. Stor. Loc.	RESLO	0	3705	0	EMPTY	
+assigned	67	Item (VBELP)	VBELP	0	3705	0	EMPTY	
+assigned	68	Item Category (PSTYP)	PSTYP	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	69	Item Category (EPSTP)	EPSTP	0	3705	0	EMPTY	
+assigned	70	Land	SGRNR	0	3705	0	EMPTY	
+assigned	71	Mgmt Contract	SVWNR	0	3705	0	EMPTY	
+assigned	72	Network	NPLNR	0	3705	0	EMPTY	
+assigned	73	Number	AZPOS	3705	3705	1	IN_PACKAGE	number_of_positions, price_unit_quantity, account_assignment_sequence_number
+assigned	74	Non-deductible	NAVNW	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	75	Notified Qty	LAMNG	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	76	Open Target Qty	OFZMG	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	77	Oper./Act.	VORNR	0	3705	0	EMPTY	
+assigned	78	Agreement	KONNR	0	3705	0	EMPTY	
+assigned	79	Package number	PACKNO	0	3705	0	EMPTY	
+assigned	80	Partner	VPTNR	0	3705	0	EMPTY	
+assigned	81	POH/release docu.	ICON_PO_HIST	0	3705	0	EMPTY	
+assigned	82	Price Unit	PEINH	3705	3705	1	IN_PACKAGE	number_of_positions, price_unit_quantity, account_assignment_sequence_number
+assigned	83	Agreement Item	KTPNR	0	3705	0	EMPTY	
+assigned	84	Profit. segment	PAOBJNR	0	3705	0	EMPTY	
+assigned	85	Doc. Category	BSTYP	3705	3705	1	IN_PACKAGE	purchasing_document_category_code
+assigned	86	Document Type	BSART	3705	3705	2	IN_PACKAGE	purchasing_document_type_code
+assigned	87	Info Record	INFNR	0	3705	0	EMPTY	
+assigned	88	Release Qty	KTMGR	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	89	Quantity in SKU	LAGMG	0	3705	0	EMPTY	
+assigned	90	Quot. Deadline	AGDAT	0	3705	0	EMPTY	
+assigned	91	Real Estate Key	IMKEY	0	3705	0	EMPTY	
+assigned	92	Recovery Indic.	RECID	0	3705	0	EMPTY	
+assigned	93	Reference Date	DABRZ	0	3705	0	EMPTY	
+assigned	94	Release group	FRGGR	0	3705	0	EMPTY	
+assigned	95	Release ind.	FRGKE	0	3705	0	EMPTY	
+assigned	96	Release status	FRGZU	0	3705	0	EMPTY	
+assigned	97	Rel. Strategy	FRGSX	0	3705	0	EMPTY	
+assigned	98	Released value	KTWTR	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	99	Rental Unit	SMENR	0	3705	0	EMPTY	
+assigned	100	Tracking Number	BEDNR	0	3705	0	EMPTY	
+assigned	101	Reqmt Prio.	PRIO_REQ	0	3705	0	EMPTY	
+assigned	102	Reqmnt Segment	SGT_RCAT	0	3705	0	EMPTY	
+assigned	103	Requirement Urgency	PRIO_URG	0	3705	0	EMPTY	
+assigned	104	RFQ status	STATU	0	3705	0	EMPTY	
+assigned	105	Plan no.f.oper. (AUFPL)	AUFPL	0	3705	0	EMPTY	
+assigned	106	Plan no.f.oper. (AUFPL_ORD)	AUFPL_ORD	0	3705	0	EMPTY	
+assigned	107	Schedule Line	VETEN	0	3705	0	EMPTY	
+assigned	108	SD Document	VBELN	0	3705	0	EMPTY	
+assigned	109	Seq.No.Acc.Ass.	ZEKKN	3705	3705	1	IN_PACKAGE	number_of_positions, price_unit_quantity, account_assignment_sequence_number
+assigned	110	Srv. Charge Key	SNKSL	0	3705	0	EMPTY	
+assigned	111	Settlement Unit	SEMPSL	0	3705	0	EMPTY	
+assigned	112	Smart Number	LONGNUM	0	3705	0	EMPTY	
+assigned	113	Stock Segment	SGT_SCAT	0	3705	0	EMPTY	
+assigned	114	SKU	LMEIN	0	3705	0	EMPTY	
+assigned	115	Stor. Location	LGORT	0	3705	0	EMPTY	
+assigned	116	Target Quantity	KTMNG	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	117	Target Value	KTWRT	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	118	Tax code	MWSKZ	1242	3705	9	IN_PACKAGE	tax_code
+assigned	119	Tax Jur.	TXJCD	0	3705	0	EMPTY	
+assigned	120	Unloading Point	ABLAD	0	3705	0	EMPTY	
+assigned	121	Validity Start	KDATB	0	3705	0	EMPTY	
+assigned	122	Validity End	KDATE	0	3705	0	EMPTY	
+assigned	123	EKPO-EBELN	EKPO-EBELN	3705	3705	1233	IN_PACKAGE	purchasing_document_number
+assigned	124	EKPO-EBELP	EKPO-EBELP	3705	3705	89	IN_PACKAGE	purchasing_document_item_number
+assigned	125	EKPO-LOEKZ	EKPO-LOEKZ	267	3705	2	IN_PACKAGE	deletion_indicator
+assigned	126	EKPO-STATU	EKPO-STATU	0	3705	0	EMPTY	
+assigned	127	EKPO-AEDAT	EKPO-AEDAT	3705	3705	616	LOST	
+assigned	128	EKPO-TXZ01	EKPO-TXZ01	3703	3705	2338	LOST	
+assigned	129	EKPO-MATNR	EKPO-MATNR	0	3705	0	EMPTY	
+assigned	130	EKPO-EMATN	EKPO-EMATN	0	3705	0	EMPTY	
+assigned	131	EKPO-BUKRS	EKPO-BUKRS	3705	3705	1	IN_PACKAGE	plant_code
+assigned	132	EKPO-WERKS	EKPO-WERKS	3705	3705	1	IN_PACKAGE	plant_code
+assigned	133	EKPO-LGORT	EKPO-LGORT	0	3705	0	EMPTY	
+assigned	134	EKPO-BEDNR	EKPO-BEDNR	0	3705	0	EMPTY	
+assigned	135	EKPO-MATKL	EKPO-MATKL	3705	3705	34	IN_PACKAGE	material_group_code
+assigned	136	EKPO-INFNR	EKPO-INFNR	0	3705	0	EMPTY	
+assigned	137	EKPO-IDNLF	EKPO-IDNLF	1	3705	1	LOST	
+assigned	138	EKPO-KTMNG	EKPO-KTMNG	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	139	EKPO-MENGE	EKPO-MENGE	3705	3705	269	IN_PACKAGE	order_quantity, account_assignment_quantity
+assigned	140	EKPO-MEINS	EKPO-MEINS	3705	3705	24	IN_PACKAGE	order_unit_of_measure_code, order_price_unit_code
+assigned	141	EKPO-BPRME	EKPO-BPRME	3705	3705	24	IN_PACKAGE	order_unit_of_measure_code, order_price_unit_code
+assigned	142	EKPO-BPUMZ	EKPO-BPUMZ	3705	3705	1	IN_PACKAGE	number_of_positions, price_unit_quantity, account_assignment_sequence_number
+assigned	143	EKPO-BPUMN	EKPO-BPUMN	3705	3705	1	IN_PACKAGE	number_of_positions, price_unit_quantity, account_assignment_sequence_number
+assigned	144	EKPO-UMREZ	EKPO-UMREZ	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	145	EKPO-UMREN	EKPO-UMREN	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	146	EKPO-NETPR	EKPO-NETPR	3705	3705	1670	IN_PACKAGE	net_unit_price
+assigned	147	EKPO-PEINH	EKPO-PEINH	3705	3705	1	IN_PACKAGE	number_of_positions, price_unit_quantity, account_assignment_sequence_number
+assigned	148	EKPO-NETWR	EKPO-NETWR	3705	3705	1999	LOST	
+assigned	149	EKPO-BRTWR	EKPO-BRTWR	3705	3705	1999	LOST	
+assigned	150	EKPO-AGDAT	EKPO-AGDAT	0	3705	0	EMPTY	
+assigned	151	EKPO-WEBAZ	EKPO-WEBAZ	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	152	EKPO-MWSKZ	EKPO-MWSKZ	1242	3705	9	IN_PACKAGE	tax_code
+assigned	153	EKPO-BONUS	EKPO-BONUS	0	3705	0	EMPTY	
+assigned	154	EKPO-INSMK	EKPO-INSMK	0	3705	0	EMPTY	
+assigned	155	EKPO-SPINF	EKPO-SPINF	0	3705	0	EMPTY	
+assigned	156	EKPO-PRSDR	EKPO-PRSDR	3705	3705	1	LOST	
+assigned	157	EKPO-SCHPR	EKPO-SCHPR	0	3705	0	EMPTY	
+assigned	158	EKPO-MAHNZ	EKPO-MAHNZ	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	159	EKPO-MAHN1	EKPO-MAHN1	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	160	EKPO-MAHN2	EKPO-MAHN2	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	161	EKPO-MAHN3	EKPO-MAHN3	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	162	EKPO-UEBTO	EKPO-UEBTO	3705	3705	2	LOST	
+assigned	163	EKPO-UEBTK	EKPO-UEBTK	0	3705	0	EMPTY	
+assigned	164	EKPO-UNTTO	EKPO-UNTTO	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	165	EKPO-BWTAR	EKPO-BWTAR	0	3705	0	EMPTY	
+assigned	166	EKPO-BWTTY	EKPO-BWTTY	0	3705	0	EMPTY	
+assigned	167	EKPO-ABSKZ	EKPO-ABSKZ	0	3705	0	EMPTY	
+assigned	168	EKPO-AGMEM	EKPO-AGMEM	0	3705	0	EMPTY	
+assigned	169	EKPO-ELIKZ	EKPO-ELIKZ	2984	3705	1	LOST	
+assigned	170	EKPO-EREKZ	EKPO-EREKZ	1	3705	1	LOST	
+assigned	171	EKPO-PSTYP	EKPO-PSTYP	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	172	EKPO-KNTTP	EKPO-KNTTP	3705	3705	4	IN_PACKAGE	account_assignment_category_code
+assigned	173	EKPO-KZVBR	EKPO-KZVBR	3705	3705	2	LOST	
+assigned	174	EKPO-VRTKZ	EKPO-VRTKZ	0	3705	0	EMPTY	
+assigned	175	EKPO-TWRKZ	EKPO-TWRKZ	0	3705	0	EMPTY	
+assigned	176	EKPO-WEPOS	EKPO-WEPOS	3705	3705	1	LOST	
+assigned	177	EKPO-WEUNB	EKPO-WEUNB	0	3705	0	EMPTY	
+assigned	178	EKPO-REPOS	EKPO-REPOS	3705	3705	1	LOST	
+assigned	179	EKPO-WEBRE	EKPO-WEBRE	3705	3705	1	LOST	
+assigned	180	EKPO-KZABS	EKPO-KZABS	0	3705	0	EMPTY	
+assigned	181	EKPO-LABNR	EKPO-LABNR	0	3705	0	EMPTY	
+assigned	182	EKPO-KONNR	EKPO-KONNR	0	3705	0	EMPTY	
+assigned	183	EKPO-KTPNR	EKPO-KTPNR	0	3705	0	EMPTY	
+assigned	184	EKPO-ABDAT	EKPO-ABDAT	0	3705	0	EMPTY	
+assigned	185	EKPO-ABFTZ	EKPO-ABFTZ	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	186	EKPO-ETFZ1	EKPO-ETFZ1	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	187	EKPO-ETFZ2	EKPO-ETFZ2	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	188	EKPO-KZSTU	EKPO-KZSTU	0	3705	0	EMPTY	
+assigned	189	EKPO-NOTKZ	EKPO-NOTKZ	0	3705	0	EMPTY	
+assigned	190	EKPO-LMEIN	EKPO-LMEIN	0	3705	0	EMPTY	
+assigned	191	EKPO-EVERS	EKPO-EVERS	0	3705	0	EMPTY	
+assigned	192	EKPO-ZWERT	EKPO-ZWERT	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	193	EKPO-NAVNW	EKPO-NAVNW	3705	3705	125	LOST	
+assigned	194	EKPO-ABMNG	EKPO-ABMNG	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	195	EKPO-PRDAT	EKPO-PRDAT	3705	3705	581	LOST	
+assigned	196	EKPO-BSTYP	EKPO-BSTYP	3705	3705	1	IN_PACKAGE	purchasing_document_category_code
+assigned	197	EKPO-EFFWR	EKPO-EFFWR	3705	3705	2003	LOST	
+assigned	198	EKPO-XOBLR	EKPO-XOBLR	3415	3705	1	LOST	
+assigned	199	EKPO-KUNNR	EKPO-KUNNR	0	3705	0	EMPTY	
+assigned	200	EKPO-ADRNR	EKPO-ADRNR	2513	3705	760	LOST	
+assigned	201	EKPO-EKKOL	EKPO-EKKOL	0	3705	0	EMPTY	
+assigned	202	EKPO-SKTOF	EKPO-SKTOF	0	3705	0	EMPTY	
+assigned	203	EKPO-STAFO	EKPO-STAFO	3705	3705	1	LOST	
+assigned	204	EKPO-PLIFZ	EKPO-PLIFZ	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	205	EKPO-NTGEW	EKPO-NTGEW	0	3705	0	EMPTY	
+assigned	206	EKPO-GEWEI	EKPO-GEWEI	0	3705	0	EMPTY	
+assigned	207	EKPO-TXJCD	EKPO-TXJCD	0	3705	0	EMPTY	
+assigned	208	EKPO-ETDRK	EKPO-ETDRK	0	3705	0	EMPTY	
+assigned	209	EKPO-SOBKZ	EKPO-SOBKZ	0	3705	0	EMPTY	
+assigned	210	EKPO-ARSNR	EKPO-ARSNR	0	3705	0	EMPTY	
+assigned	211	EKPO-ARSPS	EKPO-ARSPS	0	3705	0	EMPTY	
+assigned	212	EKPO-INSNC	EKPO-INSNC	0	3705	0	EMPTY	
+assigned	213	EKPO-SSQSS	EKPO-SSQSS	0	3705	0	EMPTY	
+assigned	214	EKPO-ZGTYP	EKPO-ZGTYP	0	3705	0	EMPTY	
+assigned	215	EKPO-EAN11	EKPO-EAN11	0	3705	0	EMPTY	
+assigned	216	EKPO-BSTAE	EKPO-BSTAE	0	3705	0	EMPTY	
+assigned	217	EKPO-REVLV	EKPO-REVLV	0	3705	0	EMPTY	
+assigned	218	EKPO-GEBER	EKPO-GEBER	0	3705	0	EMPTY	
+assigned	219	EKPO-FISTL	EKPO-FISTL	0	3705	0	EMPTY	
+assigned	220	EKPO-FIPOS	EKPO-FIPOS	0	3705	0	EMPTY	
+assigned	221	EKPO-KO_GSBER	EKPO-KO_GSBER	0	3705	0	EMPTY	
+assigned	222	EKPO-KO_PARGB	EKPO-KO_PARGB	0	3705	0	EMPTY	
+assigned	223	EKPO-KO_PRCTR	EKPO-KO_PRCTR	0	3705	0	EMPTY	
+assigned	224	EKPO-KO_PPRCTR	EKPO-KO_PPRCTR	0	3705	0	EMPTY	
+assigned	225	EKPO-MEPRF	EKPO-MEPRF	3705	3705	2	LOST	
+assigned	226	EKPO-BRGEW	EKPO-BRGEW	0	3705	0	EMPTY	
+assigned	227	EKPO-VOLUM	EKPO-VOLUM	0	3705	0	EMPTY	
+assigned	228	EKPO-VOLEH	EKPO-VOLEH	0	3705	0	EMPTY	
+assigned	229	EKPO-INCO1	EKPO-INCO1	0	3705	0	EMPTY	
+assigned	230	EKPO-INCO2	EKPO-INCO2	0	3705	0	EMPTY	
+assigned	231	EKPO-VORAB	EKPO-VORAB	0	3705	0	EMPTY	
+assigned	232	EKPO-KOLIF	EKPO-KOLIF	0	3705	0	EMPTY	
+assigned	233	EKPO-LTSNR	EKPO-LTSNR	0	3705	0	EMPTY	
+assigned	234	EKPO-PACKNO	EKPO-PACKNO	0	3705	0	EMPTY	
+assigned	235	EKPO-FPLNR	EKPO-FPLNR	0	3705	0	EMPTY	
+assigned	236	EKPO-GNETWR	EKPO-GNETWR	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	237	EKPO-STAPO	EKPO-STAPO	180	3705	1	LOST	
+assigned	238	EKPO-UEBPO	EKPO-UEBPO	0	3705	0	EMPTY	
+assigned	239	EKPO-LEWED	EKPO-LEWED	0	3705	0	EMPTY	
+assigned	240	EKPO-EMLIF	EKPO-EMLIF	0	3705	0	EMPTY	
+assigned	241	EKPO-LBLKZ	EKPO-LBLKZ	0	3705	0	EMPTY	
+assigned	242	EKPO-SATNR	EKPO-SATNR	0	3705	0	EMPTY	
+assigned	243	EKPO-ATTYP	EKPO-ATTYP	0	3705	0	EMPTY	
+assigned	244	EKPO-VSART	EKPO-VSART	0	3705	0	EMPTY	
+assigned	245	EKPO-HANDOVERLOC	EKPO-HANDOVERLOC	0	3705	0	EMPTY	
+assigned	246	EKPO-KANBA	EKPO-KANBA	0	3705	0	EMPTY	
+assigned	247	EKPO-ADRN2	EKPO-ADRN2	0	3705	0	EMPTY	
+assigned	248	EKPO-CUOBJ	EKPO-CUOBJ	0	3705	0	EMPTY	
+assigned	249	EKPO-XERSY	EKPO-XERSY	0	3705	0	EMPTY	
+assigned	250	EKPO-EILDT	EKPO-EILDT	0	3705	0	EMPTY	
+assigned	251	EKPO-DRDAT	EKPO-DRDAT	0	3705	0	EMPTY	
+assigned	252	EKPO-DRUHR	EKPO-DRUHR	3705	3705	1	LOST	
+assigned	253	EKPO-DRUNR	EKPO-DRUNR	3705	3705	1	IN_PACKAGE	number_of_positions, price_unit_quantity, account_assignment_sequence_number
+assigned	254	EKPO-AKTNR	EKPO-AKTNR	0	3705	0	EMPTY	
+assigned	255	EKPO-ABELN	EKPO-ABELN	0	3705	0	EMPTY	
+assigned	256	EKPO-ABELP	EKPO-ABELP	0	3705	0	EMPTY	
+assigned	257	EKPO-ANZPU	EKPO-ANZPU	0	3705	0	EMPTY	
+assigned	258	EKPO-PUNEI	EKPO-PUNEI	0	3705	0	EMPTY	
+assigned	259	EKPO-SAISO	EKPO-SAISO	0	3705	0	EMPTY	
+assigned	260	EKPO-SAISJ	EKPO-SAISJ	0	3705	0	EMPTY	
+assigned	261	EKPO-EBON2	EKPO-EBON2	0	3705	0	EMPTY	
+assigned	262	EKPO-EBON3	EKPO-EBON3	0	3705	0	EMPTY	
+assigned	263	EKPO-EBONF	EKPO-EBONF	3705	3705	1	LOST	
+assigned	264	EKPO-MLMAA	EKPO-MLMAA	0	3705	0	EMPTY	
+assigned	265	EKPO-MHDRZ	EKPO-MHDRZ	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	266	EKPO-ANFNR	EKPO-ANFNR	0	3705	0	EMPTY	
+assigned	267	EKPO-ANFPS	EKPO-ANFPS	0	3705	0	EMPTY	
+assigned	268	EKPO-KZKFG	EKPO-KZKFG	0	3705	0	EMPTY	
+assigned	269	EKPO-USEQU	EKPO-USEQU	0	3705	0	EMPTY	
+assigned	270	EKPO-UMSOK	EKPO-UMSOK	0	3705	0	EMPTY	
+assigned	271	EKPO-BANFN	EKPO-BANFN	0	3705	0	EMPTY	
+assigned	272	EKPO-BNFPO	EKPO-BNFPO	0	3705	0	EMPTY	
+assigned	273	EKPO-MTART	EKPO-MTART	0	3705	0	EMPTY	
+assigned	274	EKPO-UPTYP	EKPO-UPTYP	0	3705	0	EMPTY	
+assigned	275	EKPO-UPVOR	EKPO-UPVOR	0	3705	0	EMPTY	
+assigned	276	EKPO-KZWI1	EKPO-KZWI1	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	277	EKPO-KZWI2	EKPO-KZWI2	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	278	EKPO-KZWI3	EKPO-KZWI3	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	279	EKPO-KZWI4	EKPO-KZWI4	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	280	EKPO-KZWI5	EKPO-KZWI5	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	281	EKPO-KZWI6	EKPO-KZWI6	3705	3705	1640	LOST	
+assigned	282	EKPO-SIKGR	EKPO-SIKGR	0	3705	0	EMPTY	
+assigned	283	EKPO-MFZHI	EKPO-MFZHI	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	284	EKPO-FFZHI	EKPO-FFZHI	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	285	EKPO-RETPO	EKPO-RETPO	0	3705	0	EMPTY	
+assigned	286	EKPO-AUREL	EKPO-AUREL	0	3705	0	EMPTY	
+assigned	287	EKPO-BSGRU	EKPO-BSGRU	0	3705	0	EMPTY	
+assigned	288	EKPO-LFRET	EKPO-LFRET	0	3705	0	EMPTY	
+assigned	289	EKPO-MFRGR	EKPO-MFRGR	0	3705	0	EMPTY	
+assigned	290	EKPO-NRFHG	EKPO-NRFHG	0	3705	0	EMPTY	
+assigned	291	EKPO-J_1BNBM	EKPO-J_1BNBM	3384	3705	1	LOST	
+assigned	292	EKPO-J_1BMATUSE	EKPO-J_1BMATUSE	2267	3705	1	LOST	
+assigned	293	EKPO-J_1BMATORG	EKPO-J_1BMATORG	2267	3705	1	LOST	
+assigned	294	EKPO-J_1BOWNPRO	EKPO-J_1BOWNPRO	0	3705	0	EMPTY	
+assigned	295	EKPO-J_1BINDUST	EKPO-J_1BINDUST	2267	3705	1	LOST	
+assigned	296	EKPO-ABUEB	EKPO-ABUEB	0	3705	0	EMPTY	
+assigned	297	EKPO-NLABD	EKPO-NLABD	0	3705	0	EMPTY	
+assigned	298	EKPO-NFABD	EKPO-NFABD	0	3705	0	EMPTY	
+assigned	299	EKPO-KZBWS	EKPO-KZBWS	0	3705	0	EMPTY	
+assigned	300	EKPO-BONBA	EKPO-BONBA	3705	3705	1958	LOST	
+assigned	301	EKPO-FABKZ	EKPO-FABKZ	0	3705	0	EMPTY	
+assigned	302	EKPO-J_1AINDXP	EKPO-J_1AINDXP	0	3705	0	EMPTY	
+assigned	303	EKPO-J_1AIDATEP	EKPO-J_1AIDATEP	0	3705	0	EMPTY	
+assigned	304	EKPO-MPROF	EKPO-MPROF	0	3705	0	EMPTY	
+assigned	305	EKPO-EGLKZ	EKPO-EGLKZ	0	3705	0	EMPTY	
+assigned	306	EKPO-KZTLF	EKPO-KZTLF	0	3705	0	EMPTY	
+assigned	307	EKPO-KZFME	EKPO-KZFME	0	3705	0	EMPTY	
+assigned	308	EKPO-RDPRF	EKPO-RDPRF	0	3705	0	EMPTY	
+assigned	309	EKPO-TECHS	EKPO-TECHS	0	3705	0	EMPTY	
+assigned	310	EKPO-CHG_SRV	EKPO-CHG_SRV	0	3705	0	EMPTY	
+assigned	311	EKPO-CHG_FPLNR	EKPO-CHG_FPLNR	0	3705	0	EMPTY	
+assigned	312	EKPO-MFRPN	EKPO-MFRPN	0	3705	0	EMPTY	
+assigned	313	EKPO-MFRNR	EKPO-MFRNR	0	3705	0	EMPTY	
+assigned	314	EKPO-EMNFR	EKPO-EMNFR	0	3705	0	EMPTY	
+assigned	315	EKPO-NOVET	EKPO-NOVET	0	3705	0	EMPTY	
+assigned	316	EKPO-AFNAM	EKPO-AFNAM	3704	3705	1233	LOST	
+assigned	317	EKPO-TZONRC	EKPO-TZONRC	3705	3705	2	LOST	
+assigned	318	EKPO-IPRKZ	EKPO-IPRKZ	3705	3705	1	LOST	
+assigned	319	EKPO-LEBRE	EKPO-LEBRE	0	3705	0	EMPTY	
+assigned	320	EKPO-BERID	EKPO-BERID	0	3705	0	EMPTY	
+assigned	321	EKPO-XCONDITIONS	EKPO-XCONDITIONS	0	3705	0	EMPTY	
+assigned	322	EKPO-APOMS	EKPO-APOMS	0	3705	0	EMPTY	
+assigned	323	EKPO-CCOMP	EKPO-CCOMP	4	3705	1	LOST	
+assigned	324	EKPO-GRANT_NBR	EKPO-GRANT_NBR	0	3705	0	EMPTY	
+assigned	325	EKPO-FKBER	EKPO-FKBER	0	3705	0	EMPTY	
+assigned	326	EKPO-STATUS	EKPO-STATUS	0	3705	0	EMPTY	
+assigned	327	EKPO-RESLO	EKPO-RESLO	0	3705	0	EMPTY	
+assigned	328	EKPO-KBLNR	EKPO-KBLNR	0	3705	0	EMPTY	
+assigned	329	EKPO-KBLPOS	EKPO-KBLPOS	0	3705	0	EMPTY	
+assigned	330	EKPO-WEORA	EKPO-WEORA	0	3705	0	EMPTY	
+assigned	331	EKPO-SRV_BAS_COM	EKPO-SRV_BAS_COM	0	3705	0	EMPTY	
+assigned	332	EKPO-PRIO_URG	EKPO-PRIO_URG	0	3705	0	EMPTY	
+assigned	333	EKPO-PRIO_REQ	EKPO-PRIO_REQ	0	3705	0	EMPTY	
+assigned	334	EKPO-EMPST	EKPO-EMPST	0	3705	0	EMPTY	
+assigned	335	EKPO-DIFF_INVOICE	EKPO-DIFF_INVOICE	0	3705	0	EMPTY	
+assigned	336	EKPO-TRMRISK_RELEVANT	EKPO-TRMRISK_RELEVANT	0	3705	0	EMPTY	
+assigned	337	EKPO-SPE_ABGRU	EKPO-SPE_ABGRU	0	3705	0	EMPTY	
+assigned	338	EKPO-SPE_CRM_SO	EKPO-SPE_CRM_SO	0	3705	0	EMPTY	
+assigned	339	EKPO-SPE_CRM_SO_ITEM	EKPO-SPE_CRM_SO_ITEM	0	3705	0	EMPTY	
+assigned	340	EKPO-SPE_CRM_REF_SO	EKPO-SPE_CRM_REF_SO	0	3705	0	EMPTY	
+assigned	341	EKPO-SPE_CRM_REF_ITEM	EKPO-SPE_CRM_REF_ITEM	0	3705	0	EMPTY	
+assigned	342	EKPO-SPE_CRM_FKREL	EKPO-SPE_CRM_FKREL	0	3705	0	EMPTY	
+assigned	343	EKPO-SPE_CHNG_SYS	EKPO-SPE_CHNG_SYS	0	3705	0	EMPTY	
+assigned	344	EKPO-SPE_INSMK_SRC	EKPO-SPE_INSMK_SRC	0	3705	0	EMPTY	
+assigned	345	EKPO-SPE_CQ_CTRLTYPE	EKPO-SPE_CQ_CTRLTYPE	0	3705	0	EMPTY	
+assigned	346	EKPO-SPE_CQ_NOCQ	EKPO-SPE_CQ_NOCQ	0	3705	0	EMPTY	
+assigned	347	EKPO-REASON_CODE	EKPO-REASON_CODE	0	3705	0	EMPTY	
+assigned	348	EKPO-CQU_SAR	EKPO-CQU_SAR	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	349	EKPO-ANZSN	EKPO-ANZSN	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	350	EKPO-SPE_EWM_DTC	EKPO-SPE_EWM_DTC	0	3705	0	EMPTY	
+assigned	351	EKPO-EXLIN	EKPO-EXLIN	0	3705	0	EMPTY	
+assigned	352	EKPO-EXSNR	EKPO-EXSNR	0	3705	0	EMPTY	
+assigned	353	EKPO-EHTYP	EKPO-EHTYP	0	3705	0	EMPTY	
+assigned	354	EKPO-RETPC	EKPO-RETPC	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	355	EKPO-DPTYP	EKPO-DPTYP	0	3705	0	EMPTY	
+assigned	356	EKPO-DPPCT	EKPO-DPPCT	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	357	EKPO-DPAMT	EKPO-DPAMT	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	358	EKPO-DPDAT	EKPO-DPDAT	0	3705	0	EMPTY	
+assigned	359	EKPO-FLS_RSTO	EKPO-FLS_RSTO	0	3705	0	EMPTY	
+assigned	360	EKPO-EXT_RFX_NUMBER	EKPO-EXT_RFX_NUMBER	0	3705	0	EMPTY	
+assigned	361	EKPO-EXT_RFX_ITEM	EKPO-EXT_RFX_ITEM	0	3705	0	EMPTY	
+assigned	362	EKPO-EXT_RFX_SYSTEM	EKPO-EXT_RFX_SYSTEM	0	3705	0	EMPTY	
+assigned	363	EKPO-SRM_CONTRACT_ID	EKPO-SRM_CONTRACT_ID	0	3705	0	EMPTY	
+assigned	364	EKPO-SRM_CONTRACT_ITM	EKPO-SRM_CONTRACT_ITM	0	3705	0	EMPTY	
+assigned	365	EKPO-BLK_REASON_ID	EKPO-BLK_REASON_ID	0	3705	0	EMPTY	
+assigned	366	EKPO-BLK_REASON_TXT	EKPO-BLK_REASON_TXT	0	3705	0	EMPTY	
+assigned	367	EKPO-ITCONS	EKPO-ITCONS	0	3705	0	EMPTY	
+assigned	368	EKPO-FIXMG	EKPO-FIXMG	0	3705	0	EMPTY	
+assigned	369	EKPO-WABWE	EKPO-WABWE	0	3705	0	EMPTY	
+assigned	370	EKPO-CMPL_DLV_ITM	EKPO-CMPL_DLV_ITM	0	3705	0	EMPTY	
+assigned	371	EKPO-INCO2_L	EKPO-INCO2_L	0	3705	0	EMPTY	
+assigned	372	EKPO-INCO3_L	EKPO-INCO3_L	0	3705	0	EMPTY	
+assigned	373	EKPO-TC_AUT_DET	EKPO-TC_AUT_DET	0	3705	0	EMPTY	
+assigned	374	EKPO-MANUAL_TC_REASON	EKPO-MANUAL_TC_REASON	0	3705	0	EMPTY	
+assigned	375	EKPO-FISCAL_INCENTIVE	EKPO-FISCAL_INCENTIVE	0	3705	0	EMPTY	
+assigned	376	EKPO-TAX_SUBJECT_ST	EKPO-TAX_SUBJECT_ST	0	3705	0	EMPTY	
+assigned	377	EKPO-FISCAL_INCENTIVE_ID	EKPO-FISCAL_INCENTIVE_ID	0	3705	0	EMPTY	
+assigned	378	EKPO-SF_TXJCD	EKPO-SF_TXJCD	0	3705	0	EMPTY	
+assigned	379	EKPO-/BEV1/NEGEN_ITEM	EKPO-/BEV1/NEGEN_ITEM	0	3705	0	EMPTY	
+assigned	380	EKPO-/BEV1/NEDEPFREE	EKPO-/BEV1/NEDEPFREE	0	3705	0	EMPTY	
+assigned	381	EKPO-/BEV1/NESTRUCCAT	EKPO-/BEV1/NESTRUCCAT	0	3705	0	EMPTY	
+assigned	382	EKPO-ADVCODE	EKPO-ADVCODE	0	3705	0	EMPTY	
+assigned	383	EKPO-BUDGET_PD	EKPO-BUDGET_PD	0	3705	0	EMPTY	
+assigned	384	EKPO-EXCPE	EKPO-EXCPE	0	3705	0	EMPTY	
+assigned	385	EKPO-FMFGUS_KEY	EKPO-FMFGUS_KEY	0	3705	0	EMPTY	
+assigned	386	EKPO-IUID_RELEVANT	EKPO-IUID_RELEVANT	0	3705	0	EMPTY	
+assigned	387	EKPO-MRPIND	EKPO-MRPIND	0	3705	0	EMPTY	
+assigned	388	EKPO-SGT_SCAT	EKPO-SGT_SCAT	0	3705	0	EMPTY	
+assigned	389	EKPO-SGT_RCAT	EKPO-SGT_RCAT	0	3705	0	EMPTY	
+assigned	390	EKPO-ZZESTADO	EKPO-ZZESTADO	0	3705	0	EMPTY	
+assigned	391	EKPO-ZZVERSION	EKPO-ZZVERSION	0	3705	0	EMPTY	
+assigned	392	EKPO-ZZMANUAL	EKPO-ZZMANUAL	0	3705	0	EMPTY	
+assigned	393	EKPO-ZZPROYECTO	EKPO-ZZPROYECTO	0	3705	0	EMPTY	
+assigned	394	EKPO-ZZIND_PLANO1	EKPO-ZZIND_PLANO1	0	3705	0	EMPTY	
+assigned	395	EKPO-ZZPLANO1	EKPO-ZZPLANO1	0	3705	0	EMPTY	
+assigned	396	EKPO-ZZVERPLANO1	EKPO-ZZVERPLANO1	0	3705	0	EMPTY	
+assigned	397	EKPO-ZZIND_PLANO2	EKPO-ZZIND_PLANO2	0	3705	0	EMPTY	
+assigned	398	EKPO-ZZPLANO2	EKPO-ZZPLANO2	0	3705	0	EMPTY	
+assigned	399	EKPO-ZZVERPLANO2	EKPO-ZZVERPLANO2	0	3705	0	EMPTY	
+assigned	400	EKPO-ZZIND_ESPEC1	EKPO-ZZIND_ESPEC1	0	3705	0	EMPTY	
+assigned	401	EKPO-ZZESPECIFICA1	EKPO-ZZESPECIFICA1	0	3705	0	EMPTY	
+assigned	402	EKPO-ZZVERSESP1	EKPO-ZZVERSESP1	0	3705	0	EMPTY	
+assigned	403	EKPO-ZZIND_ESPEC2	EKPO-ZZIND_ESPEC2	0	3705	0	EMPTY	
+assigned	404	EKPO-ZZESPECIFICA2	EKPO-ZZESPECIFICA2	0	3705	0	EMPTY	
+assigned	405	EKPO-ZZVERSESP2	EKPO-ZZVERSESP2	0	3705	0	EMPTY	
+assigned	406	EKPO-ZZIND_ESPEC3	EKPO-ZZIND_ESPEC3	0	3705	0	EMPTY	
+assigned	407	EKPO-ZZESPECIFICA3	EKPO-ZZESPECIFICA3	0	3705	0	EMPTY	
+assigned	408	EKPO-ZZVERSESP3	EKPO-ZZVERSESP3	0	3705	0	EMPTY	
+assigned	409	EKPO-ZZIND_ESPEC4	EKPO-ZZIND_ESPEC4	0	3705	0	EMPTY	
+assigned	410	EKPO-ZZESPECIFICA4	EKPO-ZZESPECIFICA4	0	3705	0	EMPTY	
+assigned	411	EKPO-ZZVERSESP4	EKPO-ZZVERSESP4	0	3705	0	EMPTY	
+assigned	412	EKPO-ZZIND_ESPEC5	EKPO-ZZIND_ESPEC5	0	3705	0	EMPTY	
+assigned	413	EKPO-ZZESPECIFICA5	EKPO-ZZESPECIFICA5	0	3705	0	EMPTY	
+assigned	414	EKPO-ZZVERSESP5	EKPO-ZZVERSESP5	0	3705	0	EMPTY	
+assigned	415	EKPO-ZZIND_ESPEC6	EKPO-ZZIND_ESPEC6	0	3705	0	EMPTY	
+assigned	416	EKPO-ZZESPECIFICA6	EKPO-ZZESPECIFICA6	0	3705	0	EMPTY	
+assigned	417	EKPO-ZZVERSESP6	EKPO-ZZVERSESP6	0	3705	0	EMPTY	
+assigned	418	EKPO-ZZIND_ESPEC7	EKPO-ZZIND_ESPEC7	0	3705	0	EMPTY	
+assigned	419	EKPO-ZZESPECIFICA7	EKPO-ZZESPECIFICA7	0	3705	0	EMPTY	
+assigned	420	EKPO-ZZVERSESP7	EKPO-ZZVERSESP7	0	3705	0	EMPTY	
+assigned	421	EKPO-ZZIND_ESPEC8	EKPO-ZZIND_ESPEC8	0	3705	0	EMPTY	
+assigned	422	EKPO-ZZESPECIFICA8	EKPO-ZZESPECIFICA8	0	3705	0	EMPTY	
+assigned	423	EKPO-ZZVERSESP8	EKPO-ZZVERSESP8	0	3705	0	EMPTY	
+assigned	424	EKPO-ZZIND_ESPEC9	EKPO-ZZIND_ESPEC9	0	3705	0	EMPTY	
+assigned	425	EKPO-ZZESPECIFICA9	EKPO-ZZESPECIFICA9	0	3705	0	EMPTY	
+assigned	426	EKPO-ZZVERSESP9	EKPO-ZZVERSESP9	0	3705	0	EMPTY	
+assigned	427	EKPO-ZZIND_ESPEC10	EKPO-ZZIND_ESPEC10	0	3705	0	EMPTY	
+assigned	428	EKPO-ZZESPECIFICA10	EKPO-ZZESPECIFICA10	0	3705	0	EMPTY	
+assigned	429	EKPO-ZZVERSESP10	EKPO-ZZVERSESP10	0	3705	0	EMPTY	
+assigned	430	EKPO-ZZFECHA	EKPO-ZZFECHA	0	3705	0	EMPTY	
+assigned	431	EKPO-ZZHORA	EKPO-ZZHORA	0	3705	0	EMPTY	
+assigned	432	EKPO-ZZUSUARIO	EKPO-ZZUSUARIO	0	3705	0	EMPTY	
+assigned	433	EKPO-ESTADO	EKPO-ESTADO	0	3705	0	EMPTY	
+assigned	434	EKPO-VERSION	EKPO-VERSION	0	3705	0	EMPTY	
+assigned	435	EKPO-MANUAL	EKPO-MANUAL	0	3705	0	EMPTY	
+assigned	436	EKPO-PROYECTO	EKPO-PROYECTO	0	3705	0	EMPTY	
+assigned	437	EKPO-IND_PLANO1	EKPO-IND_PLANO1	0	3705	0	EMPTY	
+assigned	438	EKPO-PLANO1	EKPO-PLANO1	0	3705	0	EMPTY	
+assigned	439	EKPO-VERPLANO1	EKPO-VERPLANO1	0	3705	0	EMPTY	
+assigned	440	EKPO-IND_PLANO2	EKPO-IND_PLANO2	0	3705	0	EMPTY	
+assigned	441	EKPO-PLANO2	EKPO-PLANO2	0	3705	0	EMPTY	
+assigned	442	EKPO-VERPLANO2	EKPO-VERPLANO2	0	3705	0	EMPTY	
+assigned	443	EKPO-IND_ESPECIFICA1	EKPO-IND_ESPECIFICA1	0	3705	0	EMPTY	
+assigned	444	EKPO-ESPECIFICA1	EKPO-ESPECIFICA1	0	3705	0	EMPTY	
+assigned	445	EKPO-VERSESP1	EKPO-VERSESP1	0	3705	0	EMPTY	
+assigned	446	EKPO-IND_ESPECIFICA2	EKPO-IND_ESPECIFICA2	0	3705	0	EMPTY	
+assigned	447	EKPO-ESPECIFICA2	EKPO-ESPECIFICA2	0	3705	0	EMPTY	
+assigned	448	EKPO-VERSESP2	EKPO-VERSESP2	0	3705	0	EMPTY	
+assigned	449	EKPO-IND_ESPECIFICA3	EKPO-IND_ESPECIFICA3	0	3705	0	EMPTY	
+assigned	450	EKPO-ESPECIFICA3	EKPO-ESPECIFICA3	0	3705	0	EMPTY	
+assigned	451	EKPO-VERSESP3	EKPO-VERSESP3	0	3705	0	EMPTY	
+assigned	452	EKPO-IND_ESPECIFICA4	EKPO-IND_ESPECIFICA4	0	3705	0	EMPTY	
+assigned	453	EKPO-ESPECIFICA4	EKPO-ESPECIFICA4	0	3705	0	EMPTY	
+assigned	454	EKPO-VERSESP4	EKPO-VERSESP4	0	3705	0	EMPTY	
+assigned	455	EKPO-IND_ESPECIFICA5	EKPO-IND_ESPECIFICA5	0	3705	0	EMPTY	
+assigned	456	EKPO-ESPECIFICA5	EKPO-ESPECIFICA5	0	3705	0	EMPTY	
+assigned	457	EKPO-VERSESP5	EKPO-VERSESP5	0	3705	0	EMPTY	
+assigned	458	EKPO-IND_ESPECIFICA6	EKPO-IND_ESPECIFICA6	0	3705	0	EMPTY	
+assigned	459	EKPO-ESPECIFICA6	EKPO-ESPECIFICA6	0	3705	0	EMPTY	
+assigned	460	EKPO-VERSESP6	EKPO-VERSESP6	0	3705	0	EMPTY	
+assigned	461	EKPO-IND_ESPECIFICA7	EKPO-IND_ESPECIFICA7	0	3705	0	EMPTY	
+assigned	462	EKPO-ESPECIFICA7	EKPO-ESPECIFICA7	0	3705	0	EMPTY	
+assigned	463	EKPO-VERSESP7	EKPO-VERSESP7	0	3705	0	EMPTY	
+assigned	464	EKPO-IND_ESPECIFICA8	EKPO-IND_ESPECIFICA8	0	3705	0	EMPTY	
+assigned	465	EKPO-ESPECIFICA8	EKPO-ESPECIFICA8	0	3705	0	EMPTY	
+assigned	466	EKPO-VERSESP8	EKPO-VERSESP8	0	3705	0	EMPTY	
+assigned	467	EKPO-IND_ESPECIFICA9	EKPO-IND_ESPECIFICA9	0	3705	0	EMPTY	
+assigned	468	EKPO-ESPECIFICA9	EKPO-ESPECIFICA9	0	3705	0	EMPTY	
+assigned	469	EKPO-VERSESP9	EKPO-VERSESP9	0	3705	0	EMPTY	
+assigned	470	EKPO-IND_ESPECIFICA10	EKPO-IND_ESPECIFICA10	0	3705	0	EMPTY	
+assigned	471	EKPO-ESPECIFICA10	EKPO-ESPECIFICA10	0	3705	0	EMPTY	
+assigned	472	EKPO-VERSESP10	EKPO-VERSESP10	0	3705	0	EMPTY	
+assigned	473	EKPO-FECHA	EKPO-FECHA	0	3705	0	EMPTY	
+assigned	474	EKPO-HORA	EKPO-HORA	0	3705	0	EMPTY	
+assigned	475	EKPO-USUARIO	EKPO-USUARIO	0	3705	0	EMPTY	
+assigned	476	EKPO-ZZPARQUE	EKPO-ZZPARQUE	0	3705	0	EMPTY	
+assigned	477	EKPO-ZZLGPLA	EKPO-ZZLGPLA	0	3705	0	EMPTY	
+assigned	478	EKPO-ZZAUFNR	EKPO-ZZAUFNR	0	3705	0	EMPTY	
+assigned	479	EKPO-ZZMOT_PET	EKPO-ZZMOT_PET	0	3705	0	EMPTY	
+assigned	480	EKPO-ZZQMNUM	EKPO-ZZQMNUM	0	3705	0	EMPTY	
+assigned	481	EKPO-ZZSDABW	EKPO-ZZSDABW	0	3705	0	EMPTY	
+assigned	482	EKPO-ZZKLASSE_D	EKPO-ZZKLASSE_D	0	3705	0	EMPTY	
+assigned	483	EKPO-ZZTIPO_MAQUINA	EKPO-ZZTIPO_MAQUINA	0	3705	0	EMPTY	
+assigned	484	EKPO-ZZALTURA_MAT	EKPO-ZZALTURA_MAT	0	3705	0	EMPTY	
+assigned	485	EKPO-ZZPOS_TRAMO	EKPO-ZZPOS_TRAMO	0	3705	0	EMPTY	
+assigned	486	EKPO-ZZORIGEN	EKPO-ZZORIGEN	0	3705	0	EMPTY	
+assigned	487	EKPO-ZZDESTINO	EKPO-ZZDESTINO	0	3705	0	EMPTY	
+assigned	488	EKPO-ZZEMISION	EKPO-ZZEMISION	0	3705	0	EMPTY	
+assigned	489	EKPO-ZZESTADO_EMISION	EKPO-ZZESTADO_EMISION	0	3705	0	EMPTY	
+assigned	490	EKPO-ZZVERS_MAT_EMI	EKPO-ZZVERS_MAT_EMI	0	3705	0	EMPTY	
+assigned	491	EKPO-ZZEMI_MANUAL	EKPO-ZZEMI_MANUAL	0	3705	0	EMPTY	
+assigned	492	EKPO-ZZFECHA_MOD_EMI	EKPO-ZZFECHA_MOD_EMI	0	3705	0	EMPTY	
+assigned	493	EKPO-ZZHORA_MOD_EMI	EKPO-ZZHORA_MOD_EMI	0	3705	0	EMPTY	
+assigned	494	EKPO-ZZUSUARIO_EMI	EKPO-ZZUSUARIO_EMI	0	3705	0	EMPTY	
+assigned	495	EKPO-ZZFEC_INI_POS	EKPO-ZZFEC_INI_POS	0	3705	0	EMPTY	
+assigned	496	EKPO-ZZFEC_FIN_POS	EKPO-ZZFEC_FIN_POS	0	3705	0	EMPTY	
+assigned	497	EKPO-ZZBANFN	EKPO-ZZBANFN	0	3705	0	EMPTY	
+assigned	498	EKPO-ZZBNFPO	EKPO-ZZBNFPO	0	3705	0	EMPTY	
+assigned	499	EKPO-ZZUNIDAD_DIST	EKPO-ZZUNIDAD_DIST	0	3705	0	EMPTY	
+assigned	500	EKPO-ZZNOACT_PRECIO	EKPO-ZZNOACT_PRECIO	0	3705	0	EMPTY	
+assigned	501	EKPO-ZZNORMT	EKPO-ZZNORMT	352	3705	41	LOST	
+assigned	502	EKPO-ZZMAIL	EKPO-ZZMAIL	3366	3705	25	LOST	
+assigned	503	EKPO-ZZOBSERV_EMISION	EKPO-ZZOBSERV_EMISION	0	3705	0	EMPTY	
+assigned	504	EKPO-ZZFL_NO_LOTE	EKPO-ZZFL_NO_LOTE	0	3705	0	EMPTY	
+assigned	505	EKPO-REFSITE	EKPO-REFSITE	0	3705	0	EMPTY	
+assigned	506	EKPO-/SAPMP/GPOSE	EKPO-/SAPMP/GPOSE	0	3705	0	EMPTY	
+assigned	507	EKPO-ANGPN	EKPO-ANGPN	0	3705	0	EMPTY	
+assigned	508	EKPO-ADMOI	EKPO-ADMOI	0	3705	0	EMPTY	
+assigned	509	EKPO-ADPRI	EKPO-ADPRI	0	3705	0	EMPTY	
+assigned	510	EKPO-LPRIO	EKPO-LPRIO	0	3705	0	EMPTY	
+assigned	511	EKPO-ADACN	EKPO-ADACN	0	3705	0	EMPTY	
+assigned	512	EKPO-AFPNR	EKPO-AFPNR	0	3705	0	EMPTY	
+assigned	513	EKPO-BSARK	EKPO-BSARK	0	3705	0	EMPTY	
+assigned	514	EKPO-AUDAT	EKPO-AUDAT	0	3705	0	EMPTY	
+assigned	515	EKPO-ANGNR	EKPO-ANGNR	0	3705	0	EMPTY	
+assigned	516	EKPO-PNSTAT	EKPO-PNSTAT	0	3705	0	EMPTY	
+assigned	517	EKPO-ADDNS	EKPO-ADDNS	0	3705	0	EMPTY	
+assigned	518	EKPO-SERRU	EKPO-SERRU	0	3705	0	EMPTY	
+assigned	519	EKPO-SERNP	EKPO-SERNP	0	3705	0	EMPTY	
+assigned	520	EKPO-DISUB_SOBKZ	EKPO-DISUB_SOBKZ	0	3705	0	EMPTY	
+assigned	521	EKPO-DISUB_PSPNR	EKPO-DISUB_PSPNR	0	3705	0	EMPTY	
+assigned	522	EKPO-DISUB_KUNNR	EKPO-DISUB_KUNNR	0	3705	0	EMPTY	
+assigned	523	EKPO-DISUB_VBELN	EKPO-DISUB_VBELN	0	3705	0	EMPTY	
+assigned	524	EKPO-DISUB_POSNR	EKPO-DISUB_POSNR	0	3705	0	EMPTY	
+assigned	525	EKPO-DISUB_OWNER	EKPO-DISUB_OWNER	0	3705	0	EMPTY	
+assigned	526	EKPO-STPAC	EKPO-STPAC	0	3705	0	EMPTY	
+assigned	527	EKPO-LGBZO	EKPO-LGBZO	0	3705	0	EMPTY	
+assigned	528	EKPO-LGBZO_B	EKPO-LGBZO_B	0	3705	0	EMPTY	
+assigned	529	EKPO-ADDRNUM	EKPO-ADDRNUM	0	3705	0	EMPTY	
+assigned	530	EKPO-CONSNUM	EKPO-CONSNUM	0	3705	0	EMPTY	
+assigned	531	EKPO-BORGR_MISS	EKPO-BORGR_MISS	0	3705	0	EMPTY	
+assigned	532	EKPO-REF_ITEM	EKPO-REF_ITEM	0	3705	0	EMPTY	
+assigned	533	EKPO-SOURCE_ID	EKPO-SOURCE_ID	0	3705	0	EMPTY	
+assigned	534	EKPO-SOURCE_KEY	EKPO-SOURCE_KEY	0	3705	0	EMPTY	
+assigned	535	EKPO-PUT_BACK	EKPO-PUT_BACK	0	3705	0	EMPTY	
+assigned	536	EKPO-POL_ID	EKPO-POL_ID	0	3705	0	EMPTY	
+assigned	537	EKPO-CONS_ORDER	EKPO-CONS_ORDER	0	3705	0	EMPTY	
+assigned	538	EKPO-AERO_EQUI	EKPO-AERO_EQUI	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	539	EKPO-ZZDISTANCIA	EKPO-ZZDISTANCIA	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	540	EKPO-ZZCANTIDAD	EKPO-ZZCANTIDAD	0	3705	0	EMPTY	
+assigned	541	EKPO-ZZUNIDAD	EKPO-ZZUNIDAD	0	3705	0	EMPTY	
+assigned	542	EKKO-BSART	EKKO-BSART	3705	3705	2	IN_PACKAGE	purchasing_document_type_code
+assigned	543	EKKO-BSAKZ	EKKO-BSAKZ	0	3705	0	EMPTY	
+assigned	544	EKKO-ERNAM	EKKO-ERNAM	3705	3705	12	LOST	
+assigned	545	EKKO-PINCR	EKKO-PINCR	3705	3705	1	LOST	
+assigned	546	EKKO-LPONR	EKKO-LPONR	3705	3705	29	LOST	
+assigned	547	EKKO-LIFNR	EKKO-LIFNR	3705	3705	149	LOST	
+assigned	548	EKKO-SPRAS	EKKO-SPRAS	3705	3705	2	LOST	
+assigned	549	EKKO-ZTERM	EKKO-ZTERM	3701	3705	11	LOST	
+assigned	550	EKKO-ZBD1T	EKKO-ZBD1T	3705	3705	9	LOST	
+assigned	551	EKKO-ZBD2T	EKKO-ZBD2T	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	552	EKKO-ZBD3T	EKKO-ZBD3T	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	553	EKKO-ZBD1P	EKKO-ZBD1P	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	554	EKKO-ZBD2P	EKKO-ZBD2P	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	555	EKKO-EKORG	EKKO-EKORG	3705	3705	2	IN_PACKAGE	purchasing_organization_code
+assigned	556	EKKO-EKGRP	EKKO-EKGRP	3705	3705	2	IN_PACKAGE	purchasing_group_code
+assigned	557	EKKO-WAERS	EKKO-WAERS	3705	3705	4	IN_PACKAGE	currency_code
+assigned	558	EKKO-WKURS	EKKO-WKURS	3705	3705	70	LOST	
+assigned	559	EKKO-KUFIX	EKKO-KUFIX	0	3705	0	EMPTY	
+assigned	560	EKKO-BEDAT	EKKO-BEDAT	3705	3705	579	IN_PACKAGE	document_date
+assigned	561	EKKO-KDATB	EKKO-KDATB	0	3705	0	EMPTY	
+assigned	562	EKKO-KDATE	EKKO-KDATE	0	3705	0	EMPTY	
+assigned	563	EKKO-BWBDT	EKKO-BWBDT	0	3705	0	EMPTY	
+assigned	564	EKKO-ANGDT	EKKO-ANGDT	0	3705	0	EMPTY	
+assigned	565	EKKO-BNDDT	EKKO-BNDDT	0	3705	0	EMPTY	
+assigned	566	EKKO-GWLDT	EKKO-GWLDT	0	3705	0	EMPTY	
+assigned	567	EKKO-AUSNR	EKKO-AUSNR	0	3705	0	EMPTY	
+assigned	568	EKKO-IHRAN	EKKO-IHRAN	0	3705	0	EMPTY	
+assigned	569	EKKO-IHREZ	EKKO-IHREZ	3705	3705	12	LOST	
+assigned	570	EKKO-VERKF	EKKO-VERKF	23	3705	5	LOST	
+assigned	571	EKKO-TELF1	EKKO-TELF1	14	3705	4	LOST	
+assigned	572	EKKO-LLIEF	EKKO-LLIEF	0	3705	0	EMPTY	
+assigned	573	EKKO-ABGRU	EKKO-ABGRU	0	3705	0	EMPTY	
+assigned	574	EKKO-AUTLF	EKKO-AUTLF	0	3705	0	EMPTY	
+assigned	575	EKKO-WEAKT	EKKO-WEAKT	0	3705	0	EMPTY	
+assigned	576	EKKO-RESWK	EKKO-RESWK	4	3705	1	LOST	
+assigned	577	EKKO-LBLIF	EKKO-LBLIF	0	3705	0	EMPTY	
+assigned	578	EKKO-KTWRT	EKKO-KTWRT	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	579	EKKO-SUBMI	EKKO-SUBMI	14	3705	3	IN_PACKAGE	collective_number
+assigned	580	EKKO-KNUMV	EKKO-KNUMV	3705	3705	1233	LOST	
+assigned	581	EKKO-KALSM	EKKO-KALSM	3705	3705	4	LOST	
+assigned	582	EKKO-LIFRE	EKKO-LIFRE	3700	3705	147	LOST	
+assigned	583	EKKO-EXNUM	EKKO-EXNUM	0	3705	0	EMPTY	
+assigned	584	EKKO-UNSEZ	EKKO-UNSEZ	0	3705	0	EMPTY	
+assigned	585	EKKO-LOGSY	EKKO-LOGSY	0	3705	0	EMPTY	
+assigned	586	EKKO-UPINC	EKKO-UPINC	3705	3705	1	IN_PACKAGE	number_of_positions, price_unit_quantity, account_assignment_sequence_number
+assigned	587	EKKO-STAKO	EKKO-STAKO	0	3705	0	EMPTY	
+assigned	588	EKKO-FRGGR	EKKO-FRGGR	0	3705	0	EMPTY	
+assigned	589	EKKO-FRGSX	EKKO-FRGSX	0	3705	0	EMPTY	
+assigned	590	EKKO-FRGKE	EKKO-FRGKE	0	3705	0	EMPTY	
+assigned	591	EKKO-FRGZU	EKKO-FRGZU	0	3705	0	EMPTY	
+assigned	592	EKKO-FRGRL	EKKO-FRGRL	0	3705	0	EMPTY	
+assigned	593	EKKO-LANDS	EKKO-LANDS	3705	3705	1	LOST	
+assigned	594	EKKO-LPHIS	EKKO-LPHIS	0	3705	0	EMPTY	
+assigned	595	EKKO-STCEG_L	EKKO-STCEG_L	3705	3705	1	LOST	
+assigned	596	EKKO-STCEG	EKKO-STCEG	0	3705	0	EMPTY	
+assigned	597	EKKO-ABSGR	EKKO-ABSGR	0	3705	0	EMPTY	
+assigned	598	EKKO-ADDNR	EKKO-ADDNR	0	3705	0	EMPTY	
+assigned	599	EKKO-KORNR	EKKO-KORNR	0	3705	0	EMPTY	
+assigned	600	EKKO-MEMORY	EKKO-MEMORY	0	3705	0	EMPTY	
+assigned	601	EKKO-PROCSTAT	EKKO-PROCSTAT	3705	3705	1	LOST	
+assigned	602	EKKO-RLWRT	EKKO-RLWRT	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	603	EKKO-REVNO	EKKO-REVNO	0	3705	0	EMPTY	
+assigned	604	EKKO-SCMPROC	EKKO-SCMPROC	0	3705	0	EMPTY	
+assigned	605	EKKO-MEMORYTYPE	EKKO-MEMORYTYPE	0	3705	0	EMPTY	
+assigned	606	EKKO-RETTP	EKKO-RETTP	0	3705	0	EMPTY	
+assigned	607	EKKO-MSR_ID	EKKO-MSR_ID	0	3705	0	EMPTY	
+assigned	608	EKKO-HIERARCHY_EXISTS	EKKO-HIERARCHY_EXISTS	0	3705	0	EMPTY	
+assigned	609	EKKO-THRESHOLD_EXISTS	EKKO-THRESHOLD_EXISTS	0	3705	0	EMPTY	
+assigned	610	EKKO-LEGAL_CONTRACT	EKKO-LEGAL_CONTRACT	0	3705	0	EMPTY	
+assigned	611	EKKO-DESCRIPTION	EKKO-DESCRIPTION	0	3705	0	EMPTY	
+assigned	612	EKKO-RELEASE_DATE	EKKO-RELEASE_DATE	0	3705	0	EMPTY	
+assigned	613	EKKO-SHIPCOND	EKKO-SHIPCOND	0	3705	0	EMPTY	
+assigned	614	EKKO-INCOV	EKKO-INCOV	0	3705	0	EMPTY	
+assigned	615	EKKO-FORCE_ID	EKKO-FORCE_ID	0	3705	0	EMPTY	
+assigned	616	EKKO-FORCE_CNT	EKKO-FORCE_CNT	0	3705	0	EMPTY	
+assigned	617	EKKO-RELOC_ID	EKKO-RELOC_ID	0	3705	0	EMPTY	
+assigned	618	EKKO-RELOC_SEQ_ID	EKKO-RELOC_SEQ_ID	0	3705	0	EMPTY	
+assigned	619	EKKO-PLC	EKKO-PLC	0	3705	0	EMPTY	
+assigned	620	EKKO-SMB	EKKO-SMB	0	3705	0	EMPTY	
+assigned	621	EKKO-ECC	EKKO-ECC	0	3705	0	EMPTY	
+assigned	622	EKKO-IPP	EKKO-IPP	0	3705	0	EMPTY	
+assigned	623	EKKO-CUR	EKKO-CUR	0	3705	0	EMPTY	
+assigned	624	EKKO-ECO	EKKO-ECO	0	3705	0	EMPTY	
+assigned	625	EKKO-PCO	EKKO-PCO	0	3705	0	EMPTY	
+assigned	626	EKKO-DPT	EKKO-DPT	0	3705	0	EMPTY	
+assigned	627	EKKO-TOP	EKKO-TOP	0	3705	0	EMPTY	
+assigned	628	EKKO-SUS	EKKO-SUS	0	3705	0	EMPTY	
+assigned	629	EKKO-PCN	EKKO-PCN	0	3705	0	EMPTY	
+assigned	630	EKKO-TRU	EKKO-TRU	0	3705	0	EMPTY	
+assigned	631	EKKO-PCY	EKKO-PCY	0	3705	0	EMPTY	
+assigned	632	EKKO-PCD	EKKO-PCD	0	3705	0	EMPTY	
+assigned	633	EKKO-PBN	EKKO-PBN	0	3705	0	EMPTY	
+assigned	634	EKKO-AMN	EKKO-AMN	0	3705	0	EMPTY	
+assigned	635	EKKO-DNO	EKKO-DNO	0	3705	0	EMPTY	
+assigned	636	EKKO-POSTAT	EKKO-POSTAT	0	3705	0	EMPTY	
+assigned	637	EKKO-POHF_TYPE	EKKO-POHF_TYPE	0	3705	0	EMPTY	
+assigned	638	EKKO-EQ_EINDT	EKKO-EQ_EINDT	0	3705	0	EMPTY	
+assigned	639	EKKO-EQ_WERKS	EKKO-EQ_WERKS	0	3705	0	EMPTY	
+assigned	640	EKKO-FIXPO	EKKO-FIXPO	0	3705	0	EMPTY	
+assigned	641	EKKO-EKGRP_ALLOW	EKKO-EKGRP_ALLOW	0	3705	0	EMPTY	
+assigned	642	EKKO-WERKS_ALLOW	EKKO-WERKS_ALLOW	0	3705	0	EMPTY	
+assigned	643	EKKO-CONTRACT_ALLOW	EKKO-CONTRACT_ALLOW	0	3705	0	EMPTY	
+assigned	644	EKKO-PSTYP_ALLOW	EKKO-PSTYP_ALLOW	0	3705	0	EMPTY	
+assigned	645	EKKO-FIXPO_ALLOW	EKKO-FIXPO_ALLOW	0	3705	0	EMPTY	
+assigned	646	EKKO-KEY_ID_ALLOW	EKKO-KEY_ID_ALLOW	0	3705	0	EMPTY	
+assigned	647	EKKO-AUREL_ALLOW	EKKO-AUREL_ALLOW	0	3705	0	EMPTY	
+assigned	648	EKKO-DELPER_ALLOW	EKKO-DELPER_ALLOW	0	3705	0	EMPTY	
+assigned	649	EKKO-EINDT_ALLOW	EKKO-EINDT_ALLOW	0	3705	0	EMPTY	
+assigned	650	EKKO-OTB_LEVEL	EKKO-OTB_LEVEL	0	3705	0	EMPTY	
+assigned	651	EKKO-OTB_COND_TYPE	EKKO-OTB_COND_TYPE	0	3705	0	EMPTY	
+assigned	652	EKKO-KEY_ID	EKKO-KEY_ID	0	3705	0	EMPTY	
+assigned	653	EKKO-OTB_VALUE	EKKO-OTB_VALUE	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	654	EKKO-OTB_CURR	EKKO-OTB_CURR	0	3705	0	EMPTY	
+assigned	655	EKKO-OTB_RES_VALUE	EKKO-OTB_RES_VALUE	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	656	EKKO-OTB_SPEC_VALUE	EKKO-OTB_SPEC_VALUE	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	657	EKKO-SPR_RSN_PROFILE	EKKO-SPR_RSN_PROFILE	0	3705	0	EMPTY	
+assigned	658	EKKO-BUDG_TYPE	EKKO-BUDG_TYPE	0	3705	0	EMPTY	
+assigned	659	EKKO-OTB_STATUS	EKKO-OTB_STATUS	0	3705	0	EMPTY	
+assigned	660	EKKO-OTB_REASON	EKKO-OTB_REASON	0	3705	0	EMPTY	
+assigned	661	EKKO-CHECK_TYPE	EKKO-CHECK_TYPE	0	3705	0	EMPTY	
+assigned	662	EKKO-CON_OTB_REQ	EKKO-CON_OTB_REQ	0	3705	0	EMPTY	
+assigned	663	EKKO-CON_PREBOOK_LEV	EKKO-CON_PREBOOK_LEV	0	3705	0	EMPTY	
+assigned	664	EKKO-CON_DISTR_LEV	EKKO-CON_DISTR_LEV	0	3705	0	EMPTY	
+assigned	665	EKKO-FECHCONF_COND	EKKO-FECHCONF_COND	0	3705	0	EMPTY	
+assigned	666	EKKO-FECHCONF_PED	EKKO-FECHCONF_PED	0	3705	0	EMPTY	
+assigned	667	EKKN-ZEKKN	EKKN-ZEKKN	3705	3705	1	IN_PACKAGE	number_of_positions, price_unit_quantity, account_assignment_sequence_number
+assigned	668	EKKN-SAKTO	EKKN-SAKTO	3705	3705	32	IN_PACKAGE	general_ledger_account_number
+assigned	669	EKKN-ANLN1	EKKN-ANLN1	94	3705	94	IN_PACKAGE	asset_main_number
+assigned	670	EKKN-PRCTR	EKKN-PRCTR	3705	3705	21	IN_PACKAGE	profit_center_code
+assigned	671	EKKN-PS_PSP_PNR	EKKN-PS_PSP_PNR	2065	3705	33	IN_PACKAGE	wbs_element_external_id
+assigned	672	EKKN-LOEKZ	EKKN-LOEKZ	0	3705	0	EMPTY	
+assigned	673	EKKN-AEDAT	EKKN-AEDAT	3495	3705	513	IN_PACKAGE	record_changed_date
+assigned	674	EKKN-KFLAG	EKKN-KFLAG	0	3705	0	EMPTY	
+assigned	675	EKKN-MENGE	EKKN-MENGE	3705	3705	269	IN_PACKAGE	order_quantity, account_assignment_quantity
+assigned	676	EKKN-VPROZ	EKKN-VPROZ	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	677	EKKN-NETWR	EKKN-NETWR	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	678	EKKN-GSBER	EKKN-GSBER	2357	3705	2	IN_PACKAGE	business_area_code
+assigned	679	EKKN-KOSTL	EKKN-KOSTL	982	3705	10	LOST	
+assigned	680	EKKN-PROJN	EKKN-PROJN	0	3705	0	EMPTY	
+assigned	681	EKKN-VBELN	EKKN-VBELN	0	3705	0	EMPTY	
+assigned	682	EKKN-VBELP	EKKN-VBELP	0	3705	0	EMPTY	
+assigned	683	EKKN-VETEN	EKKN-VETEN	0	3705	0	EMPTY	
+assigned	684	EKKN-KZBRB	EKKN-KZBRB	0	3705	0	EMPTY	
+assigned	685	EKKN-ANLN2	EKKN-ANLN2	94	3705	1	IN_PACKAGE	asset_subnumber
+assigned	686	EKKN-AUFNR	EKKN-AUFNR	658	3705	5	IN_PACKAGE	internal_order_number
+assigned	687	EKKN-WEMPF	EKKN-WEMPF	0	3705	0	EMPTY	
+assigned	688	EKKN-ABLAD	EKKN-ABLAD	0	3705	0	EMPTY	
+assigned	689	EKKN-KOKRS	EKKN-KOKRS	3705	3705	1	IN_PACKAGE	controlling_area_code
+assigned	690	EKKN-XBKST	EKKN-XBKST	0	3705	0	EMPTY	
+assigned	691	EKKN-XBAUF	EKKN-XBAUF	0	3705	0	EMPTY	
+assigned	692	EKKN-XBPRO	EKKN-XBPRO	0	3705	0	EMPTY	
+assigned	693	EKKN-EREKZ	EKKN-EREKZ	0	3705	0	EMPTY	
+assigned	694	EKKN-KSTRG	EKKN-KSTRG	0	3705	0	EMPTY	
+assigned	695	EKKN-PAOBJNR	EKKN-PAOBJNR	0	3705	0	EMPTY	
+assigned	696	EKKN-NPLNR	EKKN-NPLNR	0	3705	0	EMPTY	
+assigned	697	EKKN-AUFPL	EKKN-AUFPL	0	3705	0	EMPTY	
+assigned	698	EKKN-IMKEY	EKKN-IMKEY	0	3705	0	EMPTY	
+assigned	699	EKKN-APLZL	EKKN-APLZL	0	3705	0	EMPTY	
+assigned	700	EKKN-VPTNR	EKKN-VPTNR	0	3705	0	EMPTY	
+assigned	701	EKKN-FIPOS	EKKN-FIPOS	0	3705	0	EMPTY	
+assigned	702	EKKN-RECID	EKKN-RECID	0	3705	0	EMPTY	
+assigned	703	EKKN-TIP_TRAB	EKKN-TIP_TRAB	0	3705	0	EMPTY	
+assigned	704	EKKN-FISTL	EKKN-FISTL	0	3705	0	EMPTY	
+assigned	705	EKKN-GEBER	EKKN-GEBER	0	3705	0	EMPTY	
+assigned	706	EKKN-FKBER	EKKN-FKBER	0	3705	0	EMPTY	
+assigned	707	EKKN-DABRZ	EKKN-DABRZ	0	3705	0	EMPTY	
+assigned	708	EKKN-AUFPL_ORD	EKKN-AUFPL_ORD	0	3705	0	EMPTY	
+assigned	709	EKKN-APLZL_ORD	EKKN-APLZL_ORD	0	3705	0	EMPTY	
+assigned	710	EKKN-MWSKZ	EKKN-MWSKZ	0	3705	0	EMPTY	
+assigned	711	EKKN-TXJCD	EKKN-TXJCD	0	3705	0	EMPTY	
+assigned	712	EKKN-NAVNW	EKKN-NAVNW	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	713	EKKN-KBLNR	EKKN-KBLNR	0	3705	0	EMPTY	
+assigned	714	EKKN-KBLPOS	EKKN-KBLPOS	0	3705	0	EMPTY	
+assigned	715	EKKN-LSTAR	EKKN-LSTAR	0	3705	0	EMPTY	
+assigned	716	EKKN-PRZNR	EKKN-PRZNR	0	3705	0	EMPTY	
+assigned	717	EKKN-GRANT_NBR	EKKN-GRANT_NBR	0	3705	0	EMPTY	
+assigned	718	EKKN-BUDGET_PD	EKKN-BUDGET_PD	0	3705	0	EMPTY	
+assigned	719	EKKN-FM_SPLIT_BATCH	EKKN-FM_SPLIT_BATCH	0	3705	0	EMPTY	
+assigned	720	EKKN-FM_SPLIT_BEGRU	EKKN-FM_SPLIT_BEGRU	0	3705	0	EMPTY	
+assigned	721	EKKN-AA_FINAL_IND	EKKN-AA_FINAL_IND	0	3705	0	EMPTY	
+assigned	722	EKKN-AA_FINAL_REASON	EKKN-AA_FINAL_REASON	0	3705	0	EMPTY	
+assigned	723	EKKN-AA_FINAL_QTY	EKKN-AA_FINAL_QTY	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	724	EKKN-AA_FINAL_QTY_F	EKKN-AA_FINAL_QTY_F	3705	3705	1	LOST	
+assigned	725	EKKN-MENGE_F	EKKN-MENGE_F	3705	3705	1	LOST	
+assigned	726	EKKN-FMFGUS_KEY	EKKN-FMFGUS_KEY	0	3705	0	EMPTY	
+assigned	727	EKKN-EGRUP	EKKN-EGRUP	0	3705	0	EMPTY	
+assigned	728	EKKN-VNAME	EKKN-VNAME	0	3705	0	EMPTY	
+assigned	729	EKKN-TCOBJNR	EKKN-TCOBJNR	0	3705	0	EMPTY	
+assigned	730	EKKN-DATEOFSERVICE	EKKN-DATEOFSERVICE	0	3705	0	EMPTY	
+assigned	731	EKKN-NOTAXCORR	EKKN-NOTAXCORR	0	3705	0	EMPTY	
+assigned	732	EKKN-DIFFOPTRATE	EKKN-DIFFOPTRATE	3705	3705	1	IN_PACKAGE	net_order_value, open_target_value, total_open_value, distribution_percentage, item_category_internal_code, non_deductible_tax_amount, notified_quantity, open_target_quantity, released_quantity, released_value, target_quantity, header_target_value
+assigned	733	EKKN-HASDIFFOPTRATE	EKKN-HASDIFFOPTRATE	0	3705	0	EMPTY	
+unassigned	1	EKPO-EBELN	EKPO-EBELN	5014	5014	500	IN_PACKAGE	purchasing_document_number
+unassigned	2	EKPO-EBELP	EKPO-EBELP	5014	5014	468	IN_PACKAGE	purchasing_document_item_number
+unassigned	3	EKPO-LOEKZ	EKPO-LOEKZ	1392	5014	2	IN_PACKAGE	deletion_indicator
+unassigned	4	EKPO-STATU	EKPO-STATU	0	5014	0	EMPTY	
+unassigned	5	EKPO-AEDAT	EKPO-AEDAT	5014	5014	435	IN_PACKAGE	record_changed_date
+unassigned	6	EKPO-TXZ01	EKPO-TXZ01	5014	5014	1780	LOST	
+unassigned	7	EKPO-MATNR	EKPO-MATNR	5013	5014	1726	IN_PACKAGE	material_number
+unassigned	8	EKPO-EMATN	EKPO-EMATN	5013	5014	1726	IN_PACKAGE	material_number
+unassigned	9	EKPO-BUKRS	EKPO-BUKRS	5014	5014	1	IN_PACKAGE	plant_code
+unassigned	10	EKPO-WERKS	EKPO-WERKS	5014	5014	1	IN_PACKAGE	plant_code
+unassigned	11	EKPO-LGORT	EKPO-LGORT	4981	5014	6	IN_PACKAGE	storage_location_code
+unassigned	12	EKPO-BEDNR	EKPO-BEDNR	0	5014	0	EMPTY	
+unassigned	13	EKPO-MATKL	EKPO-MATKL	5014	5014	153	IN_PACKAGE	material_group_code
+unassigned	14	EKPO-INFNR	EKPO-INFNR	3160	5014	1324	LOST	
+unassigned	15	EKPO-IDNLF	EKPO-IDNLF	21	5014	9	LOST	
+unassigned	16	EKPO-KTMNG	EKPO-KTMNG	5014	5014	1	LOST	
+unassigned	17	EKPO-MENGE	EKPO-MENGE	5014	5014	187	IN_PACKAGE	order_quantity
+unassigned	18	EKPO-MEINS	EKPO-MEINS	5014	5014	8	IN_PACKAGE	order_unit_of_measure_code
+unassigned	19	EKPO-BPRME	EKPO-BPRME	5014	5014	9	IN_PACKAGE	order_price_unit_code
+unassigned	20	EKPO-BPUMZ	EKPO-BPUMZ	5014	5014	4	LOST	
+unassigned	21	EKPO-BPUMN	EKPO-BPUMN	5014	5014	4	LOST	
+unassigned	22	EKPO-UMREZ	EKPO-UMREZ	5014	5014	5	LOST	
+unassigned	23	EKPO-UMREN	EKPO-UMREN	5014	5014	4	LOST	
+unassigned	24	EKPO-NETPR	EKPO-NETPR	5014	5014	2076	IN_PACKAGE	net_unit_price
+unassigned	25	EKPO-PEINH	EKPO-PEINH	5014	5014	30	IN_PACKAGE	price_unit_quantity
+unassigned	26	EKPO-NETWR	EKPO-NETWR	5014	5014	3042	IN_PACKAGE	net_order_value
+unassigned	27	EKPO-BRTWR	EKPO-BRTWR	5014	5014	3042	LOST	
+unassigned	28	EKPO-AGDAT	EKPO-AGDAT	0	5014	0	EMPTY	
+unassigned	29	EKPO-WEBAZ	EKPO-WEBAZ	5014	5014	1	LOST	
+unassigned	30	EKPO-MWSKZ	EKPO-MWSKZ	178	5014	8	IN_PACKAGE	tax_code
+unassigned	31	EKPO-BONUS	EKPO-BONUS	0	5014	0	EMPTY	
+unassigned	32	EKPO-INSMK	EKPO-INSMK	510	5014	1	LOST	
+unassigned	33	EKPO-SPINF	EKPO-SPINF	2007	5014	3	LOST	
+unassigned	34	EKPO-PRSDR	EKPO-PRSDR	4221	5014	1	LOST	
+unassigned	35	EKPO-SCHPR	EKPO-SCHPR	0	5014	0	EMPTY	
+unassigned	36	EKPO-MAHNZ	EKPO-MAHNZ	5014	5014	1	LOST	
+unassigned	37	EKPO-MAHN1	EKPO-MAHN1	5014	5014	3	LOST	
+unassigned	38	EKPO-MAHN2	EKPO-MAHN2	5014	5014	2	LOST	
+unassigned	39	EKPO-MAHN3	EKPO-MAHN3	5014	5014	2	LOST	
+unassigned	40	EKPO-UEBTO	EKPO-UEBTO	5014	5014	2	LOST	
+unassigned	41	EKPO-UEBTK	EKPO-UEBTK	0	5014	0	EMPTY	
+unassigned	42	EKPO-UNTTO	EKPO-UNTTO	5014	5014	1	LOST	
+unassigned	43	EKPO-BWTAR	EKPO-BWTAR	0	5014	0	EMPTY	
+unassigned	44	EKPO-BWTTY	EKPO-BWTTY	0	5014	0	EMPTY	
+unassigned	45	EKPO-ABSKZ	EKPO-ABSKZ	0	5014	0	EMPTY	
+unassigned	46	EKPO-AGMEM	EKPO-AGMEM	0	5014	0	EMPTY	
+unassigned	47	EKPO-ELIKZ	EKPO-ELIKZ	3481	5014	1	LOST	
+unassigned	48	EKPO-EREKZ	EKPO-EREKZ	89	5014	1	LOST	
+unassigned	49	EKPO-PSTYP	EKPO-PSTYP	5014	5014	2	IN_PACKAGE	item_category_internal_code
+unassigned	50	EKPO-KNTTP	EKPO-KNTTP	0	5014	0	EMPTY	
+unassigned	51	EKPO-KZVBR	EKPO-KZVBR	0	5014	0	EMPTY	
+unassigned	52	EKPO-VRTKZ	EKPO-VRTKZ	0	5014	0	EMPTY	
+unassigned	53	EKPO-TWRKZ	EKPO-TWRKZ	0	5014	0	EMPTY	
+unassigned	54	EKPO-WEPOS	EKPO-WEPOS	5014	5014	1	LOST	
+unassigned	55	EKPO-WEUNB	EKPO-WEUNB	0	5014	0	EMPTY	
+unassigned	56	EKPO-REPOS	EKPO-REPOS	4221	5014	1	LOST	
+unassigned	57	EKPO-WEBRE	EKPO-WEBRE	4221	5014	1	LOST	
+unassigned	58	EKPO-KZABS	EKPO-KZABS	0	5014	0	EMPTY	
+unassigned	59	EKPO-LABNR	EKPO-LABNR	0	5014	0	EMPTY	
+unassigned	60	EKPO-KONNR	EKPO-KONNR	0	5014	0	EMPTY	
+unassigned	61	EKPO-KTPNR	EKPO-KTPNR	0	5014	0	EMPTY	
+unassigned	62	EKPO-ABDAT	EKPO-ABDAT	0	5014	0	EMPTY	
+unassigned	63	EKPO-ABFTZ	EKPO-ABFTZ	5014	5014	1	LOST	
+unassigned	64	EKPO-ETFZ1	EKPO-ETFZ1	5014	5014	1	LOST	
+unassigned	65	EKPO-ETFZ2	EKPO-ETFZ2	5014	5014	1	LOST	
+unassigned	66	EKPO-KZSTU	EKPO-KZSTU	0	5014	0	EMPTY	
+unassigned	67	EKPO-NOTKZ	EKPO-NOTKZ	0	5014	0	EMPTY	
+unassigned	68	EKPO-LMEIN	EKPO-LMEIN	5013	5014	6	LOST	
+unassigned	69	EKPO-EVERS	EKPO-EVERS	0	5014	0	EMPTY	
+unassigned	70	EKPO-ZWERT	EKPO-ZWERT	5014	5014	1	LOST	
+unassigned	71	EKPO-NAVNW	EKPO-NAVNW	5014	5014	30	LOST	
+unassigned	72	EKPO-ABMNG	EKPO-ABMNG	5014	5014	1	LOST	
+unassigned	73	EKPO-PRDAT	EKPO-PRDAT	5014	5014	393	LOST	
+unassigned	74	EKPO-BSTYP	EKPO-BSTYP	5014	5014	1	LOST	
+unassigned	75	EKPO-EFFWR	EKPO-EFFWR	5014	5014	86	LOST	
+unassigned	76	EKPO-XOBLR	EKPO-XOBLR	0	5014	0	EMPTY	
+unassigned	77	EKPO-KUNNR	EKPO-KUNNR	0	5014	0	EMPTY	
+unassigned	78	EKPO-ADRNR	EKPO-ADRNR	0	5014	0	EMPTY	
+unassigned	79	EKPO-EKKOL	EKPO-EKKOL	0	5014	0	EMPTY	
+unassigned	80	EKPO-SKTOF	EKPO-SKTOF	0	5014	0	EMPTY	
+unassigned	81	EKPO-STAFO	EKPO-STAFO	5014	5014	1	LOST	
+unassigned	82	EKPO-PLIFZ	EKPO-PLIFZ	5014	5014	61	LOST	
+unassigned	83	EKPO-NTGEW	EKPO-NTGEW	5014	5014	558	LOST	
+unassigned	84	EKPO-GEWEI	EKPO-GEWEI	5014	5014	2	LOST	
+unassigned	85	EKPO-TXJCD	EKPO-TXJCD	0	5014	0	EMPTY	
+unassigned	86	EKPO-ETDRK	EKPO-ETDRK	0	5014	0	EMPTY	
+unassigned	87	EKPO-SOBKZ	EKPO-SOBKZ	0	5014	0	EMPTY	
+unassigned	88	EKPO-ARSNR	EKPO-ARSNR	0	5014	0	EMPTY	
+unassigned	89	EKPO-ARSPS	EKPO-ARSPS	0	5014	0	EMPTY	
+unassigned	90	EKPO-INSNC	EKPO-INSNC	0	5014	0	EMPTY	
+unassigned	91	EKPO-SSQSS	EKPO-SSQSS	0	5014	0	EMPTY	
+unassigned	92	EKPO-ZGTYP	EKPO-ZGTYP	0	5014	0	EMPTY	
+unassigned	93	EKPO-EAN11	EKPO-EAN11	0	5014	0	EMPTY	
+unassigned	94	EKPO-BSTAE	EKPO-BSTAE	0	5014	0	EMPTY	
+unassigned	95	EKPO-REVLV	EKPO-REVLV	0	5014	0	EMPTY	
+unassigned	96	EKPO-GEBER	EKPO-GEBER	0	5014	0	EMPTY	
+unassigned	97	EKPO-FISTL	EKPO-FISTL	0	5014	0	EMPTY	
+unassigned	98	EKPO-FIPOS	EKPO-FIPOS	0	5014	0	EMPTY	
+unassigned	99	EKPO-KO_GSBER	EKPO-KO_GSBER	0	5014	0	EMPTY	
+unassigned	100	EKPO-KO_PARGB	EKPO-KO_PARGB	0	5014	0	EMPTY	
+unassigned	101	EKPO-KO_PRCTR	EKPO-KO_PRCTR	1	5014	1	LOST	
+unassigned	102	EKPO-KO_PPRCTR	EKPO-KO_PPRCTR	0	5014	0	EMPTY	
+unassigned	103	EKPO-MEPRF	EKPO-MEPRF	4221	5014	3	LOST	
+unassigned	104	EKPO-BRGEW	EKPO-BRGEW	5014	5014	503	LOST	
+unassigned	105	EKPO-VOLUM	EKPO-VOLUM	2218	5014	518	LOST	
+unassigned	106	EKPO-VOLEH	EKPO-VOLEH	2218	5014	7	LOST	
+unassigned	107	EKPO-INCO1	EKPO-INCO1	2342	5014	6	LOST	
+unassigned	108	EKPO-INCO2	EKPO-INCO2	2342	5014	20	LOST	
+unassigned	109	EKPO-VORAB	EKPO-VORAB	0	5014	0	EMPTY	
+unassigned	110	EKPO-KOLIF	EKPO-KOLIF	0	5014	0	EMPTY	
+unassigned	111	EKPO-LTSNR	EKPO-LTSNR	0	5014	0	EMPTY	
+unassigned	112	EKPO-PACKNO	EKPO-PACKNO	0	5014	0	EMPTY	
+unassigned	113	EKPO-FPLNR	EKPO-FPLNR	0	5014	0	EMPTY	
+unassigned	114	EKPO-GNETWR	EKPO-GNETWR	5014	5014	1	LOST	
+unassigned	115	EKPO-STAPO	EKPO-STAPO	1344	5014	1	LOST	
+unassigned	116	EKPO-UEBPO	EKPO-UEBPO	0	5014	0	EMPTY	
+unassigned	117	EKPO-LEWED	EKPO-LEWED	0	5014	0	EMPTY	
+unassigned	118	EKPO-EMLIF	EKPO-EMLIF	0	5014	0	EMPTY	
+unassigned	119	EKPO-LBLKZ	EKPO-LBLKZ	0	5014	0	EMPTY	
+unassigned	120	EKPO-SATNR	EKPO-SATNR	0	5014	0	EMPTY	
+unassigned	121	EKPO-ATTYP	EKPO-ATTYP	0	5014	0	EMPTY	
+unassigned	122	EKPO-VSART	EKPO-VSART	0	5014	0	EMPTY	
+unassigned	123	EKPO-HANDOVERLOC	EKPO-HANDOVERLOC	0	5014	0	EMPTY	
+unassigned	124	EKPO-KANBA	EKPO-KANBA	0	5014	0	EMPTY	
+unassigned	125	EKPO-ADRN2	EKPO-ADRN2	4827	5014	6	LOST	
+unassigned	126	EKPO-CUOBJ	EKPO-CUOBJ	0	5014	0	EMPTY	
+unassigned	127	EKPO-XERSY	EKPO-XERSY	0	5014	0	EMPTY	
+unassigned	128	EKPO-EILDT	EKPO-EILDT	0	5014	0	EMPTY	
+unassigned	129	EKPO-DRDAT	EKPO-DRDAT	0	5014	0	EMPTY	
+unassigned	130	EKPO-DRUHR	EKPO-DRUHR	5014	5014	1	LOST	
+unassigned	131	EKPO-DRUNR	EKPO-DRUNR	5014	5014	1	LOST	
+unassigned	132	EKPO-AKTNR	EKPO-AKTNR	0	5014	0	EMPTY	
+unassigned	133	EKPO-ABELN	EKPO-ABELN	0	5014	0	EMPTY	
+unassigned	134	EKPO-ABELP	EKPO-ABELP	0	5014	0	EMPTY	
+unassigned	135	EKPO-ANZPU	EKPO-ANZPU	0	5014	0	EMPTY	
+unassigned	136	EKPO-PUNEI	EKPO-PUNEI	0	5014	0	EMPTY	
+unassigned	137	EKPO-SAISO	EKPO-SAISO	0	5014	0	EMPTY	
+unassigned	138	EKPO-SAISJ	EKPO-SAISJ	0	5014	0	EMPTY	
+unassigned	139	EKPO-EBON2	EKPO-EBON2	0	5014	0	EMPTY	
+unassigned	140	EKPO-EBON3	EKPO-EBON3	0	5014	0	EMPTY	
+unassigned	141	EKPO-EBONF	EKPO-EBONF	4221	5014	1	LOST	
+unassigned	142	EKPO-MLMAA	EKPO-MLMAA	0	5014	0	EMPTY	
+unassigned	143	EKPO-MHDRZ	EKPO-MHDRZ	5014	5014	3	LOST	
+unassigned	144	EKPO-ANFNR	EKPO-ANFNR	0	5014	0	EMPTY	
+unassigned	145	EKPO-ANFPS	EKPO-ANFPS	0	5014	0	EMPTY	
+unassigned	146	EKPO-KZKFG	EKPO-KZKFG	0	5014	0	EMPTY	
+unassigned	147	EKPO-USEQU	EKPO-USEQU	655	5014	1	LOST	
+unassigned	148	EKPO-UMSOK	EKPO-UMSOK	0	5014	0	EMPTY	
+unassigned	149	EKPO-BANFN	EKPO-BANFN	105	5014	104	LOST	
+unassigned	150	EKPO-BNFPO	EKPO-BNFPO	105	5014	1	LOST	
+unassigned	151	EKPO-MTART	EKPO-MTART	5013	5014	5	LOST	
+unassigned	152	EKPO-UPTYP	EKPO-UPTYP	0	5014	0	EMPTY	
+unassigned	153	EKPO-UPVOR	EKPO-UPVOR	0	5014	0	EMPTY	
+unassigned	154	EKPO-KZWI1	EKPO-KZWI1	5014	5014	1	LOST	
+unassigned	155	EKPO-KZWI2	EKPO-KZWI2	5014	5014	1	LOST	
+unassigned	156	EKPO-KZWI3	EKPO-KZWI3	5014	5014	1	LOST	
+unassigned	157	EKPO-KZWI4	EKPO-KZWI4	5014	5014	1	LOST	
+unassigned	158	EKPO-KZWI5	EKPO-KZWI5	5014	5014	1	LOST	
+unassigned	159	EKPO-KZWI6	EKPO-KZWI6	5014	5014	2445	LOST	
+unassigned	160	EKPO-SIKGR	EKPO-SIKGR	0	5014	0	EMPTY	
+unassigned	161	EKPO-MFZHI	EKPO-MFZHI	5014	5014	1	LOST	
+unassigned	162	EKPO-FFZHI	EKPO-FFZHI	5014	5014	1	LOST	
+unassigned	163	EKPO-RETPO	EKPO-RETPO	0	5014	0	EMPTY	
+unassigned	164	EKPO-AUREL	EKPO-AUREL	0	5014	0	EMPTY	
+unassigned	165	EKPO-BSGRU	EKPO-BSGRU	0	5014	0	EMPTY	
+unassigned	166	EKPO-LFRET	EKPO-LFRET	4912	5014	2	LOST	
+unassigned	167	EKPO-MFRGR	EKPO-MFRGR	0	5014	0	EMPTY	
+unassigned	168	EKPO-NRFHG	EKPO-NRFHG	0	5014	0	EMPTY	
+unassigned	169	EKPO-J_1BNBM	EKPO-J_1BNBM	0	5014	0	EMPTY	
+unassigned	170	EKPO-J_1BMATUSE	EKPO-J_1BMATUSE	0	5014	0	EMPTY	
+unassigned	171	EKPO-J_1BMATORG	EKPO-J_1BMATORG	0	5014	0	EMPTY	
+unassigned	172	EKPO-J_1BOWNPRO	EKPO-J_1BOWNPRO	0	5014	0	EMPTY	
+unassigned	173	EKPO-J_1BINDUST	EKPO-J_1BINDUST	0	5014	0	EMPTY	
+unassigned	174	EKPO-ABUEB	EKPO-ABUEB	0	5014	0	EMPTY	
+unassigned	175	EKPO-NLABD	EKPO-NLABD	0	5014	0	EMPTY	
+unassigned	176	EKPO-NFABD	EKPO-NFABD	0	5014	0	EMPTY	
+unassigned	177	EKPO-KZBWS	EKPO-KZBWS	0	5014	0	EMPTY	
+unassigned	178	EKPO-BONBA	EKPO-BONBA	5014	5014	82	LOST	
+unassigned	179	EKPO-FABKZ	EKPO-FABKZ	0	5014	0	EMPTY	
+unassigned	180	EKPO-J_1AINDXP	EKPO-J_1AINDXP	0	5014	0	EMPTY	
+unassigned	181	EKPO-J_1AIDATEP	EKPO-J_1AIDATEP	0	5014	0	EMPTY	
+unassigned	182	EKPO-MPROF	EKPO-MPROF	0	5014	0	EMPTY	
+unassigned	183	EKPO-EGLKZ	EKPO-EGLKZ	0	5014	0	EMPTY	
+unassigned	184	EKPO-KZTLF	EKPO-KZTLF	0	5014	0	EMPTY	
+unassigned	185	EKPO-KZFME	EKPO-KZFME	0	5014	0	EMPTY	
+unassigned	186	EKPO-RDPRF	EKPO-RDPRF	267	5014	10	LOST	
+unassigned	187	EKPO-TECHS	EKPO-TECHS	0	5014	0	EMPTY	
+unassigned	188	EKPO-CHG_SRV	EKPO-CHG_SRV	0	5014	0	EMPTY	
+unassigned	189	EKPO-CHG_FPLNR	EKPO-CHG_FPLNR	0	5014	0	EMPTY	
+unassigned	190	EKPO-MFRPN	EKPO-MFRPN	0	5014	0	EMPTY	
+unassigned	191	EKPO-MFRNR	EKPO-MFRNR	0	5014	0	EMPTY	
+unassigned	192	EKPO-EMNFR	EKPO-EMNFR	0	5014	0	EMPTY	
+unassigned	193	EKPO-NOVET	EKPO-NOVET	0	5014	0	EMPTY	
+unassigned	194	EKPO-AFNAM	EKPO-AFNAM	104	5014	1	LOST	
+unassigned	195	EKPO-TZONRC	EKPO-TZONRC	5014	5014	1	LOST	
+unassigned	196	EKPO-IPRKZ	EKPO-IPRKZ	5014	5014	1	LOST	
+unassigned	197	EKPO-LEBRE	EKPO-LEBRE	0	5014	0	EMPTY	
+unassigned	198	EKPO-BERID	EKPO-BERID	5013	5014	3	LOST	
+unassigned	199	EKPO-XCONDITIONS	EKPO-XCONDITIONS	0	5014	0	EMPTY	
+unassigned	200	EKPO-APOMS	EKPO-APOMS	0	5014	0	EMPTY	
+unassigned	201	EKPO-CCOMP	EKPO-CCOMP	4913	5014	2	LOST	
+unassigned	202	EKPO-GRANT_NBR	EKPO-GRANT_NBR	0	5014	0	EMPTY	
+unassigned	203	EKPO-FKBER	EKPO-FKBER	0	5014	0	EMPTY	
+unassigned	204	EKPO-STATUS	EKPO-STATUS	0	5014	0	EMPTY	
+unassigned	205	EKPO-RESLO	EKPO-RESLO	4862	5014	9	LOST	
+unassigned	206	EKPO-KBLNR	EKPO-KBLNR	0	5014	0	EMPTY	
+unassigned	207	EKPO-KBLPOS	EKPO-KBLPOS	0	5014	0	EMPTY	
+unassigned	208	EKPO-WEORA	EKPO-WEORA	0	5014	0	EMPTY	
+unassigned	209	EKPO-SRV_BAS_COM	EKPO-SRV_BAS_COM	0	5014	0	EMPTY	
+unassigned	210	EKPO-PRIO_URG	EKPO-PRIO_URG	0	5014	0	EMPTY	
+unassigned	211	EKPO-PRIO_REQ	EKPO-PRIO_REQ	0	5014	0	EMPTY	
+unassigned	212	EKPO-EMPST	EKPO-EMPST	0	5014	0	EMPTY	
+unassigned	213	EKPO-DIFF_INVOICE	EKPO-DIFF_INVOICE	0	5014	0	EMPTY	
+unassigned	214	EKPO-TRMRISK_RELEVANT	EKPO-TRMRISK_RELEVANT	0	5014	0	EMPTY	
+unassigned	215	EKPO-SPE_ABGRU	EKPO-SPE_ABGRU	0	5014	0	EMPTY	
+unassigned	216	EKPO-SPE_CRM_SO	EKPO-SPE_CRM_SO	0	5014	0	EMPTY	
+unassigned	217	EKPO-SPE_CRM_SO_ITEM	EKPO-SPE_CRM_SO_ITEM	0	5014	0	EMPTY	
+unassigned	218	EKPO-SPE_CRM_REF_SO	EKPO-SPE_CRM_REF_SO	0	5014	0	EMPTY	
+unassigned	219	EKPO-SPE_CRM_REF_ITEM	EKPO-SPE_CRM_REF_ITEM	0	5014	0	EMPTY	
+unassigned	220	EKPO-SPE_CRM_FKREL	EKPO-SPE_CRM_FKREL	0	5014	0	EMPTY	
+unassigned	221	EKPO-SPE_CHNG_SYS	EKPO-SPE_CHNG_SYS	0	5014	0	EMPTY	
+unassigned	222	EKPO-SPE_INSMK_SRC	EKPO-SPE_INSMK_SRC	0	5014	0	EMPTY	
+unassigned	223	EKPO-SPE_CQ_CTRLTYPE	EKPO-SPE_CQ_CTRLTYPE	0	5014	0	EMPTY	
+unassigned	224	EKPO-SPE_CQ_NOCQ	EKPO-SPE_CQ_NOCQ	0	5014	0	EMPTY	
+unassigned	225	EKPO-REASON_CODE	EKPO-REASON_CODE	0	5014	0	EMPTY	
+unassigned	226	EKPO-CQU_SAR	EKPO-CQU_SAR	5014	5014	1	LOST	
+unassigned	227	EKPO-ANZSN	EKPO-ANZSN	5014	5014	1	LOST	
+unassigned	228	EKPO-SPE_EWM_DTC	EKPO-SPE_EWM_DTC	0	5014	0	EMPTY	
+unassigned	229	EKPO-EXLIN	EKPO-EXLIN	0	5014	0	EMPTY	
+unassigned	230	EKPO-EXSNR	EKPO-EXSNR	0	5014	0	EMPTY	
+unassigned	231	EKPO-EHTYP	EKPO-EHTYP	0	5014	0	EMPTY	
+unassigned	232	EKPO-RETPC	EKPO-RETPC	5014	5014	1	LOST	
+unassigned	233	EKPO-DPTYP	EKPO-DPTYP	0	5014	0	EMPTY	
+unassigned	234	EKPO-DPPCT	EKPO-DPPCT	5014	5014	1	LOST	
+unassigned	235	EKPO-DPAMT	EKPO-DPAMT	5014	5014	1	LOST	
+unassigned	236	EKPO-DPDAT	EKPO-DPDAT	0	5014	0	EMPTY	
+unassigned	237	EKPO-FLS_RSTO	EKPO-FLS_RSTO	0	5014	0	EMPTY	
+unassigned	238	EKPO-EXT_RFX_NUMBER	EKPO-EXT_RFX_NUMBER	0	5014	0	EMPTY	
+unassigned	239	EKPO-EXT_RFX_ITEM	EKPO-EXT_RFX_ITEM	0	5014	0	EMPTY	
+unassigned	240	EKPO-EXT_RFX_SYSTEM	EKPO-EXT_RFX_SYSTEM	0	5014	0	EMPTY	
+unassigned	241	EKPO-SRM_CONTRACT_ID	EKPO-SRM_CONTRACT_ID	0	5014	0	EMPTY	
+unassigned	242	EKPO-SRM_CONTRACT_ITM	EKPO-SRM_CONTRACT_ITM	0	5014	0	EMPTY	
+unassigned	243	EKPO-BLK_REASON_ID	EKPO-BLK_REASON_ID	0	5014	0	EMPTY	
+unassigned	244	EKPO-BLK_REASON_TXT	EKPO-BLK_REASON_TXT	0	5014	0	EMPTY	
+unassigned	245	EKPO-ITCONS	EKPO-ITCONS	0	5014	0	EMPTY	
+unassigned	246	EKPO-FIXMG	EKPO-FIXMG	567	5014	1	LOST	
+unassigned	247	EKPO-WABWE	EKPO-WABWE	0	5014	0	EMPTY	
+unassigned	248	EKPO-CMPL_DLV_ITM	EKPO-CMPL_DLV_ITM	0	5014	0	EMPTY	
+unassigned	249	EKPO-INCO2_L	EKPO-INCO2_L	55	5014	1	LOST	
+unassigned	250	EKPO-INCO3_L	EKPO-INCO3_L	0	5014	0	EMPTY	
+unassigned	251	EKPO-TC_AUT_DET	EKPO-TC_AUT_DET	0	5014	0	EMPTY	
+unassigned	252	EKPO-MANUAL_TC_REASON	EKPO-MANUAL_TC_REASON	0	5014	0	EMPTY	
+unassigned	253	EKPO-FISCAL_INCENTIVE	EKPO-FISCAL_INCENTIVE	0	5014	0	EMPTY	
+unassigned	254	EKPO-TAX_SUBJECT_ST	EKPO-TAX_SUBJECT_ST	0	5014	0	EMPTY	
+unassigned	255	EKPO-FISCAL_INCENTIVE_ID	EKPO-FISCAL_INCENTIVE_ID	0	5014	0	EMPTY	
+unassigned	256	EKPO-SF_TXJCD	EKPO-SF_TXJCD	0	5014	0	EMPTY	
+unassigned	257	EKPO-/BEV1/NEGEN_ITEM	EKPO-/BEV1/NEGEN_ITEM	0	5014	0	EMPTY	
+unassigned	258	EKPO-/BEV1/NEDEPFREE	EKPO-/BEV1/NEDEPFREE	0	5014	0	EMPTY	
+unassigned	259	EKPO-/BEV1/NESTRUCCAT	EKPO-/BEV1/NESTRUCCAT	0	5014	0	EMPTY	
+unassigned	260	EKPO-ADVCODE	EKPO-ADVCODE	0	5014	0	EMPTY	
+unassigned	261	EKPO-BUDGET_PD	EKPO-BUDGET_PD	0	5014	0	EMPTY	
+unassigned	262	EKPO-EXCPE	EKPO-EXCPE	0	5014	0	EMPTY	
+unassigned	263	EKPO-FMFGUS_KEY	EKPO-FMFGUS_KEY	0	5014	0	EMPTY	
+unassigned	264	EKPO-IUID_RELEVANT	EKPO-IUID_RELEVANT	0	5014	0	EMPTY	
+unassigned	265	EKPO-MRPIND	EKPO-MRPIND	0	5014	0	EMPTY	
+unassigned	266	EKPO-SGT_SCAT	EKPO-SGT_SCAT	0	5014	0	EMPTY	
+unassigned	267	EKPO-SGT_RCAT	EKPO-SGT_RCAT	0	5014	0	EMPTY	
+unassigned	268	EKPO-ZZESTADO	EKPO-ZZESTADO	1710	5014	4	LOST	
+unassigned	269	EKPO-ZZVERSION	EKPO-ZZVERSION	1710	5014	15	LOST	
+unassigned	270	EKPO-ZZMANUAL	EKPO-ZZMANUAL	0	5014	0	EMPTY	
+unassigned	271	EKPO-ZZPROYECTO	EKPO-ZZPROYECTO	0	5014	0	EMPTY	
+unassigned	272	EKPO-ZZIND_PLANO1	EKPO-ZZIND_PLANO1	1687	5014	1	LOST	
+unassigned	273	EKPO-ZZPLANO1	EKPO-ZZPLANO1	216	5014	139	LOST	
+unassigned	274	EKPO-ZZVERPLANO1	EKPO-ZZVERPLANO1	216	5014	9	LOST	
+unassigned	275	EKPO-ZZIND_PLANO2	EKPO-ZZIND_PLANO2	1567	5014	1	LOST	
+unassigned	276	EKPO-ZZPLANO2	EKPO-ZZPLANO2	11	5014	2	LOST	
+unassigned	277	EKPO-ZZVERPLANO2	EKPO-ZZVERPLANO2	1	5014	1	LOST	
+unassigned	278	EKPO-ZZIND_ESPEC1	EKPO-ZZIND_ESPEC1	1709	5014	1	LOST	
+unassigned	279	EKPO-ZZESPECIFICA1	EKPO-ZZESPECIFICA1	325	5014	111	LOST	
+unassigned	280	EKPO-ZZVERSESP1	EKPO-ZZVERSESP1	325	5014	10	LOST	
+unassigned	281	EKPO-ZZIND_ESPEC2	EKPO-ZZIND_ESPEC2	1687	5014	1	LOST	
+unassigned	282	EKPO-ZZESPECIFICA2	EKPO-ZZESPECIFICA2	121	5014	51	LOST	
+unassigned	283	EKPO-ZZVERSESP2	EKPO-ZZVERSESP2	121	5014	8	LOST	
+unassigned	284	EKPO-ZZIND_ESPEC3	EKPO-ZZIND_ESPEC3	1687	5014	1	LOST	
+unassigned	285	EKPO-ZZESPECIFICA3	EKPO-ZZESPECIFICA3	45	5014	20	LOST	
+unassigned	286	EKPO-ZZVERSESP3	EKPO-ZZVERSESP3	45	5014	6	LOST	
+unassigned	287	EKPO-ZZIND_ESPEC4	EKPO-ZZIND_ESPEC4	1687	5014	1	LOST	
+unassigned	288	EKPO-ZZESPECIFICA4	EKPO-ZZESPECIFICA4	13	5014	9	LOST	
+unassigned	289	EKPO-ZZVERSESP4	EKPO-ZZVERSESP4	13	5014	5	LOST	
+unassigned	290	EKPO-ZZIND_ESPEC5	EKPO-ZZIND_ESPEC5	1687	5014	1	LOST	
+unassigned	291	EKPO-ZZESPECIFICA5	EKPO-ZZESPECIFICA5	6	5014	4	LOST	
+unassigned	292	EKPO-ZZVERSESP5	EKPO-ZZVERSESP5	6	5014	2	LOST	
+unassigned	293	EKPO-ZZIND_ESPEC6	EKPO-ZZIND_ESPEC6	1687	5014	1	LOST	
+unassigned	294	EKPO-ZZESPECIFICA6	EKPO-ZZESPECIFICA6	2	5014	2	LOST	
+unassigned	295	EKPO-ZZVERSESP6	EKPO-ZZVERSESP6	2	5014	1	LOST	
+unassigned	296	EKPO-ZZIND_ESPEC7	EKPO-ZZIND_ESPEC7	1687	5014	1	LOST	
+unassigned	297	EKPO-ZZESPECIFICA7	EKPO-ZZESPECIFICA7	1	5014	1	LOST	
+unassigned	298	EKPO-ZZVERSESP7	EKPO-ZZVERSESP7	1	5014	1	LOST	
+unassigned	299	EKPO-ZZIND_ESPEC8	EKPO-ZZIND_ESPEC8	1687	5014	1	LOST	
+unassigned	300	EKPO-ZZESPECIFICA8	EKPO-ZZESPECIFICA8	1	5014	1	LOST	
+unassigned	301	EKPO-ZZVERSESP8	EKPO-ZZVERSESP8	1	5014	1	LOST	
+unassigned	302	EKPO-ZZIND_ESPEC9	EKPO-ZZIND_ESPEC9	1687	5014	1	LOST	
+unassigned	303	EKPO-ZZESPECIFICA9	EKPO-ZZESPECIFICA9	1	5014	1	LOST	
+unassigned	304	EKPO-ZZVERSESP9	EKPO-ZZVERSESP9	1	5014	1	LOST	
+unassigned	305	EKPO-ZZIND_ESPEC10	EKPO-ZZIND_ESPEC10	1687	5014	1	LOST	
+unassigned	306	EKPO-ZZESPECIFICA10	EKPO-ZZESPECIFICA10	1	5014	1	LOST	
+unassigned	307	EKPO-ZZVERSESP10	EKPO-ZZVERSESP10	1	5014	1	LOST	
+unassigned	308	EKPO-ZZFECHA	EKPO-ZZFECHA	0	5014	0	EMPTY	
+unassigned	309	EKPO-ZZHORA	EKPO-ZZHORA	0	5014	0	EMPTY	
+unassigned	310	EKPO-ZZUSUARIO	EKPO-ZZUSUARIO	0	5014	0	EMPTY	
+unassigned	311	EKPO-ESTADO	EKPO-ESTADO	4914	5014	4	LOST	
+unassigned	312	EKPO-VERSION	EKPO-VERSION	4915	5014	25	LOST	
+unassigned	313	EKPO-MANUAL	EKPO-MANUAL	0	5014	0	EMPTY	
+unassigned	314	EKPO-PROYECTO	EKPO-PROYECTO	0	5014	0	EMPTY	
+unassigned	315	EKPO-IND_PLANO1	EKPO-IND_PLANO1	4869	5014	1	LOST	
+unassigned	316	EKPO-PLANO1	EKPO-PLANO1	633	5014	236	LOST	
+unassigned	317	EKPO-VERPLANO1	EKPO-VERPLANO1	633	5014	11	LOST	
+unassigned	318	EKPO-IND_PLANO2	EKPO-IND_PLANO2	4638	5014	1	LOST	
+unassigned	319	EKPO-PLANO2	EKPO-PLANO2	37	5014	3	LOST	
+unassigned	320	EKPO-VERPLANO2	EKPO-VERPLANO2	5	5014	2	LOST	
+unassigned	321	EKPO-IND_ESPECIFICA1	EKPO-IND_ESPECIFICA1	4910	5014	1	LOST	
+unassigned	322	EKPO-ESPECIFICA1	EKPO-ESPECIFICA1	1333	5014	270	LOST	
+unassigned	323	EKPO-VERSESP1	EKPO-VERSESP1	1333	5014	15	LOST	
+unassigned	324	EKPO-IND_ESPECIFICA2	EKPO-IND_ESPECIFICA2	4869	5014	1	LOST	
+unassigned	325	EKPO-ESPECIFICA2	EKPO-ESPECIFICA2	634	5014	162	LOST	
+unassigned	326	EKPO-VERSESP2	EKPO-VERSESP2	634	5014	14	LOST	
+unassigned	327	EKPO-IND_ESPECIFICA3	EKPO-IND_ESPECIFICA3	4867	5014	1	LOST	
+unassigned	328	EKPO-ESPECIFICA3	EKPO-ESPECIFICA3	320	5014	77	LOST	
+unassigned	329	EKPO-VERSESP3	EKPO-VERSESP3	320	5014	7	LOST	
+unassigned	330	EKPO-IND_ESPECIFICA4	EKPO-IND_ESPECIFICA4	4867	5014	1	LOST	
+unassigned	331	EKPO-ESPECIFICA4	EKPO-ESPECIFICA4	131	5014	37	LOST	
+unassigned	332	EKPO-VERSESP4	EKPO-VERSESP4	131	5014	8	LOST	
+unassigned	333	EKPO-IND_ESPECIFICA5	EKPO-IND_ESPECIFICA5	4867	5014	1	LOST	
+unassigned	334	EKPO-ESPECIFICA5	EKPO-ESPECIFICA5	54	5014	18	LOST	
+unassigned	335	EKPO-VERSESP5	EKPO-VERSESP5	54	5014	5	LOST	
+unassigned	336	EKPO-IND_ESPECIFICA6	EKPO-IND_ESPECIFICA6	4867	5014	1	LOST	
+unassigned	337	EKPO-ESPECIFICA6	EKPO-ESPECIFICA6	27	5014	11	LOST	
+unassigned	338	EKPO-VERSESP6	EKPO-VERSESP6	27	5014	3	LOST	
+unassigned	339	EKPO-IND_ESPECIFICA7	EKPO-IND_ESPECIFICA7	4867	5014	1	LOST	
+unassigned	340	EKPO-ESPECIFICA7	EKPO-ESPECIFICA7	14	5014	7	LOST	
+unassigned	341	EKPO-VERSESP7	EKPO-VERSESP7	14	5014	4	LOST	
+unassigned	342	EKPO-IND_ESPECIFICA8	EKPO-IND_ESPECIFICA8	4867	5014	1	LOST	
+unassigned	343	EKPO-ESPECIFICA8	EKPO-ESPECIFICA8	11	5014	5	LOST	
+unassigned	344	EKPO-VERSESP8	EKPO-VERSESP8	11	5014	2	LOST	
+unassigned	345	EKPO-IND_ESPECIFICA9	EKPO-IND_ESPECIFICA9	4867	5014	1	LOST	
+unassigned	346	EKPO-ESPECIFICA9	EKPO-ESPECIFICA9	8	5014	3	LOST	
+unassigned	347	EKPO-VERSESP9	EKPO-VERSESP9	8	5014	1	LOST	
+unassigned	348	EKPO-IND_ESPECIFICA10	EKPO-IND_ESPECIFICA10	4867	5014	1	LOST	
+unassigned	349	EKPO-ESPECIFICA10	EKPO-ESPECIFICA10	8	5014	3	LOST	
+unassigned	350	EKPO-VERSESP10	EKPO-VERSESP10	8	5014	1	LOST	
+unassigned	351	EKPO-FECHA	EKPO-FECHA	0	5014	0	EMPTY	
+unassigned	352	EKPO-HORA	EKPO-HORA	0	5014	0	EMPTY	
+unassigned	353	EKPO-USUARIO	EKPO-USUARIO	0	5014	0	EMPTY	
+unassigned	354	EKPO-ZZPARQUE	EKPO-ZZPARQUE	0	5014	0	EMPTY	
+unassigned	355	EKPO-ZZLGPLA	EKPO-ZZLGPLA	0	5014	0	EMPTY	
+unassigned	356	EKPO-ZZAUFNR	EKPO-ZZAUFNR	0	5014	0	EMPTY	
+unassigned	357	EKPO-ZZMOT_PET	EKPO-ZZMOT_PET	0	5014	0	EMPTY	
+unassigned	358	EKPO-ZZQMNUM	EKPO-ZZQMNUM	0	5014	0	EMPTY	
+unassigned	359	EKPO-ZZSDABW	EKPO-ZZSDABW	0	5014	0	EMPTY	
+unassigned	360	EKPO-ZZKLASSE_D	EKPO-ZZKLASSE_D	0	5014	0	EMPTY	
+unassigned	361	EKPO-ZZTIPO_MAQUINA	EKPO-ZZTIPO_MAQUINA	0	5014	0	EMPTY	
+unassigned	362	EKPO-ZZALTURA_MAT	EKPO-ZZALTURA_MAT	0	5014	0	EMPTY	
+unassigned	363	EKPO-ZZPOS_TRAMO	EKPO-ZZPOS_TRAMO	0	5014	0	EMPTY	
+unassigned	364	EKPO-ZZORIGEN	EKPO-ZZORIGEN	0	5014	0	EMPTY	
+unassigned	365	EKPO-ZZDESTINO	EKPO-ZZDESTINO	0	5014	0	EMPTY	
+unassigned	366	EKPO-ZZEMISION	EKPO-ZZEMISION	0	5014	0	EMPTY	
+unassigned	367	EKPO-ZZESTADO_EMISION	EKPO-ZZESTADO_EMISION	0	5014	0	EMPTY	
+unassigned	368	EKPO-ZZVERS_MAT_EMI	EKPO-ZZVERS_MAT_EMI	0	5014	0	EMPTY	
+unassigned	369	EKPO-ZZEMI_MANUAL	EKPO-ZZEMI_MANUAL	0	5014	0	EMPTY	
+unassigned	370	EKPO-ZZFECHA_MOD_EMI	EKPO-ZZFECHA_MOD_EMI	0	5014	0	EMPTY	
+unassigned	371	EKPO-ZZHORA_MOD_EMI	EKPO-ZZHORA_MOD_EMI	0	5014	0	EMPTY	
+unassigned	372	EKPO-ZZUSUARIO_EMI	EKPO-ZZUSUARIO_EMI	0	5014	0	EMPTY	
+unassigned	373	EKPO-ZZFEC_INI_POS	EKPO-ZZFEC_INI_POS	0	5014	0	EMPTY	
+unassigned	374	EKPO-ZZFEC_FIN_POS	EKPO-ZZFEC_FIN_POS	0	5014	0	EMPTY	
+unassigned	375	EKPO-ZZBANFN	EKPO-ZZBANFN	0	5014	0	EMPTY	
+unassigned	376	EKPO-ZZBNFPO	EKPO-ZZBNFPO	0	5014	0	EMPTY	
+unassigned	377	EKPO-ZZUNIDAD_DIST	EKPO-ZZUNIDAD_DIST	0	5014	0	EMPTY	
+unassigned	378	EKPO-ZZNOACT_PRECIO	EKPO-ZZNOACT_PRECIO	0	5014	0	EMPTY	
+unassigned	379	EKPO-ZZNORMT	EKPO-ZZNORMT	125	5014	41	LOST	
+unassigned	380	EKPO-ZZMAIL	EKPO-ZZMAIL	0	5014	0	EMPTY	
+unassigned	381	EKPO-ZZOBSERV_EMISION	EKPO-ZZOBSERV_EMISION	0	5014	0	EMPTY	
+unassigned	382	EKPO-ZZFL_NO_LOTE	EKPO-ZZFL_NO_LOTE	0	5014	0	EMPTY	
+unassigned	383	EKPO-REFSITE	EKPO-REFSITE	0	5014	0	EMPTY	
+unassigned	384	EKPO-/SAPMP/GPOSE	EKPO-/SAPMP/GPOSE	0	5014	0	EMPTY	
+unassigned	385	EKPO-ANGPN	EKPO-ANGPN	0	5014	0	EMPTY	
+unassigned	386	EKPO-ADMOI	EKPO-ADMOI	0	5014	0	EMPTY	
+unassigned	387	EKPO-ADPRI	EKPO-ADPRI	1	5014	1	LOST	
+unassigned	388	EKPO-LPRIO	EKPO-LPRIO	0	5014	0	EMPTY	
+unassigned	389	EKPO-ADACN	EKPO-ADACN	0	5014	0	EMPTY	
+unassigned	390	EKPO-AFPNR	EKPO-AFPNR	0	5014	0	EMPTY	
+unassigned	391	EKPO-BSARK	EKPO-BSARK	0	5014	0	EMPTY	
+unassigned	392	EKPO-AUDAT	EKPO-AUDAT	0	5014	0	EMPTY	
+unassigned	393	EKPO-ANGNR	EKPO-ANGNR	0	5014	0	EMPTY	
+unassigned	394	EKPO-PNSTAT	EKPO-PNSTAT	0	5014	0	EMPTY	
+unassigned	395	EKPO-ADDNS	EKPO-ADDNS	0	5014	0	EMPTY	
+unassigned	396	EKPO-SERRU	EKPO-SERRU	0	5014	0	EMPTY	
+unassigned	397	EKPO-SERNP	EKPO-SERNP	0	5014	0	EMPTY	
+unassigned	398	EKPO-DISUB_SOBKZ	EKPO-DISUB_SOBKZ	0	5014	0	EMPTY	
+unassigned	399	EKPO-DISUB_PSPNR	EKPO-DISUB_PSPNR	0	5014	0	EMPTY	
+unassigned	400	EKPO-DISUB_KUNNR	EKPO-DISUB_KUNNR	0	5014	0	EMPTY	
+unassigned	401	EKPO-DISUB_VBELN	EKPO-DISUB_VBELN	0	5014	0	EMPTY	
+unassigned	402	EKPO-DISUB_POSNR	EKPO-DISUB_POSNR	0	5014	0	EMPTY	
+unassigned	403	EKPO-DISUB_OWNER	EKPO-DISUB_OWNER	0	5014	0	EMPTY	
+unassigned	404	EKPO-STPAC	EKPO-STPAC	0	5014	0	EMPTY	
+unassigned	405	EKPO-LGBZO	EKPO-LGBZO	0	5014	0	EMPTY	
+unassigned	406	EKPO-LGBZO_B	EKPO-LGBZO_B	0	5014	0	EMPTY	
+unassigned	407	EKPO-ADDRNUM	EKPO-ADDRNUM	0	5014	0	EMPTY	
+unassigned	408	EKPO-CONSNUM	EKPO-CONSNUM	0	5014	0	EMPTY	
+unassigned	409	EKPO-BORGR_MISS	EKPO-BORGR_MISS	0	5014	0	EMPTY	
+unassigned	410	EKPO-REF_ITEM	EKPO-REF_ITEM	0	5014	0	EMPTY	
+unassigned	411	EKPO-SOURCE_ID	EKPO-SOURCE_ID	0	5014	0	EMPTY	
+unassigned	412	EKPO-SOURCE_KEY	EKPO-SOURCE_KEY	0	5014	0	EMPTY	
+unassigned	413	EKPO-PUT_BACK	EKPO-PUT_BACK	0	5014	0	EMPTY	
+unassigned	414	EKPO-POL_ID	EKPO-POL_ID	0	5014	0	EMPTY	
+unassigned	415	EKPO-CONS_ORDER	EKPO-CONS_ORDER	0	5014	0	EMPTY	
+unassigned	416	EKPO-AERO_EQUI	EKPO-AERO_EQUI	5014	5014	1	LOST	
+unassigned	417	EKPO-ZZDISTANCIA	EKPO-ZZDISTANCIA	5014	5014	1	LOST	
+unassigned	418	EKPO-ZZCANTIDAD	EKPO-ZZCANTIDAD	0	5014	0	EMPTY	
+unassigned	419	EKPO-ZZUNIDAD	EKPO-ZZUNIDAD	0	5014	0	EMPTY	
+unassigned	420	EKKO-BSART	EKKO-BSART	5014	5014	3	IN_PACKAGE	purchasing_document_type_code
+unassigned	421	EKKO-BSAKZ	EKKO-BSAKZ	793	5014	1	LOST	
+unassigned	422	EKKO-ERNAM	EKKO-ERNAM	5014	5014	6	LOST	
+unassigned	423	EKKO-PINCR	EKKO-PINCR	5014	5014	1	LOST	
+unassigned	424	EKKO-LPONR	EKKO-LPONR	5014	5014	59	LOST	
+unassigned	425	EKKO-LIFNR	EKKO-LIFNR	5014	5014	14	IN_PACKAGE	vendor_account_number
+unassigned	426	EKKO-SPRAS	EKKO-SPRAS	5014	5014	2	LOST	
+unassigned	427	EKKO-ZTERM	EKKO-ZTERM	5014	5014	5	LOST	
+unassigned	428	EKKO-ZBD1T	EKKO-ZBD1T	5014	5014	4	LOST	
+unassigned	429	EKKO-ZBD2T	EKKO-ZBD2T	5014	5014	1	LOST	
+unassigned	430	EKKO-ZBD3T	EKKO-ZBD3T	5014	5014	1	LOST	
+unassigned	431	EKKO-ZBD1P	EKKO-ZBD1P	5014	5014	1	LOST	
+unassigned	432	EKKO-ZBD2P	EKKO-ZBD2P	5014	5014	1	LOST	
+unassigned	433	EKKO-EKORG	EKKO-EKORG	5014	5014	1	IN_PACKAGE	purchasing_organization_code
+unassigned	434	EKKO-EKGRP	EKKO-EKGRP	5014	5014	6	IN_PACKAGE	purchasing_group_code
+unassigned	435	EKKO-WAERS	EKKO-WAERS	5014	5014	4	IN_PACKAGE	currency_code
+unassigned	436	EKKO-WKURS	EKKO-WKURS	5014	5014	332	LOST	
+unassigned	437	EKKO-KUFIX	EKKO-KUFIX	0	5014	0	EMPTY	
+unassigned	438	EKKO-BEDAT	EKKO-BEDAT	5014	5014	347	IN_PACKAGE	document_date
+unassigned	439	EKKO-KDATB	EKKO-KDATB	0	5014	0	EMPTY	
+unassigned	440	EKKO-KDATE	EKKO-KDATE	0	5014	0	EMPTY	
+unassigned	441	EKKO-BWBDT	EKKO-BWBDT	0	5014	0	EMPTY	
+unassigned	442	EKKO-ANGDT	EKKO-ANGDT	0	5014	0	EMPTY	
+unassigned	443	EKKO-BNDDT	EKKO-BNDDT	0	5014	0	EMPTY	
+unassigned	444	EKKO-GWLDT	EKKO-GWLDT	0	5014	0	EMPTY	
+unassigned	445	EKKO-AUSNR	EKKO-AUSNR	0	5014	0	EMPTY	
+unassigned	446	EKKO-IHRAN	EKKO-IHRAN	0	5014	0	EMPTY	
+unassigned	447	EKKO-IHREZ	EKKO-IHREZ	0	5014	0	EMPTY	
+unassigned	448	EKKO-VERKF	EKKO-VERKF	32	5014	2	LOST	
+unassigned	449	EKKO-TELF1	EKKO-TELF1	32	5014	2	LOST	
+unassigned	450	EKKO-LLIEF	EKKO-LLIEF	0	5014	0	EMPTY	
+unassigned	451	EKKO-ABGRU	EKKO-ABGRU	0	5014	0	EMPTY	
+unassigned	452	EKKO-AUTLF	EKKO-AUTLF	0	5014	0	EMPTY	
+unassigned	453	EKKO-WEAKT	EKKO-WEAKT	0	5014	0	EMPTY	
+unassigned	454	EKKO-RESWK	EKKO-RESWK	4913	5014	5	LOST	
+unassigned	455	EKKO-LBLIF	EKKO-LBLIF	0	5014	0	EMPTY	
+unassigned	456	EKKO-KTWRT	EKKO-KTWRT	5014	5014	1	LOST	
+unassigned	457	EKKO-SUBMI	EKKO-SUBMI	0	5014	0	EMPTY	
+unassigned	458	EKKO-KNUMV	EKKO-KNUMV	4221	5014	384	LOST	
+unassigned	459	EKKO-KALSM	EKKO-KALSM	4221	5014	4	LOST	
+unassigned	460	EKKO-LIFRE	EKKO-LIFRE	96	5014	8	LOST	
+unassigned	461	EKKO-EXNUM	EKKO-EXNUM	0	5014	0	EMPTY	
+unassigned	462	EKKO-UNSEZ	EKKO-UNSEZ	0	5014	0	EMPTY	
+unassigned	463	EKKO-LOGSY	EKKO-LOGSY	0	5014	0	EMPTY	
+unassigned	464	EKKO-UPINC	EKKO-UPINC	5014	5014	1	LOST	
+unassigned	465	EKKO-STAKO	EKKO-STAKO	0	5014	0	EMPTY	
+unassigned	466	EKKO-FRGGR	EKKO-FRGGR	0	5014	0	EMPTY	
+unassigned	467	EKKO-FRGSX	EKKO-FRGSX	0	5014	0	EMPTY	
+unassigned	468	EKKO-FRGKE	EKKO-FRGKE	0	5014	0	EMPTY	
+unassigned	469	EKKO-FRGZU	EKKO-FRGZU	0	5014	0	EMPTY	
+unassigned	470	EKKO-FRGRL	EKKO-FRGRL	0	5014	0	EMPTY	
+unassigned	471	EKKO-LANDS	EKKO-LANDS	5014	5014	1	LOST	
+unassigned	472	EKKO-LPHIS	EKKO-LPHIS	0	5014	0	EMPTY	
+unassigned	473	EKKO-STCEG_L	EKKO-STCEG_L	5014	5014	1	LOST	
+unassigned	474	EKKO-STCEG	EKKO-STCEG	0	5014	0	EMPTY	
+unassigned	475	EKKO-ABSGR	EKKO-ABSGR	0	5014	0	EMPTY	
+unassigned	476	EKKO-ADDNR	EKKO-ADDNR	0	5014	0	EMPTY	
+unassigned	477	EKKO-KORNR	EKKO-KORNR	0	5014	0	EMPTY	
+unassigned	478	EKKO-MEMORY	EKKO-MEMORY	0	5014	0	EMPTY	
+unassigned	479	EKKO-PROCSTAT	EKKO-PROCSTAT	5014	5014	1	LOST	
+unassigned	480	EKKO-RLWRT	EKKO-RLWRT	5014	5014	1	LOST	
+unassigned	481	EKKO-REVNO	EKKO-REVNO	0	5014	0	EMPTY	
+unassigned	482	EKKO-SCMPROC	EKKO-SCMPROC	0	5014	0	EMPTY	
+unassigned	483	EKKO-MEMORYTYPE	EKKO-MEMORYTYPE	0	5014	0	EMPTY	
+unassigned	484	EKKO-RETTP	EKKO-RETTP	0	5014	0	EMPTY	
+unassigned	485	EKKO-MSR_ID	EKKO-MSR_ID	0	5014	0	EMPTY	
+unassigned	486	EKKO-HIERARCHY_EXISTS	EKKO-HIERARCHY_EXISTS	0	5014	0	EMPTY	
+unassigned	487	EKKO-THRESHOLD_EXISTS	EKKO-THRESHOLD_EXISTS	0	5014	0	EMPTY	
+unassigned	488	EKKO-LEGAL_CONTRACT	EKKO-LEGAL_CONTRACT	0	5014	0	EMPTY	
+unassigned	489	EKKO-DESCRIPTION	EKKO-DESCRIPTION	0	5014	0	EMPTY	
+unassigned	490	EKKO-RELEASE_DATE	EKKO-RELEASE_DATE	0	5014	0	EMPTY	
+unassigned	491	EKKO-SHIPCOND	EKKO-SHIPCOND	0	5014	0	EMPTY	
+unassigned	492	EKKO-INCOV	EKKO-INCOV	0	5014	0	EMPTY	
+unassigned	493	EKKO-FORCE_ID	EKKO-FORCE_ID	0	5014	0	EMPTY	
+unassigned	494	EKKO-FORCE_CNT	EKKO-FORCE_CNT	0	5014	0	EMPTY	
+unassigned	495	EKKO-RELOC_ID	EKKO-RELOC_ID	0	5014	0	EMPTY	
+unassigned	496	EKKO-RELOC_SEQ_ID	EKKO-RELOC_SEQ_ID	0	5014	0	EMPTY	
+unassigned	497	EKKO-PLC	EKKO-PLC	0	5014	0	EMPTY	
+unassigned	498	EKKO-SMB	EKKO-SMB	0	5014	0	EMPTY	
+unassigned	499	EKKO-ECC	EKKO-ECC	0	5014	0	EMPTY	
+unassigned	500	EKKO-IPP	EKKO-IPP	0	5014	0	EMPTY	
+unassigned	501	EKKO-CUR	EKKO-CUR	0	5014	0	EMPTY	
+unassigned	502	EKKO-ECO	EKKO-ECO	0	5014	0	EMPTY	
+unassigned	503	EKKO-PCO	EKKO-PCO	0	5014	0	EMPTY	
+unassigned	504	EKKO-DPT	EKKO-DPT	0	5014	0	EMPTY	
+unassigned	505	EKKO-TOP	EKKO-TOP	0	5014	0	EMPTY	
+unassigned	506	EKKO-SUS	EKKO-SUS	0	5014	0	EMPTY	
+unassigned	507	EKKO-PCN	EKKO-PCN	0	5014	0	EMPTY	
+unassigned	508	EKKO-TRU	EKKO-TRU	0	5014	0	EMPTY	
+unassigned	509	EKKO-PCY	EKKO-PCY	0	5014	0	EMPTY	
+unassigned	510	EKKO-PCD	EKKO-PCD	0	5014	0	EMPTY	
+unassigned	511	EKKO-PBN	EKKO-PBN	0	5014	0	EMPTY	
+unassigned	512	EKKO-AMN	EKKO-AMN	0	5014	0	EMPTY	
+unassigned	513	EKKO-DNO	EKKO-DNO	0	5014	0	EMPTY	
+unassigned	514	EKKO-POSTAT	EKKO-POSTAT	0	5014	0	EMPTY	
+unassigned	515	EKKO-POHF_TYPE	EKKO-POHF_TYPE	0	5014	0	EMPTY	
+unassigned	516	EKKO-EQ_EINDT	EKKO-EQ_EINDT	0	5014	0	EMPTY	
+unassigned	517	EKKO-EQ_WERKS	EKKO-EQ_WERKS	0	5014	0	EMPTY	
+unassigned	518	EKKO-FIXPO	EKKO-FIXPO	0	5014	0	EMPTY	
+unassigned	519	EKKO-EKGRP_ALLOW	EKKO-EKGRP_ALLOW	0	5014	0	EMPTY	
+unassigned	520	EKKO-WERKS_ALLOW	EKKO-WERKS_ALLOW	0	5014	0	EMPTY	
+unassigned	521	EKKO-CONTRACT_ALLOW	EKKO-CONTRACT_ALLOW	0	5014	0	EMPTY	
+unassigned	522	EKKO-PSTYP_ALLOW	EKKO-PSTYP_ALLOW	0	5014	0	EMPTY	
+unassigned	523	EKKO-FIXPO_ALLOW	EKKO-FIXPO_ALLOW	0	5014	0	EMPTY	
+unassigned	524	EKKO-KEY_ID_ALLOW	EKKO-KEY_ID_ALLOW	0	5014	0	EMPTY	
+unassigned	525	EKKO-AUREL_ALLOW	EKKO-AUREL_ALLOW	0	5014	0	EMPTY	
+unassigned	526	EKKO-DELPER_ALLOW	EKKO-DELPER_ALLOW	0	5014	0	EMPTY	
+unassigned	527	EKKO-EINDT_ALLOW	EKKO-EINDT_ALLOW	0	5014	0	EMPTY	
+unassigned	528	EKKO-OTB_LEVEL	EKKO-OTB_LEVEL	0	5014	0	EMPTY	
+unassigned	529	EKKO-OTB_COND_TYPE	EKKO-OTB_COND_TYPE	0	5014	0	EMPTY	
+unassigned	530	EKKO-KEY_ID	EKKO-KEY_ID	0	5014	0	EMPTY	
+unassigned	531	EKKO-OTB_VALUE	EKKO-OTB_VALUE	5014	5014	1	LOST	
+unassigned	532	EKKO-OTB_CURR	EKKO-OTB_CURR	0	5014	0	EMPTY	
+unassigned	533	EKKO-OTB_RES_VALUE	EKKO-OTB_RES_VALUE	5014	5014	1	LOST	
+unassigned	534	EKKO-OTB_SPEC_VALUE	EKKO-OTB_SPEC_VALUE	5014	5014	1	LOST	
+unassigned	535	EKKO-SPR_RSN_PROFILE	EKKO-SPR_RSN_PROFILE	0	5014	0	EMPTY	
+unassigned	536	EKKO-BUDG_TYPE	EKKO-BUDG_TYPE	0	5014	0	EMPTY	
+unassigned	537	EKKO-OTB_STATUS	EKKO-OTB_STATUS	0	5014	0	EMPTY	
+unassigned	538	EKKO-OTB_REASON	EKKO-OTB_REASON	0	5014	0	EMPTY	
+unassigned	539	EKKO-CHECK_TYPE	EKKO-CHECK_TYPE	0	5014	0	EMPTY	
+unassigned	540	EKKO-CON_OTB_REQ	EKKO-CON_OTB_REQ	0	5014	0	EMPTY	
+unassigned	541	EKKO-CON_PREBOOK_LEV	EKKO-CON_PREBOOK_LEV	0	5014	0	EMPTY	
+unassigned	542	EKKO-CON_DISTR_LEV	EKKO-CON_DISTR_LEV	0	5014	0	EMPTY	
+unassigned	543	EKKO-FECHCONF_COND	EKKO-FECHCONF_COND	0	5014	0	EMPTY	
+unassigned	544	EKKO-FECHCONF_PED	EKKO-FECHCONF_PED	0	5014	0	EMPTY	

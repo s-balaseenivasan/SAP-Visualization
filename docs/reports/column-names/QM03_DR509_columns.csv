@@ -1,0 +1,295 @@
+list,position,source_heading,sap_technical_name,column_name,repeat_group,repeat_count,occurrence
+,1,Notifctn,QMNUM,notifctn1,notifctn,2,1
+,2,Typ,QMART,typ1,typ,3,1
+,3,Description,QMTXT,description,,1,1
+,4,PrTyp,ARTPR,prtyp,,1,1
+,5,P,PRIOK,p1,p,2,1
+,6,Created by,ERNAM,created_by,,1,1
+,7,On,ERDAT,on,,1,1
+,8,Changed by,AENAM,changed_by,,1,1
+,9,Chngd on,AEDAT,chngd_on,,1,1
+,10,Time,MZEIT,time,,1,1
+,11,Date,QMDAT,date,,1,1
+,12,Report by,QMNAM,report_by,,1,1
+,13,Req. start,STRMN,req_start,,1,1
+,14,Req. time,STRUR,req_time1,req_time,2,1
+,15,Req. End,LTRMN,req_end,,1,1
+,16,Req. time,LTRUR,req_time2,req_time,2,2
+,17,Crcy,WAERS,crcy1,crcy,4,1
+,18,Order,AUFNR,order1,order,3,1
+,19,Ver.,VERID,ver,,1,1
+,20,Material,RM_MATNR,material1,material,2,1
+,21,Plant,RM_WERKS,plant,,1,1
+,22,RS header,SA_AUFNR,rs_header,,1,1
+,23,Material,MATNR,material2,material,2,2
+,24,RevLev,REVLV,revlev,,1,1
+,25,Matl Group,MATKL,matl_group,,1,1
+,26,Prod.hier.,PRDHA,prod_hier,,1,1
+,27,Cri,KZKRI,cri,,1,1
+,28,D,KZDKZ,d1,d,2,1
+,29,Customer,KUNUM,customer1,customer,2,1
+,30,Error,FEKNZ,error,,1,1
+,31,Task,MAKNZ,task,,1,1
+,32,Object number,OBJNR,object_number,,1,1
+,33,Completion,QMDAB,completion,,1,1
+,34,CompTime,QMZAB,comptime,,1,1
+,35,Cat.Prof.,RBNR,cat_prof,,1,1
+,36,OCtPr,RBNRI,octpr,,1,1
+,37,LTx,INDTX,ltx,,1,1
+,38,P,KZMLA,p2,p,2,2
+,39,Orig,HERKZ,orig,,1,1
+,40,Ref. date,BEZDT,ref_date,,1,1
+,41,RfTm,BEZUR,rftm,,1,1
+,42,Vendor,LIFNUM,vendor1,vendor,2,1
+,43,Author,BUNAME,author,,1,1
+,44,Sales Ord.,VBELN,sales_ord1,sales_ord,2,1
+,45,PO number,BSTNK,po_number,,1,1
+,46,PO date,BSTDK,po_date,,1,1
+,47,Dv,SPART,dv,,1,1
+,48,SOrg.,VKORG,sorg,,1,1
+,49,DChl,VTWEG,dchl,,1,1
+,50,Addr. no,ADRNR,addr_no,,1,1
+,51,ChgeTime,AEZEIT,chgetime,,1,1
+,52,CreatTme,ERZEIT,creattme,,1,1
+,53,Plnt,MAWERK,plnt1,plnt,2,1
+,54,CaTypCod,QMKAT,catypcod,,1,1
+,55,Coding,QMGRP,coding,,1,1
+,56,Code,QMCOD,code,,1,1
+,57,Scenario,AUSWIRK,scenario,,1,1
+,58,PtUs,TEILEV,ptus,,1,1
+,59,Insp. Lot,PRUEFLOS,insp_lot,,1,1
+,60,Batch,CHARG,batch,,1,1
+,61,SLoc,LGORTCHARG,sloc1,sloc,2,1
+,62,Vend.Batch,LICHN,vend_batch,,1,1
+,63,Mfr,HERSTELLER,mfr,,1,1
+,64,MPN Mat.,EMATNR,mpn_mat,,1,1
+,65,POrg,EKORG,porg,,1,1
+,66,PGr,BKGRP,pgr,,1,1
+,67,SLoc,LGORTVORG,sloc2,sloc,2,2
+,68,Order,FERTAUFNR,order2,order,3,2
+,69,Plan no.,FERTAUFPL,plan_no,,1,1
+,70,Purch.Doc.,EBELN,purch_doc1,purch_doc,9,1
+,71,Item,EBELP,item1,item,7,1
+,72,MatYr,MJAHR,matyr,,1,1
+,73,Mat. Doc.,MBLNR,mat_doc1,mat_doc,2,1
+,74,Item,MBLPO,item2,item,7,2
+,75,Sales Ord.,LS_KDAUF,sales_ord2,sales_ord,2,2
+,76,Item,LS_KDPOS,item3,item,7,3
+,77,Delivery,LS_VBELN,delivery,,1,1
+,78,Item,LS_POSNR,item4,item,7,4
+,79,Typ,CROBJTY,typ2,typ,3,2
+,80,WorkCtr,ARBPL,workctr,,1,1
+,81,Plnt,ARBPLWERK,plnt2,plnt,2,2
+,82,Rep. Type,FEART,rep_type,,1,1
+,83,Node,PNLKN,node,,1,1
+,84,Qty (int.),MGEIG,qty_int,,1,1
+,85,Qty (ext.),MGFRD,qty_ext,,1,1
+,86,Unit,MGEIN,unit,,1,1
+,87,Ref. qty,BZMNG,ref_qty,,1,1
+,88,CompltQty,RKMNG,compltqty,,1,1
+,89,Retrnd Qty,RGMNG,retrnd_qty,,1,1
+,90,RetDlvryDt,RKDAT,retdlvrydt,,1,1
+,91,Order,COAUFNR,order3,order,3,3
+,92,Reference,QWRNUM,reference,,1,1
+,93,Ref.no.,REFNUM,ref_no,,1,1
+,94,Cust. Mat.,KDMAT,cust_mat,,1,1
+,95,Vend. Mat.,IDNLF,vend_mat,,1,1
+,96,Serial No.,SERIALNR,serial_no,,1,1
+,97,D,KZLOESCH,d2,d,2,2
+,98,Prod.dat,PRODDAT,prod_dat,,1,1
+,99,AD,DEVICEID,ad,,1,1
+,100,SOff.,VKBUR,soff,,1,1
+,101,SGrp,VKGRP,sgrp,,1,1
+,102,C,AUTKZ,c,,1,1
+,103,ID,BEDID,id1,id,3,1
+,104,Counter,BEDZL,counter,,1,1
+,105,OT,PROFIL_TYP,ot,,1,1
+,106,ObjectID,PROFIL_ID,objectid,,1,1
+,107,Handle,HANDLE,handle,,1,1
+,108,TS exist,TSEGFL,ts_exist,,1,1
+,109,Template,TSEGTP,template,,1,1
+,110,Time zone,TZONSO,time_zone,,1,1
+,111,TmeZneOrig,TZONID,tmezneorig,,1,1
+,112,FK,FUNKTION,fk,,1,1
+,113,Install.,/SAPSMOSS/INSTN,install,,1,1
+,114,No.,/SAPSMOSS/MNUMM,no,,1,1
+,115,Op. system,/SAPSMOSS/OSSYS,op_system,,1,1
+,116,DB system,/SAPSMOSS/DBSYS,db_system,,1,1
+,117,Release,/SAPSMOSS/REL,release,,1,1
+,118,Component,/SAPSMOSS/COMP,component,,1,1
+,119,Frontend,/SAPSMOSS/FRONT,frontend,,1,1
+,120,SysType,/SAPSMOSS/SYSTYP,systype,,1,1
+,121,Add-on ID,/SAPSMOSS/ADDID,add_on_id,,1,1
+,122,Add-on rel,/SAPSMOSS/ADDREL,add_on_rel,,1,1
+,123,Time stamp,/SAPSMOSS/TSTMP,time_stamp,,1,1
+,124,Status,/SAPSMOSS/STATUS,status,,1,1
+,125,CD,/SAPSMOSS/ERDAT,cd,,1,1
+,126,CT,/SAPSMOSS/ERZEIT,ct,,1,1
+,127,SAP System,/SAPSMOSS/SYSID,sap_system,,1,1
+,128,Client,/SAPSMOSS/MANDT,client,,1,1
+,129,WBS Elem,PSP_NR,wbs_elem,,1,1
+,130,Estimated,ESTIMATED_COSTS,estimated,,1,1
+,131,Required,CLAIMED_COSTS,required,,1,1
+,132,Accepted,RESULT_COSTS,accepted,,1,1
+,133,Chance,CHANCE,chance,,1,1
+,134,Partner,OPPONENT,partner,,1,1
+,135,CENo,KALNR,ceno,,1,1
+,136,Cstg Var.,KALVAR,cstg_var,,1,1
+,137,Objno.real,OBJNR_REAL,objno_real,,1,1
+,138,AuxAcctAs1,OBJNR_STAT,auxacctas1,,1,1
+,139,Phase,PHASE,phase,,1,1
+,140,Obj. no.,/ISDFPS/OBJNR,obj_no,,1,1
+,141,Log.System,LOGSYSTEM,log_system,,1,1
+,142,Master Eq.,/ISDFPS/MEQUI,master_eq,,1,1
+,143,Typ,SHN_OBJTY,typ3,typ,3,3
+,144,ID,SHN_OBJID,id2,id,3,2
+,145,Func. Loc.,SHN_FUNCT_LOC,func_loc1,func_loc,2,1
+,146,Equipment,SHN_EQUIPMENT,equipment,,1,1
+,147,Origin,SHN_ORIGIN,origin,,1,1
+,148,UII,UII,uii,,1,1
+,149,Failure M,ZZID_MODOFALLO,failure_m,,1,1
+,150,Fail.M.Pos,ZZPOSICION,fail_m_pos,,1,1
+,151,ZZFEC_MARCHA,ZZFEC_MARCHA,zzfec_marcha,,1,1
+,152,ZZGRUA,ZZGRUA,zzgrua,,1,1
+,153,ZZLANZADO,ZZLANZADO,zzlanzado,,1,1
+,154,ZZSITUACION,ZZSITUACION,zzsituacion,,1,1
+,155,ZZCAMPO,ZZCAMPO,zzcampo,,1,1
+,156,ZZPLANTILLA,ZZPLANTILLA,zzplantilla,,1,1
+,157,ZZFEC_CAMBIO,ZZFEC_CAMBIO,zzfec_cambio,,1,1
+,158,ZZFEC_MONT_COMP,ZZFEC_MONT_COMP,zzfec_mont_comp,,1,1
+,159,ZZFEC_NOTIF,ZZFEC_NOTIF,zzfec_notif,,1,1
+,160,ZZFEC_ACEP,ZZFEC_ACEP,zzfec_acep,,1,1
+,161,ZZCERTIFICACION,ZZCERTIFICACION,zzcertificacion,,1,1
+,162,ZZFEC_ENV_CERTIF,ZZFEC_ENV_CERTIF,zzfec_env_certif,,1,1
+,163,ZZFEC_ACEPCERT,ZZFEC_ACEPCERT,zzfec_acepcert,,1,1
+,164,ZZCOST_COMP_N,ZZCOST_COMP_N,zzcost_comp_n,,1,1
+,165,ZZMON_COMP_NUEVO,ZZMON_COMP_NUEVO,zzmon_comp_nuevo,,1,1
+,166,ZZCOST_COMP_DAN,ZZCOST_COMP_DAN,zzcost_comp_dan,,1,1
+,167,ZZMON_COMP_DAN,ZZMON_COMP_DAN,zzmon_comp_dan,,1,1
+,168,ZZCOST_EST_REP,ZZCOST_EST_REP,zzcost_est_rep,,1,1
+,169,ZZMON_EST_REP,ZZMON_EST_REP,zzmon_est_rep,,1,1
+,170,ZZCOST_MANO_OBRA,ZZCOST_MANO_OBRA,zzcost_mano_obra,,1,1
+,171,ZZMON_MANO_OBRA,ZZMON_MANO_OBRA,zzmon_mano_obra,,1,1
+,172,ZZCOST_GRUA,ZZCOST_GRUA,zzcost_grua,,1,1
+,173,ZZMON_GRUA,ZZMON_GRUA,zzmon_grua,,1,1
+,174,ZZCOST_TRANS,ZZCOST_TRANS,zzcost_trans,,1,1
+,175,ZZMON_TRANS,ZZMON_TRANS,zzmon_trans,,1,1
+,176,ZZCOST_MONTAJE,ZZCOST_MONTAJE,zzcost_montaje,,1,1
+,177,ZZMON_MONTAJE,ZZMON_MONTAJE,zzmon_montaje,,1,1
+,178,ZZCOST_ACCES,ZZCOST_ACCES,zzcost_acces,,1,1
+,179,ZZMON_ACCESORIOS,ZZMON_ACCESORIOS,zzmon_accesorios,,1,1
+,180,ZZCOST_FRAN,ZZCOST_FRAN,zzcost_fran,,1,1
+,181,ZZMON_FRAN,ZZMON_FRAN,zzmon_fran,,1,1
+,182,Cost Order,ZAUFNRCO,cost_order,,1,1
+,183,Mat.St.Lc.,ZLGORT_MAT,mat_st_lc,,1,1
+,184,Ass.,ZIMPUT,ass,,1,1
+,185,Stor. Bin,ZLGPLA,stor_bin,,1,1
+,186,Purch.Doc.,ZEBELN_PLATCAP,purch_doc2,purch_doc,9,2
+,187,Purch.Doc.,ZEBELN_CAPPROV,purch_doc3,purch_doc,9,3
+,188,Vendor,ZZLIFNR,vendor2,vendor,2,2
+,189,Purch.Doc.,ZZEBELN,purch_doc4,purch_doc,9,4
+,190,Item,ZZEBELP,item5,item,7,5
+,191,Mat. Doc.,ZZMBLNR,mat_doc2,mat_doc,2,2
+,192,Detec,Z_DETECTADO_POR,detec,,1,1
+,193,Reason,Z_MOTIVO_CIERRE,reason,,1,1
+,194,Purch.Doc.,Z_PED_ENVIO_PROV,purch_doc5,purch_doc,9,5
+,195,Purch.Doc.,Z_PED_RETOR_PROV,purch_doc6,purch_doc,9,6
+,196,Purch.Doc.,Z_PED_GASTO,purch_doc7,purch_doc,9,7
+,197,Prod NC,ZNOCON,prod_nc,,1,1
+,198,ToProdNC,ZNOCONP,toprodnc,,1,1
+,199,Mach. size,ZZMODELOAEROG,mach_size,,1,1
+,200,Proj. def.,ZZPSPNR,proj_def1,proj_def,2,1
+,201,WF Descr.,ZZPOST1,wf_descr,,1,1
+,202,Func. Loc.,ZZTPLNR,func_loc2,func_loc,2,2
+,203,Sever.,ZZSEVERIDAD,sever,,1,1
+,204,Severity,ZZSEVER2,severity,,1,1
+,205,Vendor NC,ZZNCPROV,vendor_nc,,1,1
+,206,Nº 8D,ZZN8D,n_8d,,1,1
+,207,Tec.Assesm,ZZDICTTEC,tec_assesm,,1,1
+,208,Qual. Dec.,ZZDICTCAL,qual_dec,,1,1
+,209,Deleg.,ZZDELEG,deleg,,1,1
+,210,Dec. by,ZZUSRDICT,dec_by,,1,1
+,211,Dec. date,ZZFECDICT,dec_date,,1,1
+,212,Attac.data,ZZDATADJ,attac_data,,1,1
+,213,Customer,ZZKUNNR,customer2,customer,2,2
+,214,Gen.comp.1,ZZCOMPGEN1,gen_comp_1,,1,1
+,215,Gen.comp.2,ZZCOMPGEN2,gen_comp_2,,1,1
+,216,OtherCosts,ZZSIMPLIFICADO,othercosts,,1,1
+,217,Supp.plant,ZZCENTROSUMIN,supp_plant,,1,1
+,218,Supp.comp.,ZZSOCISUMIN,supp_comp,,1,1
+,219,Rev.Start,ZZFECINIDEROG,rev_start,,1,1
+,220,Rev.end d.,ZZFECFINDEROG,rev_end_d,,1,1
+,221,CoCd,ZZBUKRS,cocd,,1,1
+,222,Fin.Pr.PrO,ZZOFPRODTERM,fin_pr_pro,,1,1
+,223,Cost.Type1,ZZTIPOCOSTE1,cost_type1,,1,1
+,224,Cost.Type2,ZZTIPOCOSTE2,cost_type2,,1,1
+,225,Cost Ctr,ZZCECOIMP,cost_ctr,,1,1
+,226,Inv. Type,ZZTIPOREFACT,inv_type,,1,1
+,227,Invoiced T,ZZREFACTURADO,invoiced_t,,1,1
+,228,Cost Yes,ZZCOSTES,cost_yes,,1,1
+,229,ZZINTERNA,ZZINTERNA,zzinterna,,1,1
+,230,8D Prop.,ZZPROPUESTA8D,8d_prop,,1,1
+,231,V.S.Num.,ZZSERPROV,v_s_num,,1,1
+,232,Ref. type,ZZTIPO_REF,ref_type,,1,1
+,233,Shift/Team,ZZTURNOEQUIPO,shift_team,,1,1
+,234,Generic CO,ZZCOGENERICA,generic_co,,1,1
+,235,Def. Cost,ZZCOSTEDEF,def_cost,,1,1
+,236,Crcy,ZZWAERS,crcy2,crcy,4,2
+,237,Copied,ZZCOPIADO,copied,,1,1
+,238,Subtype,ZZSUBTIPO,subtype,,1,1
+,239,Number SEN,ZZTIPORETROFIT,number_sen,,1,1
+,240,S/N comts.,ZZOBSERVNS,s_n_comts,,1,1
+,241,Lay d.area,ZZCAMPA,lay_d_area,,1,1
+,242,Notifctn,ZZG4,notifctn2,notifctn,2,2
+,243,Who,ZZQUIEN,who,,1,1
+,244,Register,ZZREGISTRO,register,,1,1
+,245,Real/Poten,ZZREAL,real_poten,,1,1
+,246,Ecodesign,ZZECODIS,ecodesign,,1,1
+,247,EnergyEffi,ZZEFIENER,energyeffi,,1,1
+,248,Auditor,ZZAUDITOR,auditor,,1,1
+,249,DetectMeth,ZZFORMADETEC,detectmeth,,1,1
+,250,Root cause,ZZCAUSAORIG,root_cause,,1,1
+,251,SEN,ZZSEN,sen,,1,1
+,252,Serv. Note,ZZNS,serv_note,,1,1
+,253,Final Prod,ZZPRODFINAL,final_prod,,1,1
+,254,SAP Vers.,ZZVERSION,sap_vers,,1,1
+,255,ProtN(DDs),ZZPROTOTIPO,protn_dds,,1,1
+,256,Notificati,ZZAVISO_ENCAD,notificati,,1,1
+,257,Linc Notif,ZZENCADENA_AVISO,linc_notif,,1,1
+,258,GHG,ZZGEIS,ghg,,1,1
+,259,Key Docum.,ZZDOC_CLAVE,key_docum,,1,1
+,260,ZZALBARAN_PROV,ZZALBARAN_PROV,zzalbaran_prov,,1,1
+,261,ZZENVIADO_POR,ZZENVIADO_POR,zzenviado_por,,1,1
+,262,Proj. def.,ZZPROJECT,proj_def2,proj_def,2,2
+,263,Purch.Doc.,ZZPURCHASING,purch_doc8,purch_doc,9,8
+,264,Item,ZZPURCHASINGPOS,item6,item,7,6
+,265,Ind.Assmnt,ZZDICTIND,ind_assmnt,,1,1
+,266,FinalAssmn,ZZDICTFINAL,finalassmn,,1,1
+,267,Aff. BOM,ZZESTRUC_A,aff_bom,,1,1
+,268,NC/NCO,ZZNUMBER_DOC,nc_nco,,1,1
+,269,VersionDOC,ZZVERSION_DOC,versiondoc,,1,1
+,270,WF Cat.,ZZCATEGORIA_WF,wf_cat,,1,1
+,271,Urgency,ZZURGENCIA,urgency,,1,1
+,272,ALTAIR 8D,ZZCOD8D_ALTAIR,altair_8d,,1,1
+,273,Cost,ZZCOSTE_NOCASH,cost,,1,1
+,274,Crcy,ZZWAERS_NOCASH,crcy3,crcy,4,3
+,275,Final Deci,ZZDECISION_FINAL,final_deci,,1,1
+,276,ID.,ZZID_CP,id3,id,3,3
+,277,RepHours,ZZHORAS_REPAR,rephours,,1,1
+,278,BUn,ZZUM_HORAS_REPAR,bun,,1,1
+,279,ExtDeliv.,ZZALBARAN,extdeliv,,1,1
+,280,Purch.Doc.,ZZDOC_COMPRAS,purch_doc9,purch_doc,9,9
+,281,Item,ZZPOS_COMPRAS,item7,item,7,7
+,282,Ac.GI date,ZZFEC_MMER_REAL,ac_gi_date,,1,1
+,283,Doc. Date,ZZFEC_DOC_MAT,doc_date,,1,1
+,284,Critical.,ZZCRITICITY,critical,,1,1
+,285,InspType,ZZINSPECCION,insptype,,1,1
+,286,ZZFEC_CREA,ZZFEC_CREA,zzfec_crea,,1,1
+,287,ZZFEC_RECL,ZZFEC_RECL,zzfec_recl,,1,1
+,288,ZZFEC_CIER,ZZFEC_CIER,zzfec_cier,,1,1
+,289,ZZREGION,ZZREGION,zzregion,,1,1
+,290,ZZCOST_PLANI,ZZCOST_PLANI,zzcost_plani,,1,1
+,291,IStd Desc,ZZNORMT,istd_desc,,1,1
+,292,Nonconform,ZZNON_CONF,nonconform,,1,1
+,293,Descriptio,ZZNON_CONF_DESC,descriptio,,1,1
+,294,Crcy,ZZWAERS_COSTPLAN,crcy4,crcy,4,4

@@ -1,0 +1,177 @@
+[project]
+name = "sap-archive-backend"
+version = "0.1.0"
+description = "SAP Historical Data Archive - backend"
+requires-python = ">=3.12"
+
+# Runtime dependencies, pinned to the versions actually verified by the
+# 458-test suite. Not upgraded as part of Wave 1.6: the brief forbids
+# unrelated major upgrades.
+dependencies = [
+    "fastapi==0.141.1",
+    "starlette==1.6.0",
+    "pydantic==2.13.4",
+    "sqlalchemy==2.0.54",
+    "psycopg==3.3.4",
+    "alembic==1.20.0",
+    "uvicorn==0.52.4",
+    # Password hashing for local authentication (B2). Argon2id via the
+    # RFC 9106 low-memory profile; measured 73 ms hash / 52 ms verify on
+    # the development machine. Declared here because app/auth/passwords.py
+    # imports it at runtime - an undeclared runtime dependency is invisible
+    # to pip-audit, which is how it escaped the first scan (2026-12-05).
+    "argon2-cffi==25.1.0",
+    # Excel export (Q21). Declared for the same reason argon2-cffi is:
+    # app/export/writer.py imports it at runtime, and an undeclared
+    # runtime dependency is invisible to pip-audit.
+    "openpyxl==3.1.5",
+    # PDF export (printable view). app/export/pdf_writer.py imports it at
+    # runtime; its own dependencies (fonttools, Pillow, defusedxml) come
+    # with it. 2.8.8: 2.8.7 carries CVE-2026-114609/114610 (pip-audit 2026-12-10).
+    "fpdf2==2.8.8",
+    # Imported DIRECTLY by app/export/pdf_writer.py (glyph coverage), so
+    # declared rather than left to arrive as fpdf2's dependency.
+    "fonttools==4.63.0",
+    # Imported by app/api/main.py for the connection pool and found
+    # UNDECLARED 2026-12-10 - invisible to every earlier pip-audit run.
+    "psycopg-pool==3.3.1",
+]
+
+[project.optional-dependencies]
+# Already installed and exercised locally.
+test = [
+    "pytest==9.1.1",
+    "httpx==0.28.1",
+    # Reads exported PDFs back in tests/unit/test_export_pdf.py.
+    "pypdf==6.21.4",
+]
+# Exactly pinned for the same reason runtime dependencies are (ADR-037): a
+# `>=` range lets CI install a newer linter and fail on rules that were
+# never run locally, which is a build that breaks without anyone changing
+# the code. The versions below are the ones the Wave 1.6 results were
+# measured with - ruff 0.17.6 "All checks passed", mypy 2.4.1 "no issues
+# in 24 source files", bandit 1.9.4 "0 HIGH".
+# Upgrading a linter is deliberate work: bump the pin, run it, fix or
+# document what it finds. See docs/dependency-management.md.
+quality = [
+    "pytest-cov==7.1.0",
+    "ruff==0.17.6",
+    "mypy==2.4.1",
+]
+security = [
+    "bandit==1.9.4",
+    "detect-secrets==1.5.0",
+    # EXECUTED 2026-12-05 for the first time, in an isolated virtual
+    # environment: 40 packages scanned, 0 vulnerabilities. Now pinned to
+    # the version that produced that result, for the same reason every
+    # other tool here is pinned (ADR-037) - a newer scanner can report
+    # differently, and a gate that changes without a code change is not a
+    # gate. See docs/reports/pip-audit-2026-12-05.md.
+    "pip-audit==2.10.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Markers are declared so an unknown marker is an ERROR, not a warning -
+# a typo in a marker would otherwise silently exclude tests from a gate.
+addopts = "--strict-markers --strict-config -ra"
+markers = [
+    "unit: fast, no external dependencies",
+    "api: FastAPI request/response behaviour",
+    "integration: crosses a component boundary",
+    "database: requires PostgreSQL",
+    "security: authorisation, isolation, redaction, injection",
+    "migration: Alembic revisions and schema state",
+    "reconciliation: financial correctness",
+    "performance: timing-sensitive; excluded from fast runs",
+    "e2e: end-to-end via a browser",
+    "slow: takes more than ~5 seconds",
+    "rls: row-level security enforcement and bypass prevention (R-03/R-52/R-53)",
+    "benchmark: measured performance runs; never part of the gate",
+    "planned: a documented future scenario, NOT a passing test (ADR-040). Deselected by default.",
+]
+filterwarnings = [
+    "error::SyntaxWarning",
+]
+
+[tool.coverage.run]
+source = ["app"]
+branch = true
+omit = ["*/tests/*", "*/alembic/versions/*"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
+# Measured baseline at the close of Phase 1 Wave 1.6 is 92% (523 tests).
+# The gate sits 4 points below the measurement: high enough that a real
+# regression trips it, loose enough that ordinary refactoring does not.
+# Raise it when the measurement rises; never lower it to make a build pass.
+fail_under = 88
+exclude_lines = [
+    "pragma: no cover",
+    "raise NotImplementedError",
+    "if TYPE_CHECKING:",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+exclude = ["alembic/versions"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "S", "C4", "SIM"]
+ignore = [
+    "S101",   # assert: used throughout the test suite
+    "E501",   # line length handled by the formatter
+    # UP042 wants `StrEnum` instead of `(str, Enum)`. Declined deliberately:
+    # `StrEnum` changes `str(member)` from "Category.DB_001" to "DB_001".
+    # `Category` values appear in API error responses and `Status` values in
+    # health output, so that is a wire-format change, not a style change.
+    # Revisit only with a test asserting the serialised form before and after.
+    "UP042",
+    # SIM102/SIM103 collapse nested conditionals. The nesting in
+    # `selection/modes.py` and `selection/fiscal.py` mirrors the SAP
+    # selection-screen rules it validates (mode, then field state, then
+    # value), and each branch carries its own comment. Collapsing them
+    # would make the validation rules harder to check against the spec.
+    "SIM102",
+    "SIM103",
+]
+
+[tool.ruff.lint.per-file-ignores]
+# Tests: `S` (security) findings are about test fixtures, not shipped code;
+# `E741` allows `l` in list comprehensions over psql output lines.
+"tests/*" = ["S", "B011", "E741"]
+# migrate_cli invokes psql with a fixed argv list and no shell. The database
+# name is operator-supplied and independently checked against
+# PROTECTED_DATABASES, so S603 is accepted here and nowhere else (ADR-039).
+"app/db/migrate_cli.py" = ["S603"]
+# `Status.PASS = "pass"` is a health-check verdict, not a credential.
+"app/core/health.py" = ["S105"]
+
+[tool.mypy]
+python_version = "3.12"
+warn_unused_configs = true
+warn_redundant_casts = true
+warn_unused_ignores = false
+ignore_missing_imports = true
+exclude = ["alembic/versions"]
+
+[tool.bandit]
+exclude_dirs = ["tests", "alembic/versions"]
+# Reviewed exclusions. Each was examined rather than waved through; the
+# reasoning is in docs/quality-gate-policy.md and the CI job fails on any
+# HIGH-severity finding regardless of this list.
+#
+#   B105 - `Status.PASS = "pass"` in core/health.py is a health verdict.
+#   B404/B603 - migrate_cli invokes psql with a fixed argv list, no shell.
+#               The database name is operator-supplied and independently
+#               checked against PROTECTED_DATABASES (ADR-039).
+#   B608 - query_builder.py interpolates *identifiers* only, each one
+#          validated by `_IDENT` (^[a-z_][a-z0-9_]{0,62}$); all values are
+#          bound parameters. Verified against a 15-case injection corpus in
+#          tests/unit/test_selection_engine.py::TestIdentifierWhitelist -
+#          14 of 15 rejected, the 15th being a legitimate 63-char
+#          identifier. Removing this exclusion requires re-running that
+#          corpus, not editing this comment.
+skips = ["B105", "B404", "B603", "B608"]

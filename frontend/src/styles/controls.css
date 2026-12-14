@@ -1,0 +1,25 @@
+/* =========================================================================================
+   DROPDOWNS (<select>) - one look across the application.
+
+   Measured 2026-12-10: every dropdown drew the operating system's own heavy black arrow,
+   which matches nothing else in the interface (the app's icons are thin outline strokes),
+   and differed per browser. The arrow below is the app's own `chevron-down` path from
+   components/Icons.tsx. The OPEN list of options is still drawn by the browser: that part
+   cannot be styled reliably, and a native list keeps keyboard and screen-reader behaviour.
+
+   `data:` images are permitted by the page's CSP (img-src 'self' data: blob:).
+   ========================================================================================= */
+select:not([multiple]):not([size]) {
+  appearance: none;
+  padding-inline-end: calc(var(--space-6) + 16px);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235b6779' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right var(--space-4) center;
+  background-size: 14px 14px;
+  cursor: pointer;
+}
+select:not([multiple]):not([size]):disabled { cursor: not-allowed; opacity: 0.6; }
+/* Windows high-contrast mode removes background images: give the arrow back. */
+@media (forced-colors: active) {
+  select:not([multiple]):not([size]) { appearance: auto; background-image: none; }
+}

@@ -1,0 +1,53 @@
+==============================================================================
+CROSS-T-CODE COLUMN MATCHING REPORT
+==============================================================================
+Datasets inspected          : 15
+Source column instances     : 2312
+Source schema versions      : 15 (one layout each, 15 distinct fingerprints)
+APPROVED business concepts  : 8
+Rosetta label->field entries: 244  (ambiguous: 29)
+
+BY RULE      A=17  B=34  C=2069  D=192
+BY STATUS    PENDING=192  PROVISIONAL=2120
+APPROVED mappings           : 0  (none authorised; approval is a separate privileged act)
+
+dataset        cols    A    B    C    D  PROV  PEND  coverage  production
+------------------------------------------------------------------------------
+CJI3_1885        89    0    4   65   20    69    20     4.5%   BLOCKED
+CJI3_6400       114    5    0  109    0   114     0     4.4%   not eligible
+FBL1N_6400      177    0    5  141   31   146    31     2.8%   BLOCKED
+FBL3N_1885      178    0    5  141   32   146    32     2.8%   BLOCKED
+FBL5N_1885      177    6    0  171    0   177     0     3.4%   not eligible
+KE5Z_6400        98    6    0   92    0    98     0     6.1%   not eligible
+KSB1_1885       130    0    5  114   11   119    11     3.8%   BLOCKED
+MB51_1885       201    0    4  185   12   189    12     2.0%   BLOCKED
+MB51_6400        68    0    5   47   16    52    16     7.4%   BLOCKED
+ME2J_1885       124    0    0   98   26    98    26     0.0%   BLOCKED
+ME2K_6400       122    0    3  113    6   116     6     2.5%   BLOCKED
+ME2M_1885       615    0    2  609    4   611     4     0.3%   BLOCKED
+ME2N_1885        69    0    0   66    3    66     3     0.0%   BLOCKED
+ME2N_6400        83    0    1   51   31    52    31     1.2%   BLOCKED
+QM03_DR509       67    0    0   67    0    67     0     0.0%   not eligible
+
+PENDING (ambiguous) columns: 192
+First 14:
+  CJI3_1885    col    2 'WBS Element'                    label 'WBS Element' maps to ['PROJK', 'PSPPP'] in sibling datasets; a 
+  CJI3_1885    col    5 'Fiscal Year'                    label 'Fiscal Year' maps to ['GJAHR', 'RYEAR'] in sibling datasets; a 
+  CJI3_1885    col   15 'Document Number'                label 'Document Number' maps to ['BELNR', 'DOCNR'] in sibling datasets
+  CJI3_1885    col   21 'Name of offsetting account'     label 'Name of offsetting account' appears at positions [21, 75] of th
+  CJI3_1885    col   22 'Value date'                     label 'Value date' maps to ['VALUT', 'WSDAT'] in sibling datasets; a s
+  CJI3_1885    col   24 'User Name'                      label 'User Name' maps to ['USNAM', 'U_SNAME', 'U_USNAM'] in sibling d
+  CJI3_1885    col   26 'Purchasing Document'            label 'Purchasing Document' maps to ['EBELN', 'U_EBELN'] in sibling da
+  CJI3_1885    col   28 'Posting row'                    label 'Posting row' appears at positions [28, 55] of this layout; whic
+  CJI3_1885    col   31 'Object type'                    label 'Object type' appears at positions [31, 65] of this layout; whic
+  CJI3_1885    col   34 'Partner object type'            label 'Partner object type' appears at positions [34, 73] of this layo
+  CJI3_1885    col   43 'Document type'                  label 'Document type' maps to ['BLART', 'DOCCT', 'DOCTY'] in sibling d
+  CJI3_1885    col   47 'Reference Transact.'            label 'Reference Transact.' maps to ['AWTYP', 'U_AWTYP'] in sibling da
+  CJI3_1885    col   55 'Posting row'                    label 'Posting row' appears at positions [28, 55] of this layout; whic
+  CJI3_1885    col   56 'Item'                           label 'Item' maps to ['EBELP', 'U_EBELP', 'VBELP'] in sibling datasets
+
+Semantic collisions among APPROVED concepts: 0
+
+PRODUCTION ELIGIBILITY: 0 of 15 datasets.
+  No mapping is APPROVED, so no dataset is production-eligible.
+  A dataset with PENDING columns is BLOCKED, not silently reduced.

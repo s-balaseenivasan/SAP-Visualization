@@ -1,0 +1,31 @@
+table,ordinal,package_name,sap_field,sap_heading,postgres_type,filled,rows,metadata_filled,proposed_name,basis,other_approved_names,recommended_name,reason
+mkvz_purchasing_list,1,id,,,bigint,11712,11712,,id,PACKAGE_EVIDENCE,,id,package provenance column; no SAP field
+mkvz_purchasing_list,2,vendor,LIFNR,Vendor,varchar(16),11712,11712,11712,vendor_code,APPROVED_REGISTRY,,vendor_code,owner-prescribed under Q17 (LIFNR -> vendor_code)
+mkvz_purchasing_list,3,name_of_vendor,NAME1,Name of vendor,varchar(64),11712,11712,11712,name_of_vendor,PACKAGE,,vendor_name,APPROVED_REUSE: vendor_name is the name for the vendor's name in ME2J/ME2K/ME2M/ME2N
+mkvz_purchasing_list,4,street,STRAS,Street,varchar(64),11588,11712,11588,street,PACKAGE,,street,package name is already a clear English business name
+mkvz_purchasing_list,5,country,LAND1,Country,varchar(16),11712,11712,11712,country,PACKAGE,,country_code,"the value is a code (IN, DE); a bare ""country"" reads as a name"
+mkvz_purchasing_list,6,postal_code,PSTLZ,Postal Code,varchar(32),11591,11712,11591,postal_code,PACKAGE,,postal_code,package name is already a clear English business name
+mkvz_purchasing_list,7,city,ORT01,City,varchar(64),11533,11712,11533,city,PACKAGE,,city,package name is already a clear English business name
+mkvz_purchasing_list,8,account_group,KTOKK,Account group,varchar(16),11712,11712,11712,account_group,PACKAGE,,vendor_account_group_code,"KTOKK is the VENDOR account group, and the value is a code"
+mkvz_purchasing_list,9,central_purchasing_block,SPERM,Central purchasing block,varchar(16),833,11712,833,central_purchasing_block,PACKAGE,,central_purchasing_block,package name is already a clear English business name
+mkvz_purchasing_list,10,central_deletion_flag,LOEVM,Central deletion flag,varchar(16),10,11712,10,central_deletion_flag,PACKAGE,,central_deletion_flag,package name is already a clear English business name
+mkvz_purchasing_list,11,purchasing_block_for_purchasing_organization,SPERM_LFM1,Purch. block for purchasing organization,varchar(16),576,11712,576,purchasing_block_for_purchasing_organization,PACKAGE,,purchasing_organization_purchasing_block,"same meaning, shorter; groups with the other purchasing_organization_* columns"
+mkvz_purchasing_list,12,delete_flag_for_purchasing_organization,LOEVM_LFM1,Delete flag for purchasing organization,varchar(16),2,11712,2,delete_flag_for_purchasing_organization,PACKAGE,,purchasing_organization_deletion_flag,consistent with central_deletion_flag
+mkvz_purchasing_list,13,order_currency,WAERS,Order currency,varchar(3),11156,11712,11156,transaction_currency_code,APPROVED_REGISTRY,,order_currency,"REJECTS the registry pick transaction_currency_code: in MKVZ, WAERS (LFM1) is the vendor's default PO currency, not a transaction's. Ends in _currency so the currency-companion rule recognises it. ISO; RMB->CNY with source_currency_code kept (Q19)"
+mkvz_purchasing_list,14,terms_of_payment,ZTERM,Terms of Payment,varchar(16),11156,11712,11156,payment_terms_key,APPROVED_REUSE_CONFLICT,payt (0036_per_tcode_fact_tables); terms_of_payment (0036_per_tcode_fact_tables),payment_terms_key,APPROVED_REUSE: the live FBL1N/FBL3N/FBL5N name for ZTERM (0061). payt/terms_of_payment come from superseded 0036
+mkvz_purchasing_list,15,purchasing_organization,EKORG,Purch. Organization,varchar(16),11712,11712,11712,purchasing_organization_code,APPROVED_REUSE,,purchasing_organization_code,name already approved for this SAP field
+mkvz_purchasing_list,16,purchasing_organization_description,EKOTX,Purch. Org. Descr.,varchar(32),11712,11712,11712,purchasing_organization_description,PACKAGE,,purchasing_organization_description,package name is already a clear English business name
+mkvz_purchasing_list,17,incoterms,INCO1,Incoterms,varchar(16),1775,11712,1775,incoterms,PACKAGE,,incoterms_code,APPROVED_REUSE: ME2K's name for INCO1
+mkvz_purchasing_list,18,incoterms_part_2,INCO2,Incoterms (Part 2),varchar(64),1775,11712,1775,incoterms_part_2,PACKAGE,,incoterms_part_2,package name is already a clear English business name
+mkvz_purchasing_list,19,telephone,TELF1,Telephone,varchar(32),1321,11712,1321,telephone,PACKAGE,,telephone_number,the value is a number
+mkvz_purchasing_list,20,search_term,SORTL,Search term,varchar(32),10399,11712,10399,search_term,PACKAGE,,search_term,package name is already a clear English business name
+mkvz_purchasing_list,21,block_function,SPERQ,Block function,varchar(16),965,11712,965,block_function,PACKAGE,,block_function,package name is already a clear English business name
+mkvz_purchasing_list,22,one_time_account,XCPDK,One-time account,varchar(16),0,11712,0,one_time_account,PACKAGE,,one_time_account,"package name is already a clear English business name; EMPTY in all 11,712 rows"
+mkvz_purchasing_list,23,minimum_order_value,MINBW,Minimum order value,"numeric(15,2)",11712,11712,11712,minimum_order_value,PACKAGE,,minimum_order_value,"an amount in order_currency; type widened to numeric(23,2) per the amount standard"
+mkvz_purchasing_list,24,salesperson,VERKF,Salesperson,varchar(64),1558,11712,1558,salesperson,PACKAGE,,salesperson,package name is already a clear English business name
+mkvz_purchasing_list,25,reference_purchasing_organization,EKORZ,Reference Purchasing Org.,varchar(16),0,11712,0,reference_purchasing_organization,PACKAGE,,reference_purchasing_organization,"package name is already a clear English business name; EMPTY in all 11,712 rows"
+mkvz_purchasing_list,26,number_of_purchasing_organizations,AZEKORG,Number of Purchasing Organizations,integer,11712,11712,11712,number_of_purchasing_organizations,PACKAGE,,number_of_purchasing_organizations,package name is already a clear English business name
+mkvz_purchasing_list,27,source_file_name,,,varchar(64),11712,11712,,source_file_name,PACKAGE_EVIDENCE,,source_file_name,package provenance column; no SAP field
+mkvz_purchasing_list,28,source_row_number,,,integer,11712,11712,,source_row_number,PACKAGE_EVIDENCE,,source_row_number,package provenance column; no SAP field
+mkvz_purchasing_list,29,source_currency_code,,,varchar(3),27,11712,,source_currency_code,PACKAGE_EVIDENCE,,source_currency_code,package provenance column; no SAP field
+mkvz_purchasing_list,30,created_at,,,timestamptz,11712,11712,,created_at,PACKAGE_EVIDENCE,,created_at,package provenance column; no SAP field

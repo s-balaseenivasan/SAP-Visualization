@@ -1,0 +1,244 @@
+target_table,sap_table,sap_field,proposed_name,basis,sap_heading_in_archive,sap_type,length,populated_rows,of_rows,distinct_values,note,owner_decision_2026_12_09
+me2k (items with account assignment),EKPO,AEDAT,item_changed_on_date,PROPOSED_COLLISION_RENAME,On | Chngd on | Changed on | Created on,DATS,8,3705,3705,616,"Approved 'created_on_date' is already the layout 'Created on' column, measured = EKKN-AEDAT in 3,705/3,705 rows; EKPO-AEDAT differs (equal in 2,811 of 3,705), so it needs its own name",ACCEPT_AFTER_COLLISION_CHECK
+me2k (items with account assignment),EKPO,TXZ01,item_table_short_text,PROPOSED_COLLISION_RENAME,Short Text,CHAR,40,3703,3705,2338,"The package already stores this field as item_short_text, from the layout 'Short Text' column; this keeps the EKPO copy as delivered: TABs inside 5 texts, and empty in 2 rows where the layout column is filled",ACCEPT_AFTER_COLLISION_CHECK
+me2k (items with account assignment),EKPO,IDNLF,vendor_material_number,PROPOSED_SAP_STANDARD,,CHAR,35,1,3705,1,,ACCEPT
+me2k (items with account assignment),EKPO,NETWR,item_net_order_value_amount,PROPOSED_COLLISION_RENAME,Net Value | Net Order Value,CURR,"13,15",3705,3705,1999,"layout 'Net Value' (approved net_order_value_amount) is EKKN-NETWR, equal in 3,705/3,705 rows; EKPO-NETWR equal in 0",ACCEPT_AFTER_COLLISION_CHECK
+me2k (items with account assignment),EKPO,BRTWR,gross_order_value,PROPOSED_SAP_STANDARD,,CURR,13,3705,3705,1999,,ACCEPT
+me2k (items with account assignment),EKPO,PRSDR,print_price_indicator,PROPOSED_SAP_STANDARD,,CHAR,1,3705,3705,1,,ACCEPT
+me2k (items with account assignment),EKPO,UEBTO,overdelivery_tolerance_percent,PROPOSED_SAP_STANDARD,Overdeliv. Tol. | Overdeliv. Tolerance,DEC,3,3705,3705,2,,ACCEPT
+me2k (items with account assignment),EKPO,ELIKZ,delivery_completed_indicator,APPROVED_OTHER,Deliv. Compl.,CHAR,1,2984,3705,1,,ACCEPT
+me2k (items with account assignment),EKPO,EREKZ,final_invoice_indicator,PROPOSED_SAP_STANDARD,,CHAR,1,1,3705,1,,ACCEPT
+me2k (items with account assignment),EKPO,KZVBR,consumption_posting_indicator,APPROVED_OTHER,Consumption,CHAR,1,3705,3705,2,,ACCEPT
+me2k (items with account assignment),EKPO,WEPOS,goods_receipt_indicator,PROPOSED_SAP_STANDARD,Confirm status,CHAR,1,3705,3705,1,,ACCEPT
+me2k (items with account assignment),EKPO,REPOS,invoice_receipt_indicator,PROPOSED_SAP_STANDARD,Invoice Receipt,CHAR,1,3705,3705,1,,ACCEPT
+me2k (items with account assignment),EKPO,WEBRE,gr_based_invoice_verification_indicator,PROPOSED_SAP_STANDARD,GR-Based Inv. Verif.,CHAR,1,3705,3705,1,,ACCEPT
+me2k (items with account assignment),EKPO,NAVNW,item_non_deductible_amount,PROPOSED_COLLISION_RENAME,Non-deductible,CURR,13,3705,3705,125,"layout 'Non-deductible' (approved non_deductible_amount) is EKKN-NAVNW, equal in 3,705/3,705 rows; EKPO-NAVNW differs in 209",ACCEPT_AFTER_COLLISION_CHECK
+me2k (items with account assignment),EKPO,PRDAT,price_determination_date,PROPOSED_SAP_STANDARD,Valid to,DATS,8,3705,3705,581,,ACCEPT
+me2k (items with account assignment),EKPO,EFFWR,effective_value,PROPOSED_SAP_STANDARD,,CURR,13,3705,3705,2003,,ACCEPT
+me2k (items with account assignment),EKPO,XOBLR,affects_commitments_indicator,PROPOSED_SAP_STANDARD,,CHAR,1,3415,3705,1,,ACCEPT
+me2k (items with account assignment),EKPO,ADRNR,manual_delivery_address_number,PROPOSED_SAP_STANDARD,Address | Sold-to address,CHAR,10,2513,3705,760,,ACCEPT
+me2k (items with account assignment),EKPO,STAFO,statistics_update_group,PROPOSED_SAP_STANDARD,Update group,CHAR,6,3705,3705,1,,ACCEPT
+me2k (items with account assignment),EKPO,MEPRF,pricing_date_control,PROPOSED_SAP_STANDARD,Pricing Date Control,CHAR,1,3705,3705,2,,ACCEPT
+me2k (items with account assignment),EKPO,STAPO,statistical_item_indicator,PROPOSED_SAP_STANDARD,,CHAR,1,180,3705,1,,ACCEPT
+me2k (items with account assignment),EKPO,DRUHR,last_transmission_time,PROPOSED_SAP_STANDARD,,TIMS,6,3705,3705,1,,ACCEPT
+me2k (items with account assignment),EKPO,EBONF,subsequent_settlement_relevant_indicator,PROPOSED_SAP_STANDARD,No Subsequent Sett.,CHAR,1,3705,3705,1,,ACCEPT
+me2k (items with account assignment),EKPO,KZWI6,pricing_subtotal_6,PROPOSED_SAP_STANDARD,Subtotal 6,CURR,13,3705,3705,1640,,ACCEPT
+me2k (items with account assignment),EKPO,J_1BNBM,tax_control_code,PROPOSED_UNCERTAIN,NCM Code,CHAR,16,3384,3705,1,,HOLD
+me2k (items with account assignment),EKPO,J_1BMATUSE,material_usage_code,PROPOSED_SAP_STANDARD,,CHAR,1,2267,3705,1,,ACCEPT
+me2k (items with account assignment),EKPO,J_1BMATORG,material_origin_code,PROPOSED_SAP_STANDARD,,CHAR,1,2267,3705,1,,ACCEPT
+me2k (items with account assignment),EKPO,J_1BINDUST,material_cfop_category_code,PROPOSED_SAP_STANDARD,,CHAR,2,2267,3705,1,,ACCEPT
+me2k (items with account assignment),EKPO,BONBA,rebate_basis_1,PROPOSED_SAP_STANDARD,,CURR,13,3705,3705,1958,,ACCEPT
+me2k (items with account assignment),EKPO,AFNAM,requisitioner_name,PROPOSED_SAP_STANDARD,Requisnr.,CHAR,12,3704,3705,1233,,ACCEPT
+me2k (items with account assignment),EKPO,TZONRC,delivery_time_zone,PROPOSED_SAP_STANDARD,,CHAR,6,3705,3705,2,,ACCEPT
+me2k (items with account assignment),EKPO,IPRKZ,shelf_life_period_indicator,PROPOSED_SAP_STANDARD,Period Ind. for SLED,CHAR,1,3705,3705,1,,ACCEPT
+me2k (items with account assignment),EKPO,CCOMP,stock_transfer_posting_logic,PROPOSED_SAP_STANDARD,,CHAR,1,4,3705,1,,ACCEPT
+me2k (items with account assignment),EKPO,ZZNORMT,custom_industry_standard_description,PROPOSED_CUSTOM_FIELD,,CHAR,18,352,3705,41,,HOLD
+me2k (items with account assignment),EKPO,ZZMAIL,custom_email,PROPOSED_CUSTOM_FIELD,,CHAR,241,3366,3705,25,,HOLD
+me2k (items with account assignment),EKKO,ERNAM,created_by_username,APPROVED_OTHER,Created by | Entered by | SAP Username,CHAR,12,3705,3705,12,,ACCEPT
+me2k (items with account assignment),EKKO,PINCR,item_number_interval,PROPOSED_SAP_STANDARD,,NUMC,5,3705,3705,1,,ACCEPT
+me2k (items with account assignment),EKKO,LPONR,last_item_number,PROPOSED_SAP_STANDARD,,NUMC,5,3705,3705,29,,ACCEPT
+me2k (items with account assignment),EKKO,LIFNR,vendor_code,APPROVED_OTHER,Vendor | Supplier | Vendor Number,CHAR,10,3705,3705,149,,ACCEPT
+me2k (items with account assignment),EKKO,SPRAS,language_code,PROPOSED_SAP_STANDARD,Language Key,LANG,1,3705,3705,2,,ACCEPT
+me2k (items with account assignment),EKKO,ZTERM,payment_terms_code,PROPOSED_SAP_STANDARD,PayT | Terms of Payment,CHAR,4,3701,3705,11,,ACCEPT
+me2k (items with account assignment),EKKO,ZBD1T,cash_discount_days_1,PROPOSED_SAP_STANDARD,Day1 | Days 1,DEC,3,3705,3705,9,,ACCEPT
+me2k (items with account assignment),EKKO,WKURS,exchange_rate,PROPOSED_SAP_STANDARD,Exch. Rate,DEC,9,3705,3705,70,,ACCEPT
+me2k (items with account assignment),EKKO,IHREZ,vendor_reference,PROPOSED_SAP_STANDARD,Your Reference,CHAR,12,3705,3705,12,,ACCEPT
+me2k (items with account assignment),EKKO,VERKF,vendor_salesperson,PROPOSED_SAP_STANDARD,,CHAR,30,23,3705,5,,ACCEPT
+me2k (items with account assignment),EKKO,TELF1,vendor_telephone,PROPOSED_SAP_STANDARD,Telephone | Telephone 1,CHAR,16,14,3705,4,,ACCEPT
+me2k (items with account assignment),EKKO,RESWK,supplying_plant_code,PROPOSED_SAP_STANDARD,SPlt,CHAR,4,4,3705,1,,ACCEPT
+me2k (items with account assignment),EKKO,KNUMV,pricing_condition_record_number,PROPOSED_SAP_STANDARD,Doc. condition,CHAR,10,3705,3705,1233,,ACCEPT
+me2k (items with account assignment),EKKO,KALSM,costing_sheet,APPROVED_OTHER,CostSh | Costing Sheet | Pric. procedure,CHAR,6,3705,3705,4,,ACCEPT
+me2k (items with account assignment),EKKO,LIFRE,invoicing_party_code,PROPOSED_SAP_STANDARD,,CHAR,10,3700,3705,147,,ACCEPT
+me2k (items with account assignment),EKKO,LANDS,tax_return_country_code,PROPOSED_SAP_STANDARD,,CHAR,3,3705,3705,1,,ACCEPT
+me2k (items with account assignment),EKKO,STCEG_L,vat_registration_country_code,PROPOSED_SAP_STANDARD,Tax dest. cntry,CHAR,3,3705,3705,1,,ACCEPT
+me2k (items with account assignment),EKKO,PROCSTAT,processing_status_code,PROPOSED_SAP_STANDARD,,CHAR,2,3705,3705,1,,ACCEPT
+me2k (items with account assignment),EKKN,KOSTL,account_assignment_cost_center_code,PROPOSED_SAP_STANDARD,Cost Ctr | Cost Center,CHAR,10,982,3705,10,"EKKN = account assignment. Differs from the package's cost_center_code in 2 rows (POs 41329504/41276629 item 20), where the source vendor cell swallowed the cost centre through a TAB",ACCEPT
+me2k (items with account assignment),EKKN,AA_FINAL_QTY_F,,NO_NAME_MEANING_UNKNOWN,,FLTP,16,3705,3705,1,no heading in the archive; 0.0E+00 in every populated row,PROVENANCE_ONLY
+me2k (items with account assignment),EKKN,MENGE_F,,NO_NAME_MEANING_UNKNOWN,,FLTP,16,3705,3705,1,no heading in the archive; 0.0E+00 in every populated row,PROVENANCE_ONLY
+me2k_unassigned_item (items without account assignment),EKPO,TXZ01,item_table_short_text,PROPOSED_COLLISION_RENAME,Short Text,CHAR,40,5014,5014,1780,"The package already stores this field as item_short_text, from the layout 'Short Text' column; this keeps the EKPO copy as delivered: TABs inside 5 texts, and empty in 2 rows where the layout column is filled",ACCEPT_AFTER_COLLISION_CHECK
+me2k_unassigned_item (items without account assignment),EKPO,INFNR,purchasing_info_record,APPROVED_REUSE,Info Rec. | Info Record | Purchasing Info Rec.,CHAR,10,3160,5014,1324,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,IDNLF,vendor_material_number,PROPOSED_SAP_STANDARD,,CHAR,35,21,5014,9,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,KTMNG,target_quantity,APPROVED_REUSE,Quantity | Target Quantity,QUAN,13,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,BPUMZ,order_price_unit_numerator,PROPOSED_SAP_STANDARD,Quantity Conversion,DEC,5,5014,5014,4,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,BPUMN,order_price_unit_denominator,PROPOSED_SAP_STANDARD,Quantity Conversion,DEC,5,5014,5014,4,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,UMREZ,base_unit_numerator,PROPOSED_SAP_STANDARD,,DEC,5,5014,5014,5,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,UMREN,base_unit_denominator,PROPOSED_SAP_STANDARD,,DEC,5,5014,5014,4,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,BRTWR,gross_order_value,PROPOSED_SAP_STANDARD,,CURR,13,5014,5014,3042,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,WEBAZ,goods_receipt_processing_days,PROPOSED_SAP_STANDARD,GRT,DEC,3,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,INSMK,stock_type_code,APPROVED_OTHER,S | Stock Type,CHAR,1,510,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,SPINF,update_info_record_indicator,PROPOSED_SAP_STANDARD,,CHAR,1,2007,5014,3,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,PRSDR,print_price_indicator,PROPOSED_SAP_STANDARD,,CHAR,1,4221,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,MAHNZ,reminder_count,PROPOSED_SAP_STANDARD,,DEC,3,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,MAHN1,first_reminder_days,PROPOSED_SAP_STANDARD,,DEC,3,5014,5014,3,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,MAHN2,second_reminder_days,PROPOSED_SAP_STANDARD,,DEC,3,5014,5014,2,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,MAHN3,third_reminder_days,PROPOSED_SAP_STANDARD,,DEC,3,5014,5014,2,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,UEBTO,overdelivery_tolerance_percent,PROPOSED_SAP_STANDARD,Overdeliv. Tol. | Overdeliv. Tolerance,DEC,3,5014,5014,2,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,UNTTO,underdelivery_tolerance_percent,PROPOSED_SAP_STANDARD,Underdel. Tol. | Underdel. Tolerance,DEC,3,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,ELIKZ,delivery_completed_indicator,APPROVED_OTHER,Deliv. Compl.,CHAR,1,3481,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,EREKZ,final_invoice_indicator,PROPOSED_SAP_STANDARD,,CHAR,1,89,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,WEPOS,goods_receipt_indicator,PROPOSED_SAP_STANDARD,Confirm status,CHAR,1,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,REPOS,invoice_receipt_indicator,PROPOSED_SAP_STANDARD,Invoice Receipt,CHAR,1,4221,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,WEBRE,gr_based_invoice_verification_indicator,PROPOSED_SAP_STANDARD,GR-Based Inv. Verif.,CHAR,1,4221,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,ABFTZ,agreed_cumulative_quantity,PROPOSED_SAP_STANDARD,,QUAN,13,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,ETFZ1,firm_zone_days,PROPOSED_SAP_STANDARD,,DEC,3,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,ETFZ2,trade_off_zone_days,PROPOSED_SAP_STANDARD,,DEC,3,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,LMEIN,stockkeeping_unit,APPROVED_REUSE,SKU | Stockkeeping unit,UNIT,3,5013,5014,6,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,ZWERT,target_value,PROPOSED_SAP_STANDARD,Target Value,CURR,13,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,NAVNW,non_deductible_amount,APPROVED_REUSE,Non-deductible,CURR,13,5014,5014,30,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,ABMNG,standard_release_order_quantity,PROPOSED_SAP_STANDARD,,QUAN,13,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,PRDAT,price_determination_date,PROPOSED_SAP_STANDARD,Valid to,DATS,8,5014,5014,393,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,BSTYP,purchasing_document_category,APPROVED_REUSE,Cat | Doc. Category | Purch. Doc. Category,CHAR,1,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,EFFWR,effective_value,PROPOSED_SAP_STANDARD,,CURR,13,5014,5014,86,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,STAFO,statistics_update_group,PROPOSED_SAP_STANDARD,Update group,CHAR,6,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,PLIFZ,planned_delivery_days,PROPOSED_SAP_STANDARD,PlanDelTim,DEC,3,5014,5014,61,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,NTGEW,net_weight,PROPOSED_SAP_STANDARD,Net weight,QUAN,"13,15",5014,5014,558,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,GEWEI,weight_unit,PROPOSED_SAP_STANDARD,Weight unit,UNIT,3,5014,5014,2,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,KO_PRCTR,profit_center,PROPOSED_SAP_STANDARD,,CHAR,10,1,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,MEPRF,pricing_date_control,PROPOSED_SAP_STANDARD,Pricing Date Control,CHAR,1,4221,5014,3,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,BRGEW,gross_weight,PROPOSED_SAP_STANDARD,Gross weight,QUAN,"13,15",5014,5014,503,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,VOLUM,volume,PROPOSED_SAP_STANDARD,Volume,QUAN,"13,15",2218,5014,518,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,VOLEH,volume_unit,PROPOSED_SAP_STANDARD,Volume unit,UNIT,3,2218,5014,7,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,INCO1,incoterms_code,PROPOSED_SAP_STANDARD,Incoterms,CHAR,3,2342,5014,6,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,INCO2,incoterms_location,PROPOSED_SAP_STANDARD,Incoterms (Part 2),CHAR,28,2342,5014,20,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,GNETWR,net_order_value_statistical,PROPOSED_UNCERTAIN,,CURR,13,5014,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,STAPO,statistical_item_indicator,PROPOSED_SAP_STANDARD,,CHAR,1,1344,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,ADRN2,delivery_address_number,PROPOSED_SAP_STANDARD,,CHAR,10,4827,5014,6,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,DRUHR,last_transmission_time,PROPOSED_SAP_STANDARD,,TIMS,6,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,DRUNR,transmission_number,PROPOSED_UNCERTAIN,,NUMC,4,5014,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,EBONF,subsequent_settlement_relevant_indicator,PROPOSED_SAP_STANDARD,No Subsequent Sett.,CHAR,1,4221,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,MHDRZ,minimum_remaining_shelf_life_days,PROPOSED_SAP_STANDARD,Min. Rem. Shelf Life,DEC,4,5014,5014,3,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,USEQU,quota_arrangement_usage,PROPOSED_SAP_STANDARD,,CHAR,1,655,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,BANFN,purchase_requisition_number,PROPOSED_SAP_STANDARD,PurchReqNo | Purchase Req.,CHAR,10,105,5014,104,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,BNFPO,purchase_requisition_item,PROPOSED_SAP_STANDARD,PRItm | Requisn Item,NUMC,5,105,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,MTART,material_type_code,PROPOSED_SAP_STANDARD,,CHAR,4,5013,5014,5,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,KZWI1,pricing_subtotal_1,PROPOSED_SAP_STANDARD,Subtotal 1,CURR,13,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,KZWI2,pricing_subtotal_2,PROPOSED_SAP_STANDARD,Subtotal 2,CURR,13,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,KZWI3,pricing_subtotal_3,PROPOSED_SAP_STANDARD,Subtotal 3,CURR,13,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,KZWI4,pricing_subtotal_4,PROPOSED_SAP_STANDARD,Subtotal 4,CURR,13,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,KZWI5,pricing_subtotal_5,PROPOSED_SAP_STANDARD,Subtotal 5,CURR,13,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,KZWI6,pricing_subtotal_6,PROPOSED_SAP_STANDARD,Subtotal 6,CURR,13,5014,5014,2445,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,MFZHI,maximum_cumulative_material_go_ahead_quantity,PROPOSED_SAP_STANDARD,,QUAN,15,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,FFZHI,maximum_cumulative_production_go_ahead_quantity,PROPOSED_SAP_STANDARD,,QUAN,15,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,LFRET,returns_delivery_type,PROPOSED_SAP_STANDARD,,CHAR,4,4912,5014,2,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,BONBA,rebate_basis_1,PROPOSED_SAP_STANDARD,,CURR,13,5014,5014,82,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,RDPRF,rounding_profile,PROPOSED_SAP_STANDARD,Rounding Profile,CHAR,4,267,5014,10,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,AFNAM,requisitioner_name,PROPOSED_SAP_STANDARD,Requisnr.,CHAR,12,104,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,TZONRC,delivery_time_zone,PROPOSED_SAP_STANDARD,,CHAR,6,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,IPRKZ,shelf_life_period_indicator,PROPOSED_SAP_STANDARD,Period Ind. for SLED,CHAR,1,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,BERID,mrp_area,APPROVED_OTHER,MRP Area,CHAR,10,5013,5014,3,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,CCOMP,stock_transfer_posting_logic,PROPOSED_SAP_STANDARD,,CHAR,1,4913,5014,2,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,RESLO,issuing_storage_location,APPROVED_REUSE,IStLoc | Iss. Stor. Loc. | Issuing Storage Loc.,CHAR,4,4862,5014,9,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,CQU_SAR,cumulative_quantity_scheduling_agreement_release,PROPOSED_UNCERTAIN,,QUAN,15,5014,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ANZSN,serial_number_count,PROPOSED_SAP_STANDARD,No.serial no.,INT4,10,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,RETPC,retention_percent,PROPOSED_SAP_STANDARD,,DEC,5,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,DPPCT,down_payment_percent,PROPOSED_SAP_STANDARD,,DEC,5,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,DPAMT,down_payment_amount,PROPOSED_SAP_STANDARD,,CURR,11,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,FIXMG,delivery_date_and_quantity_fixed_indicator,PROPOSED_SAP_STANDARD,Fix qty/date,CHAR,1,567,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,INCO2_L,incoterms_location_1,PROPOSED_SAP_STANDARD,Incoterms Location 1,CHAR,70,55,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKPO,ZZESTADO,custom_status,PROPOSED_CUSTOM_FIELD,,CHAR,10,1710,5014,4,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZVERSION,custom_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,1710,5014,15,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZIND_PLANO1,custom_drawing_1_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,1687,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZPLANO1,custom_drawing_1,PROPOSED_CUSTOM_FIELD,,CHAR,13,216,5014,139,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZVERPLANO1,custom_drawing_1_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,216,5014,9,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZIND_PLANO2,custom_drawing_2_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,1567,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZPLANO2,custom_drawing_2,PROPOSED_CUSTOM_FIELD,,CHAR,13,11,5014,2,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZVERPLANO2,custom_drawing_2_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,1,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZIND_ESPEC1,custom_specification_1_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,1709,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZESPECIFICA1,custom_specification_1,PROPOSED_CUSTOM_FIELD,,CHAR,13,325,5014,111,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZVERSESP1,custom_specification_1_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,325,5014,10,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZIND_ESPEC2,custom_specification_2_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,1687,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZESPECIFICA2,custom_specification_2,PROPOSED_CUSTOM_FIELD,,CHAR,13,121,5014,51,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZVERSESP2,custom_specification_2_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,121,5014,8,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZIND_ESPEC3,custom_specification_3_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,1687,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZESPECIFICA3,custom_specification_3,PROPOSED_CUSTOM_FIELD,,CHAR,13,45,5014,20,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZVERSESP3,custom_specification_3_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,45,5014,6,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZIND_ESPEC4,custom_specification_4_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,1687,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZESPECIFICA4,custom_specification_4,PROPOSED_CUSTOM_FIELD,,CHAR,13,13,5014,9,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZVERSESP4,custom_specification_4_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,13,5014,5,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZIND_ESPEC5,custom_specification_5_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,1687,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZESPECIFICA5,custom_specification_5,PROPOSED_CUSTOM_FIELD,,CHAR,13,6,5014,4,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZVERSESP5,custom_specification_5_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,6,5014,2,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZIND_ESPEC6,custom_specification_6_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,1687,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZESPECIFICA6,custom_specification_6,PROPOSED_CUSTOM_FIELD,,CHAR,13,2,5014,2,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZVERSESP6,custom_specification_6_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,2,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZIND_ESPEC7,custom_specification_7_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,1687,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZESPECIFICA7,custom_specification_7,PROPOSED_CUSTOM_FIELD,,CHAR,13,1,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZVERSESP7,custom_specification_7_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,1,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZIND_ESPEC8,custom_specification_8_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,1687,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZESPECIFICA8,custom_specification_8,PROPOSED_CUSTOM_FIELD,,CHAR,13,1,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZVERSESP8,custom_specification_8_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,1,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZIND_ESPEC9,custom_specification_9_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,1687,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZESPECIFICA9,custom_specification_9,PROPOSED_CUSTOM_FIELD,,CHAR,13,1,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZVERSESP9,custom_specification_9_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,1,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZIND_ESPEC10,custom_specification_10_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,1687,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZESPECIFICA10,custom_specification_10,PROPOSED_CUSTOM_FIELD,,CHAR,13,1,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZVERSESP10,custom_specification_10_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,1,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ESTADO,append_status,PROPOSED_CUSTOM_FIELD,,CHAR,10,4914,5014,4,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,VERSION,append_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,4915,5014,25,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,IND_PLANO1,append_drawing_1_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,4869,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,PLANO1,append_drawing_1,PROPOSED_CUSTOM_FIELD,,CHAR,13,633,5014,236,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,VERPLANO1,append_drawing_1_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,633,5014,11,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,IND_PLANO2,append_drawing_2_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,4638,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,PLANO2,append_drawing_2,PROPOSED_CUSTOM_FIELD,,CHAR,13,37,5014,3,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,VERPLANO2,append_drawing_2_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,5,5014,2,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,IND_ESPECIFICA1,append_specification_1_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,4910,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ESPECIFICA1,append_specification_1,PROPOSED_CUSTOM_FIELD,,CHAR,13,1333,5014,270,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,VERSESP1,append_specification_1_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,1333,5014,15,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,IND_ESPECIFICA2,append_specification_2_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,4869,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ESPECIFICA2,append_specification_2,PROPOSED_CUSTOM_FIELD,,CHAR,13,634,5014,162,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,VERSESP2,append_specification_2_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,634,5014,14,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,IND_ESPECIFICA3,append_specification_3_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,4867,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ESPECIFICA3,append_specification_3,PROPOSED_CUSTOM_FIELD,,CHAR,13,320,5014,77,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,VERSESP3,append_specification_3_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,320,5014,7,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,IND_ESPECIFICA4,append_specification_4_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,4867,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ESPECIFICA4,append_specification_4,PROPOSED_CUSTOM_FIELD,,CHAR,13,131,5014,37,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,VERSESP4,append_specification_4_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,131,5014,8,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,IND_ESPECIFICA5,append_specification_5_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,4867,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ESPECIFICA5,append_specification_5,PROPOSED_CUSTOM_FIELD,,CHAR,13,54,5014,18,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,VERSESP5,append_specification_5_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,54,5014,5,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,IND_ESPECIFICA6,append_specification_6_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,4867,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ESPECIFICA6,append_specification_6,PROPOSED_CUSTOM_FIELD,,CHAR,13,27,5014,11,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,VERSESP6,append_specification_6_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,27,5014,3,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,IND_ESPECIFICA7,append_specification_7_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,4867,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ESPECIFICA7,append_specification_7,PROPOSED_CUSTOM_FIELD,,CHAR,13,14,5014,7,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,VERSESP7,append_specification_7_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,14,5014,4,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,IND_ESPECIFICA8,append_specification_8_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,4867,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ESPECIFICA8,append_specification_8,PROPOSED_CUSTOM_FIELD,,CHAR,13,11,5014,5,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,VERSESP8,append_specification_8_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,11,5014,2,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,IND_ESPECIFICA9,append_specification_9_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,4867,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ESPECIFICA9,append_specification_9,PROPOSED_CUSTOM_FIELD,,CHAR,13,8,5014,3,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,VERSESP9,append_specification_9_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,8,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,IND_ESPECIFICA10,append_specification_10_indicator,PROPOSED_CUSTOM_FIELD,,CHAR,1,4867,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ESPECIFICA10,append_specification_10,PROPOSED_CUSTOM_FIELD,,CHAR,13,8,5014,3,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,VERSESP10,append_specification_10_version,PROPOSED_CUSTOM_FIELD,,CHAR,4,8,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ZZNORMT,custom_industry_standard_description,PROPOSED_CUSTOM_FIELD,,CHAR,18,125,5014,41,,HOLD
+me2k_unassigned_item (items without account assignment),EKPO,ADPRI,order_priority_code,PROPOSED_FROM_ARCHIVE_HEADING,Order priority,CHAR,3,1,5014,1,heading 'Order priority' in the archive dictionary; filled in 1 row,ACCEPT_AFTER_COLLISION_CHECK
+me2k_unassigned_item (items without account assignment),EKPO,AERO_EQUI,,NO_NAME_MEANING_UNKNOWN,,DEC,6,5014,5014,1,,PROVENANCE_ONLY
+me2k_unassigned_item (items without account assignment),EKPO,ZZDISTANCIA,custom_distance,PROPOSED_CUSTOM_FIELD,,DEC,10,5014,5014,1,,HOLD
+me2k_unassigned_item (items without account assignment),EKKO,BSAKZ,control_indicator,APPROVED_REUSE,Ctl | Control | Control indicator,CHAR,1,793,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,ERNAM,created_by_username,APPROVED_OTHER,Created by | Entered by | SAP Username,CHAR,12,5014,5014,6,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,PINCR,item_number_interval,PROPOSED_SAP_STANDARD,,NUMC,5,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,LPONR,last_item_number,PROPOSED_SAP_STANDARD,,NUMC,5,5014,5014,59,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,SPRAS,language_code,PROPOSED_SAP_STANDARD,Language Key,LANG,1,5014,5014,2,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,ZTERM,payment_terms_code,PROPOSED_SAP_STANDARD,PayT | Terms of Payment,CHAR,4,5014,5014,5,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,ZBD1T,cash_discount_days_1,PROPOSED_SAP_STANDARD,Day1 | Days 1,DEC,3,5014,5014,4,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,ZBD2T,cash_discount_days_2,PROPOSED_SAP_STANDARD,Day2 | Days 2,DEC,3,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,ZBD3T,net_payment_days,PROPOSED_SAP_STANDARD,Net | Days net,DEC,3,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,ZBD1P,cash_discount_percent_1,PROPOSED_SAP_STANDARD,Disc.1 | Discount Percent 1,DEC,5,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,ZBD2P,cash_discount_percent_2,PROPOSED_SAP_STANDARD,Disc.2 | Discount Percent 2,DEC,5,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,WKURS,exchange_rate,PROPOSED_SAP_STANDARD,Exch. Rate,DEC,9,5014,5014,332,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,VERKF,vendor_salesperson,PROPOSED_SAP_STANDARD,,CHAR,30,32,5014,2,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,TELF1,vendor_telephone,PROPOSED_SAP_STANDARD,Telephone | Telephone 1,CHAR,16,32,5014,2,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,RESWK,supplying_plant_code,PROPOSED_SAP_STANDARD,SPlt,CHAR,4,4913,5014,5,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,KTWRT,target_value_header_amount,APPROVED_REUSE,Targ. Val. | Target Value | Target Val. (Header),CURR,15,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,KNUMV,pricing_condition_record_number,PROPOSED_SAP_STANDARD,Doc. condition,CHAR,10,4221,5014,384,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,KALSM,costing_sheet,APPROVED_OTHER,CostSh | Costing Sheet | Pric. procedure,CHAR,6,4221,5014,4,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,LIFRE,invoicing_party_code,PROPOSED_SAP_STANDARD,,CHAR,10,96,5014,8,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,UPINC,subitem_number_interval,PROPOSED_SAP_STANDARD,,NUMC,5,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,LANDS,tax_return_country_code,PROPOSED_SAP_STANDARD,,CHAR,3,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,STCEG_L,vat_registration_country_code,PROPOSED_SAP_STANDARD,Tax dest. cntry,CHAR,3,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,PROCSTAT,processing_status_code,PROPOSED_SAP_STANDARD,,CHAR,2,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,RLWRT,total_value_at_release,PROPOSED_SAP_STANDARD,,CURR,15,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,OTB_VALUE,otb_required_budget,PROPOSED_SAP_STANDARD,,CURR,17,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,OTB_RES_VALUE,otb_reserved_budget,PROPOSED_SAP_STANDARD,,CURR,17,5014,5014,1,,ACCEPT
+me2k_unassigned_item (items without account assignment),EKKO,OTB_SPEC_VALUE,otb_special_release_budget,PROPOSED_SAP_STANDARD,,CURR,17,5014,5014,1,,ACCEPT

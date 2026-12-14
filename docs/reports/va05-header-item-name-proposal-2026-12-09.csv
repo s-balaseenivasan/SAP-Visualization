@@ -1,0 +1,240 @@
+table,ordinal,package_name,sap_field,sap_heading,package_type,filled,rows,max_length,distinct,recommended_name,recommended_type,reason
+va05_header,1,id,SURROGATE_ID,Surrogate row ID,BIGINT NOT NULL,30287,30287,5,>2000,-,-,"package row id; checked = row number on every row, not stored (as 0078)"
+va05_header,2,sales_document_number,VBELN,Sales document number,VARCHAR(20) NOT NULL,30287,30287,8,>2000,sales_document_number,varchar(10),approved VA05 list name (0078)
+va05_header,3,created_on_date,ERDAT,Record created on date,DATE,30287,30287,10,>2000,created_on_date,date,package name; ME2K uses it for a creation date
+va05_header,4,created_at_time,ERZET,Entry time,TIME,30287,30287,8,>2000,created_on_time,time,name 0078 gives ERZET
+va05_header,5,created_by_user,ERNAM,User who created record,VARCHAR(40),30287,30287,12,93,created_by_user,varchar(12),approved VA05 list name (0078)
+va05_header,6,document_date,AUDAT,Document date,DATE,30287,30287,10,>2000,document_date,date,approved VA05 list name (0078)
+va05_header,7,sd_document_category_code,VBTYP,SD document category,VARCHAR(10),30287,30287,1,5,sales_document_category_code,varchar(1),name 0078 gives VBTYP
+va05_header,8,transaction_group_code,TRVOG,Transaction group,VARCHAR(10),30287,30287,1,1,transaction_group_code,varchar(1),package name; one value in every row (0)
+va05_header,9,sales_document_type,AUART,Sales document type,VARCHAR(10),30287,30287,4,16,sales_document_type,varchar(4),approved VA05 list name (0078)
+va05_header,10,order_reason_code,AUGRU,Order reason,VARCHAR(10),1232,30287,3,20,order_reason_code,varchar(3),approved VA05 list name (0078)
+va05_header,11,collective_number,SUBMI,Collective number,VARCHAR(20),193,30287,4,72,collective_number,varchar(4),package name
+va05_header,12,delivery_block_code,LIFSK,Delivery block,VARCHAR(10),6,30287,2,3,delivery_block_code,varchar(2),approved VA05 list name (0078); leading zeros kept
+va05_header,13,billing_block_code,FAKSK,Billing block,VARCHAR(10),23,30287,2,7,billing_block_code,varchar(2),approved VA05 list name (0078)
+va05_header,14,net_value_document_currency,NETWR,Net value in document currency,"NUMERIC(18,2)",30287,30287,14,>2000,order_net_value_amount,"numeric(23,2)",name 0078 gives the ORDER net value (NETWR_AK)
+va05_header,15,document_currency_code,WAERK,Normalized ISO currency code (RMB->CNY),VARCHAR(10),30287,30287,3,4,document_currency_code,varchar(3),"approved VA05 list name (0078); ISO, RMB stored as CNY (Q19)"
+va05_header,16,sales_organization_code,VKORG,Sales organization,VARCHAR(10),30287,30287,4,1,sales_organization_code,varchar(4),approved VA05 list name (0078); one value in every row (6400)
+va05_header,17,distribution_channel_code,VTWEG,Distribution channel,VARCHAR(10),30287,30287,2,6,distribution_channel_code,varchar(2),approved VA05 list name (0078)
+va05_header,18,division_code,SPART,Division,VARCHAR(10),30287,30287,2,2,division_code,varchar(2),approved VA05 list name (0078)
+va05_header,19,document_condition_number,KNUMV,Number of document condition,VARCHAR(20),30287,30287,10,>2000,document_condition_number,varchar(10),package name
+va05_header,20,requested_delivery_date,VDATU,Requested delivery date,DATE,30287,30287,10,>2000,requested_delivery_date,date,package name
+va05_header,21,proposed_date_type,VPRGR,Proposed date type,VARCHAR(10),30287,30287,1,2,proposed_date_type,varchar(1),package name
+va05_header,22,complete_delivery_flag,AUTLF,Complete delivery defined for each order,BOOLEAN,9,30287,4,1,complete_delivery_flag,boolean,package name
+va05_header,23,sales_document_indicator,VBKLT,SD document indicator,VARCHAR(10),1,30287,1,1,sales_document_indicator,varchar(1),package name
+va05_header,24,pricing_procedure_code,KALSM,Pricing procedure,VARCHAR(20),30287,30287,6,5,pricing_procedure_code,varchar(6),package name
+va05_header,25,shipping_condition_code,VSBED,Shipping conditions,VARCHAR(10),30287,30287,2,4,shipping_condition_code,varchar(2),package name
+va05_header,26,proposed_billing_type,FKARA,Proposed billing type for order-related billing,VARCHAR(10),30123,30287,4,9,proposed_billing_type,varchar(4),package name
+va05_header,27,order_probability_pct,AWAHR,Order probability of the item,INTEGER,29772,30287,3,1,order_probability_percent,integer,renamed: no abbreviation
+va05_header,28,customer_po_number,BSTNK,Customer purchase order number,VARCHAR(60),30221,30287,20,>2000,customer_po_number,varchar(35),approved VA05 list name (0078)
+va05_header,29,customer_po_type,BSARK,Customer purchase order type,VARCHAR(10),1,30287,4,1,customer_po_type,varchar(4),package name
+va05_header,30,customer_po_date,BSTDK,Customer purchase order date,DATE,30214,30287,10,>2000,customer_po_date,date,"package name; 19 audited year repairs + 2 NULL kept quarantined (owner: ""va05 date fix ok"")"
+va05_header,31,customer_reference_text,IHREZ,Customer or vendor reference,VARCHAR(40),1,30287,9,1,customer_reference_text,varchar(9),package name
+va05_header,32,contact_telephone_number,TELF1,Telephone number,VARCHAR(40),19673,30287,16,650,contact_telephone_number,varchar(16),package name
+va05_header,33,contact_count,MAHZA,Number of contacts from the customer,INTEGER,30287,30287,1,1,contact_count,integer,package name; one value in every row (0)
+va05_header,34,sold_to_customer_number,KUNNR,Sold-to party,VARCHAR(20),30287,30287,7,1041,customer_code,varchar(10),"approved VA05 list name (0078) (owner-approved name for KUNNR, 0062)"
+va05_header,35,cost_center_code,KOSTL,Cost center,VARCHAR(20),543,30287,8,9,cost_center,varchar(10),approved ME2K name (0067) / owner-prescribed KOSTL -> cost_center
+va05_header,36,statistical_currency_code,STWAE,Statistics currency,VARCHAR(10),30279,30287,3,1,statistical_currency_code,varchar(3),package name
+va05_header,37,changed_on_date,AEDAT,Last changed on date,DATE,24462,30287,10,1556,changed_on_date,date,package name
+va05_header,38,customer_group1_code,KVGR1,Customer group 1 (Main billed milestone),VARCHAR(10),202,30287,3,1,customer_group1_code,varchar(3),package name
+va05_header,39,customer_group2_code,KVGR2,Customer group 2 (Country ZLP order),VARCHAR(10),5,30287,2,1,customer_group2_code,varchar(2),package name
+va05_header,40,customer_group3_code,KVGR3,Customer group 3 (Type of contract),VARCHAR(10),967,30287,2,5,customer_group3_code,varchar(2),package name
+va05_header,41,controlling_area_code,KOKRS,Controlling area,VARCHAR(10),30287,30287,4,1,controlling_area_code,varchar(4),package name; one value in every row (1000)
+va05_header,42,wbs_element_code,PS_PSP_PNR,Work breakdown structure element,VARCHAR(40),8,30287,16,6,wbs_element_code,varchar(24),package name; holds the DISPLAY form (IN/0079-3-1-..). ⚠ ME2K/ME2J store the display form in wbs_element_internal_id (their names look swapped)
+va05_header,43,credit_control_area_code,KKBER,Credit control area,VARCHAR(10),15150,30287,4,1,credit_control_area_code,varchar(4),package name
+va05_header,44,credit_account_number,KNKLI,Customer credit limit account,VARCHAR(20),15150,30287,7,679,credit_account_number,varchar(7),package name
+va05_header,45,credit_currency_code,CMWAE,Credit control area currency,VARCHAR(10),15150,30287,3,1,credit_currency_code,varchar(3),package name
+va05_header,46,released_credit_value,AMTBL,Released credit value of document,"NUMERIC(18,2)",15150,30287,4,1,released_credit_value_amount,"numeric(23,2)","renamed: amounts end in _amount (standard); widened to numeric(23,2)"
+va05_header,47,hierarchy_type_pricing,HITYP_PR,Hierarchy type for pricing,VARCHAR(10),30078,30287,1,2,hierarchy_type_pricing,varchar(1),package name
+va05_header,48,usage_indicator_code,ABRVW,Usage indicator,VARCHAR(10),1,30287,1,1,usage_indicator_code,varchar(1),package name
+va05_header,49,reference_document_number,VGBEL,Document number of reference document,VARCHAR(20),1570,30287,10,1436,reference_document_number,varchar(10),package name
+va05_header,50,object_number,OBJNR,Object number at header level,VARCHAR(40),1080,30287,18,1080,object_number,varchar(18),package name
+va05_header,51,billing_company_code,BUKRS_VF,Company code to be billed,VARCHAR(10),30287,30287,4,1,billing_company_code,varchar(4),package name; one value in every row (6400)
+va05_header,52,alt_tax_classification_1,TAXK1,Alternative tax classification,VARCHAR(10),360,30287,1,2,tax_classification_1,varchar(1),"renamed: TAXK1 is the first of TAXK1-9 like its siblings; ""alt_"" has no basis"
+va05_header,53,tax_classification_2,TAXK2,Tax classification 2 for customer,VARCHAR(10),358,30287,1,3,tax_classification_2,varchar(1),package name
+va05_header,54,tax_classification_3,TAXK3,Tax classification 3 for customer,VARCHAR(10),358,30287,1,2,tax_classification_3,varchar(1),package name
+va05_header,55,tax_classification_4,TAXK4,Tax classification 4 for customer,VARCHAR(10),358,30287,1,2,tax_classification_4,varchar(1),package name
+va05_header,56,tax_classification_5,TAXK5,Tax classification 5 for customer,VARCHAR(10),358,30287,1,2,tax_classification_5,varchar(1),package name
+va05_header,57,tax_classification_6,TAXK6,Tax classification 6 for customer,VARCHAR(10),356,30287,1,3,tax_classification_6,varchar(1),package name
+va05_header,58,tax_classification_7,TAXK7,Tax classification 7 for customer,VARCHAR(10),356,30287,1,3,tax_classification_7,varchar(1),package name
+va05_header,59,tax_classification_8,TAXK8,Tax classification 8 for customer,VARCHAR(10),356,30287,1,3,tax_classification_8,varchar(1),package name
+va05_header,60,tax_classification_9,TAXK9,Tax classification 9 for customer,VARCHAR(10),355,30287,1,3,tax_classification_9,varchar(1),package name
+va05_header,61,external_reference_number,XBLNR,Reference document number,VARCHAR(40),354,30287,16,187,external_reference_number,varchar(16),package name
+va05_header,62,assignment_number,ZUONR,Assignment number,VARCHAR(40),353,30287,10,326,assignment_number,varchar(10),package name
+va05_header,63,preceding_doc_category_code,VGTYP,Document category of preceding SD doc,VARCHAR(10),1570,30287,1,3,preceding_document_category_code,varchar(1),renamed: no abbreviation
+va05_header,64,pickup_window_start_time,ABHOV,Pick up time from,TIME,30287,30287,8,1,pickup_window_start_time,time,package name; one value in every row (00:00:00)
+va05_header,65,pickup_window_end_time,ABHOB,Pick up time to,TIME,30287,30287,8,1,pickup_window_end_time,time,package name; one value in every row (00:00:00)
+va05_header,66,requested_delivery_time,VZEIT,Requested delivery time,TIME,30287,30287,8,1,requested_delivery_time,time,package name; one value in every row (00:00:00)
+va05_header,67,tax_dest_country_code,STCEG_L,Country of sales tax ID number,VARCHAR(10),3,30287,2,1,tax_destination_country_code,varchar(2),renamed: no abbreviation
+va05_header,68,tax_departure_country_code,LANDTX,Tax departure country,VARCHAR(10),357,30287,2,1,tax_departure_country_code,varchar(2),package name
+va05_header,69,material_availability_date,FMBDAT,Material availability date,DATE,29039,30287,10,>2000,material_availability_date,date,package name
+va05_header,70,worldwide_unique_handle,HANDLE,Worldwide unique key for VBAK,VARCHAR(40),30287,30287,22,>2000,worldwide_unique_handle,varchar(22),package name
+va05_header,71,update_timestamp_decimal,UPD_TMSTMP,UTC time stamp decimal,"NUMERIC(22,7)",30287,30287,22,>2000,update_timestamp_value,"numeric(21,7)","renamed: SAP UTC long timestamp held as delivered (14,332 restored from float rounding by the package); not converted"
+va05_header,72,billing_plan_type_code,FPART,Billing plan category,VARCHAR(10),5,30287,2,2,billing_plan_type_code,varchar(2),package name
+va05_header,73,construction_stage_number,STAGE,Construction stage,INTEGER,30287,30287,1,1,construction_stage_number,integer,package name; one value in every row (0)
+va05_header,74,windfarm_project_code,COD_PARQUE,Windfarm / project definition code,VARCHAR(20),22160,30287,10,813,windfarm_project_code,varchar(10),package name
+va05_header,75,windfarm_project_description,DESC_PARQUE,Windfarm / project description,TEXT,22160,30287,40,822,windfarm_project_description,varchar(40),package name
+va05_header,76,contract_signature_date,ZZFECHA_CONTRATO,Date contract signed,DATE,322,30287,10,139,contract_signature_date,date,package name
+va05_header,77,guarantee_duration_months,ZZDURACION_GAR,Length of guarantee,"NUMERIC(10,2)",30287,30287,4,1,guarantee_duration_months,"numeric(10,2)",package name; one value in every row (0.00)
+va05_header,78,renewal_type_code,ZZTIPO_RENOV,Type of renewal,VARCHAR(10),1,30287,1,1,renewal_type_code,varchar(1),package name
+va05_header,79,response_time_code,ZZTIEMPO_RESP,Response time tier,VARCHAR(10),1,30287,1,1,response_time_code,varchar(1),package name
+va05_header,80,damage_level_value,ZZNIVEL_DANYO,Damage level value,"NUMERIC(10,2)",30287,30287,4,1,damage_level_value,"numeric(10,2)",package name; one value in every row (0.00)
+va05_header,81,source_document_currency_code,SRC_WAERK,Original SAP currency code prior to RMB->CNY normalization,VARCHAR(10),30287,30287,3,5,source_document_currency_code,varchar(5),approved VA05 list name (0078); the code SAP delivered (RMB kept)
+va05_header,82,created_at,AUDIT_TS,Record load timestamp,TIMESTAMPTZ NOT NULL DEFAULT NOW(),30287,30287,25,1,-,-,"package build timestamp, one value; checked, not stored (as 0078); one value in every row (2026-12-08T10:12:56+00:00)"
+va05_item,1,id,SURROGATE_ID,Surrogate row ID,BIGINT NOT NULL,224541,224541,6,>2000,-,-,"package row id; checked = row number on every row, not stored (as 0078)"
+va05_item,2,sales_document_number,VBELN,Sales document number,VARCHAR(20) NOT NULL,224541,224541,8,>2000,sales_document_number,varchar(10),approved VA05 list name (0078)
+va05_item,3,sales_document_item,POSNR,Sales document item number,VARCHAR(20) NOT NULL,224541,224541,5,1620,sales_document_item,integer,"approved VA05 list name (0078); digits only, no leading zeros"
+va05_item,4,material_number,MATNR,Material number,VARCHAR(40),224358,224541,15,>2000,material_code,varchar(18),"approved VA05 list name (0078) (owner-approved name for MATNR, 0062)"
+va05_item,5,material_entered,MATWA,Material entered,VARCHAR(40),224358,224541,15,>2000,material_entered_code,varchar(18),"renamed to match material_code; equal to MATNR in all 224,541 rows (equality is not equivalence: kept)"
+va05_item,6,batch_number,CHARG,Batch number,VARCHAR(20),224,224541,7,1,batch_number,varchar(10),approved VA05 list name (0078)
+va05_item,7,material_group_code,MATKL,Material group,VARCHAR(20),223430,224541,9,198,material_group_code,varchar(9),approved ME2K name (0067)
+va05_item,8,item_description,ARKTX,Short text for sales order item,TEXT,224346,224541,40,>2000,item_short_text,varchar(40),approved VA05 list name (0078)
+va05_item,9,item_category_code,PSTYV,Sales document item category,VARCHAR(10),224541,224541,4,25,item_category_code,varchar(4),package name
+va05_item,10,item_type_code,POSAR,Item type,VARCHAR(10),9531,224541,1,2,item_type_code,varchar(1),package name
+va05_item,11,relevant_for_delivery_flag,LFREL,Item is relevant for delivery,BOOLEAN,2938,224541,4,1,relevant_for_delivery_flag,boolean,package name
+va05_item,12,relevant_for_billing_code,FKREL,Relevant for billing indicator,VARCHAR(10),190413,224541,1,5,relevant_for_billing_code,varchar(1),package name
+va05_item,13,higher_level_item_number,UEPOS,Higher-level item in BOM structures,VARCHAR(20),14898,224541,4,248,higher_level_item_number,integer,"package name; POSNR domain, digits only"
+va05_item,14,rejection_reason_code,ABGRU,Reason for rejection of quotations/sales orders,VARCHAR(10),12802,224541,2,12,rejection_reason_code,varchar(2),approved VA05 list name (0078)
+va05_item,15,product_hierarchy_code,PRODH,Product hierarchy,VARCHAR(30),148,224541,10,1,product_hierarchy_code,varchar(10),package name
+va05_item,16,outline_agreement_target_value,ZWERT,Outline agreement target value,"NUMERIC(18,2)",224541,224541,4,1,outline_agreement_target_value_amount,"numeric(23,2)","renamed: amounts end in _amount (standard); widened to numeric(23,2); one value in every row (0.00)"
+va05_item,17,target_quantity,ZMENG,Target quantity in sales units,"NUMERIC(18,3)",224460,224541,7,20,target_quantity,"numeric(15,3)",package name
+va05_item,18,target_quantity_uom,ZIEME,Target quantity UoM,VARCHAR(10),224460,224541,3,11,target_quantity_uom,varchar(3),package name
+va05_item,19,conversion_numerator,UMZIZ,Factor for converting sales units to SKU,INTEGER,224541,224541,1,1,conversion_numerator,integer,package name; one value in every row (1)
+va05_item,20,conversion_denominator,UMZIN,Denominator for converting sales units to SKU,INTEGER,224541,224541,5,2,conversion_denominator,integer,package name
+va05_item,21,base_unit_of_measure,MEINS,Base unit of measure,VARCHAR(10),224460,224541,3,8,base_unit_of_measure,varchar(3),approved VA05 list name (0078)
+va05_item,22,scale_quantity,SMENG,Scale quantity in base unit,"NUMERIC(18,3)",224460,224541,5,1,scale_quantity,"numeric(15,3)",package name
+va05_item,23,rounding_quantity_delivery,ABLFZ,Rounding quantity for delivery,"NUMERIC(18,3)",224460,224541,5,1,rounding_quantity_delivery,"numeric(15,3)",package name
+va05_item,24,allowed_deviation_quantity,ABSFZ,Allowed deviation in quantity (absolute),"NUMERIC(18,3)",224460,224541,5,1,allowed_deviation_quantity,"numeric(15,3)",package name
+va05_item,25,customer_po_item_number,POSEX,Item number of underlying purchase order,VARCHAR(20),1,224541,2,1,customer_po_item_number,varchar(2),package name
+va05_item,26,customer_material_number,KDMAT,Material belonging to the customer,VARCHAR(80),113892,224541,35,>2000,customer_material_number,varchar(35),package name
+va05_item,27,deviation_percentage,KBVER,Allowed deviation in quantity (in %),INTEGER,224541,224541,1,1,deviation_percentage,integer,package name; one value in every row (0)
+va05_item,28,deviation_days,KEVER,Days by which quantity can shift,INTEGER,224541,224541,1,1,deviation_days,integer,package name; one value in every row (0)
+va05_item,29,overdelivery_tolerance_pct,UEBTO,Overdelivery tolerance limit,"NUMERIC(8,1)",224541,224541,3,1,overdelivery_tolerance_percent,"numeric(8,1)",renamed: no abbreviation; one value in every row (0.0)
+va05_item,30,underdelivery_tolerance_pct,UNTTO,Underdelivery tolerance limit,"NUMERIC(8,1)",224541,224541,3,1,underdelivery_tolerance_percent,"numeric(8,1)",renamed: no abbreviation; one value in every row (0.0)
+va05_item,31,billing_block_code,FAKSP,Billing block for item,VARCHAR(10),385,224541,2,6,billing_block_code,varchar(2),approved VA05 list name (0078)
+va05_item,32,division_code,SPART,Division,VARCHAR(10),224541,224541,2,2,division_code,varchar(2),approved VA05 list name (0078)
+va05_item,33,business_area_code,GSBER,Business area,VARCHAR(10),42230,224541,4,3,business_area_code,varchar(4),package name
+va05_item,34,net_value_document_currency,NETWR,Net value of order item in document currency,"NUMERIC(18,2)",224541,224541,15,>2000,item_net_value_amount,"numeric(23,2)","approved VA05 list name (0078); one row per item, so item totals sum it directly; 910 negative rows"
+va05_item,35,document_currency_code,WAERK,Normalized ISO currency code (RMB->CNY),VARCHAR(10),224541,224541,3,4,document_currency_code,varchar(3),"approved VA05 list name (0078); ISO, RMB stored as CNY (Q19)"
+va05_item,36,max_partial_deliveries,ANTLF,Maximum number of partial deliveries allowed,INTEGER,224541,224541,1,2,max_partial_deliveries,integer,package name
+va05_item,37,order_quantity,KWMENG,Cumulative order quantity in sales units,"NUMERIC(18,3)",224418,224541,10,>2000,cumulative_order_quantity,"numeric(15,3)",name 0078 gives KWMENG
+va05_item,38,required_delivery_quantity,LSMENG,Cumulative required delivery qty,"NUMERIC(18,3)",224406,224541,10,>2000,required_delivery_quantity,"numeric(15,3)",package name
+va05_item,39,confirmed_quantity_sales_unit,KBMENG,Cumulative confirmed qty in sales unit,"NUMERIC(18,3)",224418,224541,10,>2000,confirmed_quantity_sales_unit,"numeric(15,3)",package name
+va05_item,40,confirmed_quantity_base_unit,KLMENG,Cumulative confirmed qty in base unit,"NUMERIC(18,3)",224474,224541,10,>2000,confirmed_quantity_base_unit,"numeric(15,3)",package name
+va05_item,41,sales_unit_of_measure,VRKME,Sales unit,VARCHAR(10),224406,224541,3,11,sales_unit_of_measure,varchar(3),approved VA05 list name (0078)
+va05_item,42,sales_to_sku_numerator,UMVKZ,Numerator for conversion of sales qty to SKU,INTEGER,224541,224541,4,2,sales_to_sku_numerator,integer,package name
+va05_item,43,sales_to_sku_denominator,UMVKN,Denominator for conversion of sales qty to SKU,INTEGER,224541,224541,5,3,sales_to_sku_denominator,integer,package name
+va05_item,44,gross_weight,BRGEW,Gross weight of the item,"NUMERIC(18,3)",224460,224541,12,>2000,gross_weight,"numeric(15,3)",package name
+va05_item,45,net_weight,NTGEW,Net weight of the item,"NUMERIC(18,3)",224460,224541,12,>2000,net_weight,"numeric(15,3)",package name
+va05_item,46,weight_unit_code,GEWEI,Weight unit,VARCHAR(10),224460,224541,2,2,weight_unit_code,varchar(2),package name
+va05_item,47,item_volume,VOLUM,Volume of the item,"NUMERIC(18,3)",21202,224541,11,>2000,item_volume,"numeric(15,3)",package name
+va05_item,48,volume_unit_code,VOLEH,Volume unit,VARCHAR(10),21202,224541,3,8,volume_unit_code,varchar(3),package name
+va05_item,49,originating_document_number,VBELV,Originating document,VARCHAR(20),16722,224541,8,1209,originating_document_number,varchar(8),package name
+va05_item,50,originating_item_number,POSNV,Originating item,VARCHAR(20),16722,224541,4,170,originating_item_number,integer,package name; POSNR domain
+va05_item,51,reference_document_number,VGBEL,Document number of reference document,VARCHAR(20),54882,224541,10,1801,reference_document_number,varchar(10),package name
+va05_item,52,reference_item_number,VGPOS,Item number of reference item,VARCHAR(20),54882,224541,4,239,reference_item_number,integer,package name; POSNR domain
+va05_item,53,update_document_flow_code,UPFLU,Update indicator for sales doc flow,VARCHAR(10),53729,224541,1,1,update_document_flow_code,varchar(1),package name
+va05_item,54,completion_rule_code,ERLRE,Completion rule for quotation/contract,VARCHAR(10),183,224541,1,1,completion_rule_code,varchar(1),package name
+va05_item,55,delivery_priority_code,LPRIO,Delivery priority,VARCHAR(10),2115,224541,2,3,delivery_priority_code,varchar(2),package name
+va05_item,56,plant_code,WERKS,Plant (own or external),VARCHAR(10),224332,224541,4,36,plant_code,varchar(4),approved VA05 list name (0078)
+va05_item,57,storage_location_code,LGORT,Storage location,VARCHAR(10),16564,224541,4,87,storage_location_code,varchar(4),approved VA05 list name (0078)
+va05_item,58,shipping_point_code,VSTEL,Shipping point/receiving point,VARCHAR(10),224156,224541,4,36,shipping_point_code,varchar(4),approved VA05 list name (0078)
+va05_item,59,shipping_route_code,ROUTE,Route,VARCHAR(20),223119,224541,6,7,shipping_route_code,varchar(6),package name
+va05_item,60,bom_origin_code,STKEY,Origin of the bill of material,VARCHAR(10),17481,224541,1,1,bom_origin_code,varchar(1),package name
+va05_item,61,bom_key_date,STDAT,Key date of the bill of material,DATE,4269,224541,10,500,bom_key_date,date,package name
+va05_item,62,bom_number,STLNR,Bill of material,VARCHAR(20),17481,224541,8,281,bom_number,varchar(8),package name
+va05_item,63,bom_item_node_number,STPOS,Bill of material item number,VARCHAR(20),224541,224541,1,1,bom_item_node_number,varchar(1),package name; one value in every row (0)
+va05_item,64,order_probability_pct,AWAHR,Order probability of the item,INTEGER,224541,224541,3,1,order_probability_percent,integer,renamed: no abbreviation; one value in every row (100)
+va05_item,65,created_on_date,ERDAT,Record created on date,DATE,224541,224541,10,>2000,created_on_date,date,package name; ME2K uses it for a creation date
+va05_item,66,created_by_user,ERNAM,User who created record,VARCHAR(40),224541,224541,12,103,created_by_user,varchar(12),approved VA05 list name (0078)
+va05_item,67,created_at_time,ERZET,Entry time,TIME,224541,224541,8,>2000,created_on_time,time,name 0078 gives ERZET
+va05_item,68,tax_classification_1,TAXM1,Tax classification material 1,VARCHAR(10),224154,224541,1,3,tax_classification_1,varchar(1),package name
+va05_item,69,tax_classification_2,TAXM2,Tax classification material 2,VARCHAR(10),224154,224541,1,4,tax_classification_2,varchar(1),package name
+va05_item,70,tax_classification_3,TAXM3,Tax classification material 3,VARCHAR(10),224154,224541,1,3,tax_classification_3,varchar(1),package name
+va05_item,71,tax_classification_4,TAXM4,Tax classification material 4,VARCHAR(10),224154,224541,1,2,tax_classification_4,varchar(1),package name
+va05_item,72,tax_classification_5,TAXM5,Tax classification material 5,VARCHAR(10),224038,224541,1,2,tax_classification_5,varchar(1),package name
+va05_item,73,tax_classification_6,TAXM6,Tax classification material 6,VARCHAR(10),149017,224541,1,2,tax_classification_6,varchar(1),package name
+va05_item,74,tax_classification_7,TAXM7,Tax classification material 7,VARCHAR(10),149017,224541,1,2,tax_classification_7,varchar(1),package name
+va05_item,75,tax_classification_8,TAXM8,Tax classification material 8,VARCHAR(10),149017,224541,1,2,tax_classification_8,varchar(1),package name
+va05_item,76,tax_classification_9,TAXM9,Tax classification material 9,VARCHAR(10),149017,224541,1,2,tax_classification_9,varchar(1),package name
+va05_item,77,fixed_shipping_processing_days,VBEAF,Fixed shipping processing time in days,"NUMERIC(10,2)",224541,224541,4,1,fixed_shipping_processing_days,"numeric(10,2)",package name; one value in every row (0.00)
+va05_item,78,variable_shipping_processing_days,VBEAV,Variable shipping processing time in days,"NUMERIC(10,2)",224541,224541,4,1,variable_shipping_processing_days,"numeric(10,2)",package name; one value in every row (0.00)
+va05_item,79,preceding_reference_flag,VGREF,Preceding document has resulted from reference,BOOLEAN,37975,224541,4,1,preceding_reference_flag,boolean,package name
+va05_item,80,net_price_amount,NETPR,Net price,"NUMERIC(18,2)",224541,224541,13,>2000,net_price_amount,"numeric(23,2)",approved VA05 list name (0078); 892 negative rows kept
+va05_item,81,condition_pricing_unit,KPEIN,Condition pricing unit,INTEGER,224541,224541,1,2,condition_pricing_unit,integer,approved VA05 list name (0078)
+va05_item,82,condition_unit_of_measure,KMEIN,Condition unit,VARCHAR(10),220013,224541,3,10,condition_unit_of_measure,varchar(3),approved VA05 list name (0078)
+va05_item,83,returns_item_flag,SHKZG,Returns item indicator,BOOLEAN,1836,224541,4,1,returns_item_flag,boolean,approved VA05 list name (0078)
+va05_item,84,cash_discount_flag,SKTOF,Cash discount indicator,BOOLEAN,223865,224541,4,1,cash_discount_flag,boolean,package name
+va05_item,85,availability_check_group,MTVFP,Checking group for availability check,VARCHAR(10),224217,224541,2,8,availability_check_group,varchar(2),package name
+va05_item,86,summing_requirements_code,SUMBD,Summing up of requirements,VARCHAR(10),26327,224541,1,2,summing_requirements_code,varchar(1),package name
+va05_item,87,material_pricing_group,KONDM,Material price group,VARCHAR(10),487,224541,2,2,material_pricing_group,varchar(2),package name
+va05_item,88,account_assignment_group_mat,KTGRM,Account assignment group for material,VARCHAR(10),186989,224541,2,16,material_account_assignment_group,varchar(2),renamed: no abbreviation
+va05_item,89,pricing_ok_flag,PRSOK,Pricing is OK,BOOLEAN,194409,224541,4,1,pricing_ok_flag,boolean,package name
+va05_item,90,batch_management_required_flag,XCHPF,Batch management requirement indicator,BOOLEAN,7388,224541,4,1,batch_management_required_flag,boolean,package name
+va05_item,91,batch_management_internal_flag,XCHAR,Batch management indicator (internal),BOOLEAN,7388,224541,4,1,batch_management_internal_flag,boolean,package name
+va05_item,92,minimum_delivery_quantity,LFMNG,Minimum delivery quantity in delivery note processing,"NUMERIC(18,3)",224460,224541,7,15,minimum_delivery_quantity,"numeric(15,3)",package name
+va05_item,93,cost_document_currency,WAVWR,Cost in document currency,"NUMERIC(18,2)",224541,224541,4,1,item_cost_amount,"numeric(23,2)","renamed: amounts end in _amount, the currency is document_currency_code; widened to numeric(23,2); widened to numeric(23,2); one value in every row (0.00)"
+va05_item,94,subtotal1_document_currency,KZWI1,Subtotal 1 from pricing procedure,"NUMERIC(18,2)",224541,224541,4,1,subtotal_1_amount,"numeric(23,2)","renamed: amounts end in _amount, the currency is document_currency_code; widened to numeric(23,2); widened to numeric(23,2); one value in every row (0.00)"
+va05_item,95,subtotal2_document_currency,KZWI2,Subtotal 2 from pricing procedure,"NUMERIC(18,2)",224541,224541,15,>2000,subtotal_2_amount,"numeric(23,2)","renamed: amounts end in _amount, the currency is document_currency_code; widened to numeric(23,2)"
+va05_item,96,subtotal3_document_currency,KZWI3,Subtotal 3 from pricing procedure,"NUMERIC(18,2)",224541,224541,4,1,subtotal_3_amount,"numeric(23,2)","renamed: amounts end in _amount, the currency is document_currency_code; widened to numeric(23,2); widened to numeric(23,2); one value in every row (0.00)"
+va05_item,97,subtotal4_document_currency,KZWI4,Subtotal 4 from pricing procedure,"NUMERIC(18,2)",224541,224541,4,1,subtotal_4_amount,"numeric(23,2)","renamed: amounts end in _amount, the currency is document_currency_code; widened to numeric(23,2); widened to numeric(23,2); one value in every row (0.00)"
+va05_item,98,subtotal5_document_currency,KZWI5,Subtotal 5 from pricing procedure,"NUMERIC(18,2)",224541,224541,4,1,subtotal_5_amount,"numeric(23,2)","renamed: amounts end in _amount, the currency is document_currency_code; widened to numeric(23,2); widened to numeric(23,2); one value in every row (0.00)"
+va05_item,99,subtotal6_document_currency,KZWI6,Subtotal 6 from pricing procedure,"NUMERIC(18,2)",224541,224541,4,1,subtotal_6_amount,"numeric(23,2)","renamed: amounts end in _amount, the currency is document_currency_code; widened to numeric(23,2); widened to numeric(23,2); one value in every row (0.00)"
+va05_item,100,statistical_exchange_rate,STCUR,Exchange rate for statistics,"NUMERIC(14,5)",224309,224541,7,1,statistical_exchange_rate,"numeric(14,5)",package name
+va05_item,101,changed_on_date,AEDAT,Last changed on date,DATE,98756,224541,10,>2000,changed_on_date,date,package name
+va05_item,102,delivery_date_quantity_fixed_flag,FIXMG,Delivery date and quantity fixed,BOOLEAN,2,224541,4,1,delivery_date_quantity_fixed_flag,boolean,package name
+va05_item,103,profit_center_code,PRCTR,Profit center,VARCHAR(20),170848,224541,10,148,profit_center,varchar(10),approved ME2K name (0067)
+va05_item,104,material_group1_code,MVGR1,Material group 1,VARCHAR(10),7,224541,3,3,material_group1_code,varchar(3),package name
+va05_item,105,material_group2_code,MVGR2,Material group 2,VARCHAR(10),1,224541,3,1,material_group2_code,varchar(3),package name
+va05_item,106,material_group3_code,MVGR3,Material group 3,VARCHAR(10),2,224541,3,2,material_group3_code,varchar(3),package name
+va05_item,107,material_group4_code,MVGR4,Material group 4,VARCHAR(10),3,224541,3,1,material_group4_code,varchar(3),package name
+va05_item,108,material_group5_code,MVGR5,Material group 5,VARCHAR(10),1,224541,3,1,material_group5_code,varchar(3),package name
+va05_item,109,component_quantity,KMPMG,Component quantity,"NUMERIC(18,3)",224460,224541,7,13,component_quantity,"numeric(15,3)",package name
+va05_item,110,special_stock_indicator,SOBKZ,Special stock indicator,VARCHAR(10),15414,224541,1,2,special_stock_indicator,varchar(1),package name
+va05_item,111,allocation_indicator_code,VPZUO,Allocation indicator,VARCHAR(10),103429,224541,1,2,allocation_indicator_code,varchar(1),package name
+va05_item,112,wbs_element_code,PS_PSP_PNR,Work breakdown structure element,VARCHAR(40),159771,224541,18,1352,wbs_element_code,varchar(24),package name; holds the DISPLAY form (IN/0079-3-1-..). ⚠ ME2K/ME2J store the display form in wbs_element_internal_id (their names look swapped)
+va05_item,113,conversion_factor_float,UMREF,Conversion factor of quantities,DOUBLE PRECISION,224541,224541,3,1,conversion_factor,double precision,renamed: no type in a name; 0.0 in every row; one value in every row (0.0)
+va05_item,114,account_assignment_category,KNTTP,Account assignment category,VARCHAR(10),15467,224541,1,3,account_assignment_category,varchar(1),package name
+va05_item,115,consumption_posting_code,KZVBR,Consumption posting,VARCHAR(10),1316,224541,1,2,consumption_posting_code,varchar(1),package name
+va05_item,116,object_number,OBJNR,Object number at item level,VARCHAR(40),176808,224541,18,>2000,object_number,varchar(18),package name
+va05_item,117,results_analysis_key,ABGRS,Results analysis key,VARCHAR(20),59,224541,6,1,results_analysis_key,varchar(6),package name
+va05_item,118,requirements_type_code,BEDAE,Requirements type,VARCHAR(10),167137,224541,4,6,requirements_type_code,varchar(4),package name
+va05_item,119,credit_price_amount,CMPRE,Item credit price,"NUMERIC(18,2)",224541,224541,4,1,credit_price_amount,"numeric(23,2)",package name; one value in every row (0.00)
+va05_item,120,credit_active_flag,CMPNT,ID for item with active credit function,BOOLEAN,8248,224541,4,1,credit_active_flag,boolean,package name
+va05_item,121,credit_exchange_rate,CMKUA,Credit data exchange rate at requested delivery date,"NUMERIC(14,5)",127073,224541,7,1,credit_exchange_rate,"numeric(14,5)",package name
+va05_item,122,serial_number_profile,SERAIL,Serial number profile,VARCHAR(10),11444,224541,4,9,serial_number_profile,varchar(4),package name
+va05_item,123,serial_number_count,ANZSN,Number of serial numbers,INTEGER,224541,224541,1,1,serial_number_count,integer,package name; one value in every row (0)
+va05_item,124,manual_price_status_code,MPROK,Status expected price / manual price,VARCHAR(10),190275,224541,1,2,manual_price_status_code,varchar(1),package name
+va05_item,125,preceding_doc_category_code,VGTYP,Document category of preceding SD doc,VARCHAR(10),54882,224541,1,3,preceding_document_category_code,varchar(1),renamed: no abbreviation
+va05_item,126,cost_estimate_number,KALNR,Cost estimate number for cost est. w/o qty structure,VARCHAR(20),8714,224541,9,>2000,cost_estimate_number,varchar(9),package name
+va05_item,127,costing_variant_code,KLVAR,Costing variant,VARCHAR(10),8730,224541,4,2,costing_variant_code,varchar(4),package name
+va05_item,128,bom_item_text_number,SPOSN,BOM item number,VARCHAR(20),14469,224541,4,14,bom_item_text_number,varchar(4),package name
+va05_item,129,business_transaction_type,EXART,Business transaction type for foreign trade,VARCHAR(10),222122,224541,1,1,business_transaction_type,varchar(1),package name
+va05_item,130,bom_category_code,STLTY,BOM category,VARCHAR(10),17481,224541,1,1,bom_category_code,varchar(1),package name
+va05_item,131,bom_item_node_id,STLKN,BOM item node number,VARCHAR(20),14469,224541,2,29,bom_item_node_id,varchar(2),package name
+va05_item,132,bom_internal_counter,STPOZ,Internal counter,VARCHAR(20),14469,224541,2,45,bom_internal_counter,varchar(2),package name
+va05_item,133,costing_sheet_code,KALSM_K,Costing sheet,VARCHAR(20),15466,224541,6,1,costing_sheet_code,varchar(6),package name
+va05_item,134,main_item_pricing_material,UPMAT,Pricing reference material of main item,VARCHAR(40),14896,224541,13,136,main_item_pricing_material,varchar(13),package name
+va05_item,135,main_item_mat_pricing_grp,UKONM,Material pricing group of main item,VARCHAR(10),9,224541,2,1,main_item_material_pricing_group,varchar(2),renamed: no abbreviation
+va05_item,136,credit_price_float,CMPRE_FLT,Item credit price (floating point),DOUBLE PRECISION,224541,224541,3,1,credit_price_value,double precision,renamed: no type in a name; 0.0 in every row; one value in every row (0.0)
+va05_item,137,guaranteed_percentage,ABGES,Guaranteed (factor between 0 and 1),DOUBLE PRECISION,224541,224541,3,1,guaranteed_percentage,double precision,package name; one value in every row (0.0)
+va05_item,138,special_stock_valuation_code,KZBWS,Valuation of special stock,VARCHAR(10),15408,224541,1,1,special_stock_valuation_code,varchar(1),package name
+va05_item,139,tax_amount_document_currency,MWSBP,Tax amount in document currency,"NUMERIC(18,2)",224541,224541,13,>2000,tax_amount,"numeric(23,2)","renamed: amounts end in _amount, the currency is document_currency_code; widened to numeric(23,2)"
+va05_item,140,mrp_area_code,BERID,MRP area,VARCHAR(20),224220,224541,8,82,mrp_area_code,varchar(8),package name
+va05_item,141,profit_center_billing_ref,PCTRF,Profit center billing reference,VARCHAR(20),338,224541,9,37,billing_profit_center_reference,varchar(10),renamed: no abbreviation
+va05_item,142,logical_system_code,LOGSYS_EXT,Logical system,VARCHAR(20),224541,224541,10,1,logical_system_code,varchar(10),package name; one value in every row (GEICLNT900)
+va05_item,143,handover_time,HANDOVERTIME,Handover time at handover location,TIME,224541,224541,8,1,handover_time,time,package name; one value in every row (00:00:00)
+va05_item,144,document_item_date,AUDAT,Document item date,DATE,219258,224541,10,>2000,item_document_date,date,"renamed for word order; ⚠ meaning unverified: differs from the header document_date in 1,771 rows, empty in 5,283"
+va05_item,145,cost_center_code,KOSTL,Cost center,VARCHAR(20),622,224541,8,6,cost_center,varchar(10),approved ME2K name (0067) / owner-prescribed KOSTL -> cost_center
+va05_item,146,work_period_code,PRS_WORK_PERIOD,Work period,VARCHAR(20),224541,224541,7,1,work_period_code,varchar(7),package name; one value in every row (0000000)
+va05_item,147,work_type_code,COD_TIPOTRAB,Type of work code,VARCHAR(10),114500,224541,4,6,work_type_code,varchar(4),package name
+va05_item,148,functional_location_code,ZZTPLNR,Functional location,VARCHAR(40),112811,224541,23,>2000,functional_location_code,varchar(23),package name
+va05_item,149,ipca_percentage,ZZIPCA,IPCA percentage,"NUMERIC(18,8)",224541,224541,10,1,ipca_percentage,"numeric(18,8)",package name; one value in every row (0.00000000)
+va05_item,150,billing_valid_from_date,ZFEFACT_DESDE,Contract/billing valid from date,DATE,114528,224541,10,>2000,billing_valid_from_date,date,"package name (ZFEFACT_DESDE, custom); 16 audited year repairs (owner: ""va05 date fix ok"")"
+va05_item,151,billing_valid_to_date,ZFEFACT_HASTA,Contract/billing valid to date,DATE,114524,224541,10,>2000,billing_valid_to_date,date,"package name (ZFEFACT_HASTA, custom); 27 audited repairs + 4 NULL kept quarantined; ⚠ 10 rows of order 22062740 run to 2078 as SAP delivered"
+va05_item,152,source_document_currency_code,SRC_WAERK,Original SAP currency code prior to RMB->CNY normalization,VARCHAR(10),224541,224541,3,5,source_document_currency_code,varchar(5),approved VA05 list name (0078); the code SAP delivered (RMB kept)
+va05_item,153,created_at,AUDIT_TS,Record load timestamp,TIMESTAMPTZ NOT NULL DEFAULT NOW(),224541,224541,25,1,-,-,"package build timestamp, one value; checked, not stored (as 0078); one value in every row (2026-12-08T10:12:56+00:00)"
+va05_header,+,-,-,DERIVED evidence,-,,30287,,,source_date_repair_note,text,"NEW: on the rows the package repaired or NULLed a date, the raw SAP value, rule and evidence from metadata/va05_quarantined_records.csv; NULL elsewhere. Keeps the original value visible."
+va05_header,+,-,-,DERIVED,-,,30287,,,in_va05_report_list,boolean,NEW: true when the order/item is in the published VA05 list (sales_distribution.va05); false for the 222 orders / 183 ZAGT items VA05 never listed
+va05_item,+,-,-,DERIVED evidence,-,,224541,,,source_date_repair_note,text,"NEW: on the rows the package repaired or NULLed a date, the raw SAP value, rule and evidence from metadata/va05_quarantined_records.csv; NULL elsewhere. Keeps the original value visible."
+va05_item,+,-,-,DERIVED,-,,224541,,,in_va05_report_list,boolean,NEW: true when the order/item is in the published VA05 list (sales_distribution.va05); false for the 222 orders / 183 ZAGT items VA05 never listed

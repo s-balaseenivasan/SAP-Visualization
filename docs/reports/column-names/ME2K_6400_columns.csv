@@ -1,0 +1,123 @@
+list,position,source_heading,sap_technical_name,column_name,repeat_group,repeat_count,occurrence
+,1,Document Date,BEDAT,document_date,,1,1
+,2,Purchasing Document,EBELN,purchasing_document,,1,1
+,3,Vendor/supplying plant,SUPERFIELD,vendor_supplying_plant,,1,1
+,4,Cost Center,KOSTL,cost_center,,1,1
+,5,Short Text,TXZ01,short_text,,1,1
+,6,Material Group,MATKL,material_group,,1,1
+,7,Deletion Indicator (LOEKZ),LOEKZ,deletion_indicator_loekz,,1,1
+,8,Plant,WERKS,plant,,1,1
+,9,Order Quantity,MENGE,order_quantity,,1,1
+,10,Order Unit,MEINS,order_unit,,1,1
+,11,Net price,NETPR,net_price,,1,1
+,12,Currency,WAERS,currency,,1,1
+,13,Still to be delivered (qty),MGLIEF,still_to_be_delivered_qty,,1,1
+,14,Still to be invoiced (qty),MGINV,still_to_be_invoiced_qty,,1,1
+,15,Still to be delivered (value),WTLIEF,still_to_be_delivered_value,,1,1
+,16,Still to be invoiced (val.),WTINV,still_to_be_invoiced_val,,1,1
+,17,Item (EBELP),EBELP,item_ebelp,,1,1
+,18,Material,EMATN,material,,1,1
+,19,Acc. assgt quantity,KNTMG,acc_assgt_quantity,,1,1
+,20,Net Order Value,NETWR,net_order_value,,1,1
+,21,Open value,KTWTO,open_value,,1,1
+,22,Total open value,OFZWT,total_open_value,,1,1
+,23,WBS Element,PS_PSP_PNR,wbs_element1,wbs_element,2,1
+,24,Order,AUFNR,order,,1,1
+,25,Profit Center,PRCTR,profit_center,,1,1
+,26,G/L Account,SAKTO,g_l_account,,1,1
+,27,Name of Vendor,VENDOR_NAME,name_of_vendor,,1,1
+,28,Purchasing Group,EKGRP,purchasing_group,,1,1
+,29,Purch. Organization,EKORG,purch_organization,,1,1
+,30,Goods recipient,WEMPF,goods_recipient,,1,1
+,31,Lease-Out,SMIVE,lease_out,,1,1
+,32,Order Price Unit,BPRME,order_price_unit,,1,1
+,33,WBS element,PSP_PNR,wbs_element2,wbs_element,2,2
+,34,Asset,ANLN1,asset,,1,1
+,35,Subnumber,ANLN2,subnumber,,1,1
+,36,Acct Assignment Cat.,KNTTP,acct_assignment_cat,,1,1
+,37,Activity Type,LSTAR,activity_type,,1,1
+,38,Budget Period,BUDGET_PD,budget_period,,1,1
+,39,Building,SGENR,building,,1,1
+,40,Business Area,GSBER,business_area,,1,1
+,41,Business Entity,SWENR,business_entity,,1,1
+,42,Business Process,PRZNR,business_process,,1,1
+,43,Change ID,SRV_UPDKZ,change_id,,1,1
+,44,Collective Number,SUBMI,collective_number,,1,1
+,45,Commitment Item,FIPOS,commitment_item,,1,1
+,46,Configurable Item Number,EXLIN,configurable_item_number,,1,1
+,47,Contract Number,RECNNR,contract_number,,1,1
+,48,Control indicator,BSAKZ,control_indicator,,1,1
+,49,Controlling Area,KOKRS,controlling_area,,1,1
+,50,Correction items,SBERI,correction_items,,1,1
+,51,Correction Object,TCNO,correction_object,,1,1
+,52,Counter (APLZL),APLZL,counter_aplzl,,1,1
+,53,Counter (APLZL_ORD),APLZL_ORD,counter_aplzl_ord,,1,1
+,54,Created on,AEDAT,created_on,,1,1
+,55,Deletion Indicator (LOEKZ_K),LOEKZ_K,deletion_indicator_loekz_k,,1,1
+,56,Distribution (%),VPROZ,distribution,,1,1
+,57,Document item,KBLPOS,document_item,,1,1
+,58,Earmarked Funds,KBLNR,earmarked_funds,,1,1
+,59,Ext.Hierarchy Category,EHTYP,ext_hierarchy_category,,1,1
+,60,External Sort Number,EXSNR,external_sort_number,,1,1
+,61,Functional Area,FKBER,functional_area,,1,1
+,62,Fund,GEBER,fund,,1,1
+,63,Funds Center,FISTL,funds_center,,1,1
+,64,Grant,GRANT_NBR,grant,,1,1
+,65,Incomplete,MEMORY,incomplete,,1,1
+,66,Issuing Storage Loc.,RESLO,issuing_storage_loc,,1,1
+,67,Item (VBELP),VBELP,item_vbelp,,1,1
+,68,Item Category (PSTYP),PSTYP,item_category_pstyp,,1,1
+,69,Item Category (EPSTP),EPSTP,item_category_epstp,,1,1
+,70,Land,SGRNR,land,,1,1
+,71,Management Contract,SVWNR,management_contract,,1,1
+,72,Network,NPLNR,network,,1,1
+,73,No. of Positions,AZPOS,no_of_positions,,1,1
+,74,Non-deductible,NAVNW,non_deductible,,1,1
+,75,Notified Quantity,LAMNG,notified_quantity,,1,1
+,76,Open Target Quantity,OFZMG,open_target_quantity,,1,1
+,77,Operation/Activity,VORNR,operation_activity,,1,1
+,78,Outline Agreement,KONNR,outline_agreement,,1,1
+,79,Package number,PACKNO,package_number,,1,1
+,80,Partner,VPTNR,partner,,1,1
+,81,PO history/release documentation,ICON_PO_HIST,po_history_release_documentation,,1,1
+,82,Price Unit,PEINH,price_unit,,1,1
+,83,Principal Agmt Item,KTPNR,principal_agmt_item,,1,1
+,84,Profitab. Segmt No.,PAOBJNR,profitab_segmt_no,,1,1
+,85,Purch. Doc. Category,BSTYP,purch_doc_category,,1,1
+,86,Purchasing Doc. Type,BSART,purchasing_doc_type,,1,1
+,87,Purchasing Info Rec.,INFNR,purchasing_info_rec,,1,1
+,88,Qty Released to Date,KTMGR,qty_released_to_date,,1,1
+,89,Quantity in SKU,LAGMG,quantity_in_sku,,1,1
+,90,Quotation Deadline,AGDAT,quotation_deadline,,1,1
+,91,Real Estate Key,IMKEY,real_estate_key,,1,1
+,92,Recovery Indicator,RECID,recovery_indicator,,1,1
+,93,Reference Date,DABRZ,reference_date,,1,1
+,94,Release group,FRGGR,release_group,,1,1
+,95,Release indicator,FRGKE,release_indicator,,1,1
+,96,Release status,FRGZU,release_status,,1,1
+,97,Release Strategy,FRGSX,release_strategy,,1,1
+,98,Released value,KTWTR,released_value,,1,1
+,99,Rental Unit,SMENR,rental_unit,,1,1
+,100,Req. Tracking Number,BEDNR,req_tracking_number,,1,1
+,101,Reqmt Priority,PRIO_REQ,reqmt_priority,,1,1
+,102,Requirement Segment,SGT_RCAT,requirement_segment,,1,1
+,103,Requirement Urgency,PRIO_URG,requirement_urgency,,1,1
+,104,RFQ status,STATU,rfq_status,,1,1
+,105,Routing number for operations (AUFPL),AUFPL,routing_number_for_operations_aufpl,,1,1
+,106,Routing number for operations (AUFPL_ORD),AUFPL_ORD,routing_number_for_operations_aufpl_ord,,1,1
+,107,Schedule Line Number,VETEN,schedule_line_number,,1,1
+,108,SD Document,VBELN,sd_document,,1,1
+,109,Seq. No. of Account Assgt,ZEKKN,seq_no_of_account_assgt,,1,1
+,110,Service Charge Key,SNKSL,service_charge_key,,1,1
+,111,Settlement Unit,SEMPSL,settlement_unit,,1,1
+,112,Smart Number,LONGNUM,smart_number,,1,1
+,113,Stock Segment,SGT_SCAT,stock_segment,,1,1
+,114,Stockkeeping unit,LMEIN,stockkeeping_unit,,1,1
+,115,Storage Location,LGORT,storage_location,,1,1
+,116,Target Quantity,KTMNG,target_quantity,,1,1
+,117,Target Val. (Header),KTWRT,target_val_header,,1,1
+,118,Tax code,MWSKZ,tax_code,,1,1
+,119,Tax Jurisdiction,TXJCD,tax_jurisdiction,,1,1
+,120,Unloading Point,ABLAD,unloading_point,,1,1
+,121,Validity Per. Start,KDATB,validity_per_start,,1,1
+,122,Validity Period End,KDATE,validity_period_end,,1,1

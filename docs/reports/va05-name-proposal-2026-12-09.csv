@@ -1,0 +1,53 @@
+ordinal,package_name,sap_field,sap_heading,package_type,filled,rows,max_length,recommended_name,recommended_type,reason
+1,id,,Surrogate row ID,BIGINT NOT NULL,343173,343173,6,id,-,"package row id; checked = row number, not stored"
+2,sales_document_number,VBELN,Sales document number,VARCHAR(20) NOT NULL,343173,343173,8,sales_document_number,varchar(10),name already used for VBELN in ME2K/ME2J; 8 digits measured
+3,sales_document_item,POSNR,Sales document item number,VARCHAR(20) NOT NULL,343173,343173,5,sales_document_item,integer,package name; integer like ME2 purchasing_document_item (no leading zeros in data)
+4,schedule_line_number,ETENR,Schedule line number,VARCHAR(10),335579,343173,3,schedule_line_number,integer,"package name; empty in 7,594 rows (items with no schedule line)"
+5,item_description,ARKTX,Short text for sales order item,TEXT,343157,343173,40,item_short_text,varchar(40),approved ME2N/ME2K/ME2J/ME2M name for the item short text (ARKTX is SD's item short text)
+6,sales_document_type,AUART,Sales document type,VARCHAR(10),343173,343173,4,sales_document_type,varchar(4),package name
+7,document_date,AUDAT,Document date,DATE,343173,343173,10,document_date,date,package name; AUDAT populated in every row
+8,confirmed_quantity,BMENG,Confirmed quantity,"NUMERIC(18,3)",343173,343173,10,confirmed_quantity,"numeric(15,3)",package name; quantity scale 3 as other T-Codes
+9,customer_po_number,BSTNK,Customer purchase order number,VARCHAR(60),341963,343173,20,customer_po_number,varchar(35),package name
+10,po_reference_number,BSTKD,Customer purchase order reference,VARCHAR(60),342810,343173,35,customer_po_reference_number,varchar(35),"renamed: BSTKD is the customer's PO reference, ""po_"" alone reads as our own PO"
+11,batch_number,CHARG,Batch number,VARCHAR(20),444,343173,7,batch_number,varchar(10),package name
+12,schedule_line_delivery_date,EDATU,Schedule line delivery date,DATE,335579,343173,10,schedule_line_delivery_date,date,package name
+13,created_by_user,ERNAM,User who created record,VARCHAR(40),343173,343173,12,created_by_user,varchar(12),name QM03 already uses for ERNAM
+14,billing_block_code,FAKSK,Billing block,VARCHAR(10),71,343173,2,billing_block_code,varchar(2),package name
+15,sold_to_customer_number,KUNNR,Sold-to party,VARCHAR(20),343173,343173,7,customer_code,varchar(10),"owner-approved name for KUNNR (revision 0062, FBL5N)"
+16,exchange_rate,KURSK,Exchange rate for price determination,"NUMERIC(14,5)",343173,343173,8,exchange_rate,"numeric(14,5)",name FI already uses
+17,cumulative_order_quantity,KWMENG,Cumulative order quantity in sales units,"NUMERIC(18,3)",343173,343173,10,cumulative_order_quantity,"numeric(15,3)",package name
+18,storage_location_code,LGORT,Storage location,VARCHAR(10),31894,343173,4,storage_location_code,varchar(4),approved ME2N/ME2K/ME2J name
+19,delivery_block_code,LIFSK,Delivery block,VARCHAR(10),34,343173,2,delivery_block_code,varchar(2),package name
+20,material_number,MATNR,Material number,VARCHAR(40),343173,343173,15,material_code,varchar(18),owner-approved name for MATNR (revision 0062)
+21,base_unit_of_measure,MEINS,Base unit of measure,VARCHAR(10),343173,343173,3,base_unit_of_measure,varchar(3),MB51's approved name (VBAP-MEINS is the base unit; ME2's order_unit_of_measure is EKPO's order unit)
+22,customer_name,NAME1,Sold-to party name,TEXT,343173,343173,35,customer_name,varchar(40),VCUST's name for the customer NAME1 (MKVZ's vendor_name is a vendor)
+23,cp_price_unit,CSEIN,Customer price unit,INTEGER,343173,343173,1,customer_price_unit,integer,renamed: no abbreviations; 0 in every row
+24,net_price_amount,NETPR,Net price,"NUMERIC(18,2)",343173,343173,13,net_price_amount,"numeric(23,2)","approved ME2 name; amount widened to the standard numeric(23,2)"
+25,condition_pricing_unit,KPEIN,Condition pricing unit,INTEGER,343173,343173,1,condition_pricing_unit,integer,package name
+26,condition_unit_of_measure,KMEIN,Condition unit,VARCHAR(10),333509,343173,3,condition_unit_of_measure,varchar(3),package name
+27,order_net_value_amount,NETWR_AK,Net value from header/order summary,"NUMERIC(18,2)",343173,343173,14,order_net_value_amount,"numeric(23,2)","package name; the ORDER's value, repeated on every line of the order"
+28,item_net_value_amount,NETWR,Net value of sales document item,"NUMERIC(18,2)",343173,343173,15,item_net_value_amount,"numeric(23,2)","package name; NOT ME2's net_order_value_amount (that is EKPO-NETWR, a purchase item)"
+29,division_code,SPART,Division,VARCHAR(10),343173,343173,2,division_code,varchar(2),VCUST's name
+30,item_status_code,STATUS,Short document status code,VARCHAR(10),281985,343173,1,item_status_code,varchar(1),package name
+31,processing_status_text,STATU,Overall processing status label,VARCHAR(40),343173,343173,19,processing_status_text,varchar(40),package name; NOT ME2's rfq_status (a different status)
+32,sales_organization_code,VKORG,Sales organization,VARCHAR(10),343173,343173,4,sales_organization_code,varchar(4),VCUST's name
+33,sales_unit_of_measure,VRKME,Sales unit,VARCHAR(10),343173,343173,3,sales_unit_of_measure,varchar(3),package name
+34,shipping_point_code,VSTEL,Shipping point,VARCHAR(10),342928,343173,4,shipping_point_code,varchar(4),package name
+35,distribution_channel_code,VTWEG,Distribution channel,VARCHAR(10),343173,343173,2,distribution_channel_code,varchar(2),VCUST's name
+36,goods_issue_date,WADAT,Planned goods issue date,DATE,335013,343173,10,goods_issue_date,date,package name
+37,document_currency_code,WAERK,Normalized ISO currency code (RMB->CNY),VARCHAR(10),343173,343173,3,document_currency_code,varchar(3),"approved name across FI/ME2; ISO, RMB stored as CNY (Q19)"
+38,plant_code,WERKS,Plant,VARCHAR(10),343035,343173,4,plant_code,varchar(4),owner-prescribed (WERKS -> plant_code)
+39,schedule_order_quantity,WMENG,Schedule line order quantity in sales units,"NUMERIC(18,3)",343173,343173,10,schedule_line_order_quantity,"numeric(15,3)",renamed for clarity: WMENG is the schedule line's order quantity
+40,order_reason_code,AUGRU,Order reason,VARCHAR(10),9861,343173,3,order_reason_code,varchar(3),package name
+41,rejection_reason_code,ABGRU,Reason for rejection,VARCHAR(10),23108,343173,2,rejection_reason_code,varchar(2),package name
+42,order_probability_pct,AWAHR,Order probability,INTEGER,343173,343173,3,order_probability_percent,integer,renamed: no abbreviations
+43,sold_to_address_number,ADRNR,Sold-to address number,VARCHAR(20),343173,343173,10,customer_address_number,varchar(10),renamed to match customer_code
+44,sd_document_category_code,VBTYP,SD document category,VARCHAR(10),343173,343173,1,sales_document_category_code,varchar(1),"renamed: no ""sd"" abbreviation"
+45,returns_item_flag,SHKZG,Returns / debit-credit indicator,BOOLEAN,1836,343173,4,returns_item_flag,boolean,"package name; true in 1,836 rows, empty otherwise"
+46,pricing_date,PRSDT,Date for pricing and exchange rate,DATE,343154,343173,10,pricing_date,date,package name
+47,functional_location_code,ZZTPLNR,Functional location,VARCHAR(40),112812,343173,23,functional_location_code,varchar(40),package name (customer field ZZTPLNR)
+48,functional_location_desc,ZZPLTXT,Functional location description,TEXT,112812,343173,40,functional_location_description,varchar(40),renamed: no abbreviations (customer field ZZPLTXT)
+49,created_on_date,ERDAT,Created on date,DATE,343173,343173,10,created_on_date,date,name QM03 / ME2K sources already use for ERDAT
+50,created_at_time,ERZET,Entry time,TIME,343173,343173,8,created_on_time,time,renamed: pairs with created_on_date; created_at is reserved for the audit column
+51,source_document_currency_code,,Original SAP currency code prior to RMB->CNY normalization,VARCHAR(10),343173,343173,3,source_document_currency_code,varchar(3),"package evidence: the code as SAP delivered it (RMB kept), as ME2N/ME2K"
+52,created_at,,Record load timestamp,TIMESTAMPTZ NOT NULL DEFAULT NOW(),343173,343173,25,created_at,-,"package build timestamp; checked constant, not stored"

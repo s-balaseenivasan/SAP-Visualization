@@ -1,0 +1,361 @@
+list,position,source_heading,sap_technical_name,column_name,repeat_group,repeat_count,occurrence
+MKVZ list,1,Vendor,LIFNR,vendor1,vendor,4,1
+MKVZ list,2,Name of vendor,NAME1,name_of_vendor,,1,1
+MKVZ list,3,Street,STRAS,street1,street,3,1
+MKVZ list,4,Country,LAND1,country1,country,2,1
+MKVZ list,5,Postal Code,PSTLZ,postal_code1,postal_code,2,1
+MKVZ list,6,City,ORT01,city1,city,3,1
+MKVZ list,7,Account group,KTOKK,account_group1,account_group,2,1
+MKVZ list,8,Central purchasing block,SPERM,central_purchasing_block1,central_purchasing_block,2,1
+MKVZ list,9,Central deletion flag,LOEVM,central_deletion_flag1,central_deletion_flag,2,1
+MKVZ list,10,Purch. block for purchasing organization,SPERM_LFM1,purch_block_for_purchasing_organization1,purch_block_for_purchasing_organization,2,1
+MKVZ list,11,Delete flag for purchasing organization,LOEVM_LFM1,delete_flag_for_purchasing_organization1,delete_flag_for_purchasing_organization,2,1
+MKVZ list,12,Order currency,WAERS,order_currency1,order_currency,2,1
+MKVZ list,13,Terms of Payment,ZTERM,terms_of_payment1,terms_of_payment,3,1
+MKVZ list,14,Purch. Organization,EKORG,purch_organization1,purch_organization,2,1
+MKVZ list,15,Purch. Org. Descr.,EKOTX,purch_org_descr,,1,1
+MKVZ list,16,Incoterms,INCO1,incoterms1,incoterms,2,1
+MKVZ list,17,Incoterms (Part 2),INCO2,incoterms_part_21,incoterms_part_2,2,1
+MKVZ list,18,Telephone,TELF1,telephone1,telephone,2,1
+MKVZ list,19,Search term,SORTL,search_term1,search_term,2,1
+MKVZ list,20,Block function,SPERQ,block_function1,block_function,2,1
+MKVZ list,21,One-time account,XCPDK,one_time_account1,one_time_account,2,1
+MKVZ list,22,Minimum order value,MINBW,minimum_order_value1,minimum_order_value,2,1
+MKVZ list,23,Salesperson,VERKF,salesperson1,salesperson,2,1
+MKVZ list,24,Reference Purchasing Org.,EKORZ,reference_purchasing_org,,1,1
+MKVZ list,25,Number of Purchasing Organizations,AZEKORG,number_of_purchasing_organizations,,1,1
+LFM1,1,Vendor,LIFNR,vendor2,vendor,4,2
+LFM1,2,Purch. Organization,EKORG,purch_organization2,purch_organization,2,2
+LFM1,3,Incoterms,INCO1,incoterms2,incoterms,2,2
+LFM1,4,Terms of Payment,ZTERM,terms_of_payment2,terms_of_payment,3,2
+LFM1,5,Created on,ERDAT,created_on1,created_on,3,1
+LFM1,6,Created by,ERNAM,created_by1,created_by,3,1
+LFM1,7,Purch. block for purchasing organization,SPERM,purch_block_for_purchasing_organization2,purch_block_for_purchasing_organization,2,2
+LFM1,8,Delete flag for purchasing organization,LOEVM,delete_flag_for_purchasing_organization2,delete_flag_for_purchasing_organization,2,2
+LFM1,9,ABC indicator,LFABC,abc_indicator,,1,1
+LFM1,10,Order currency,WAERS,order_currency2,order_currency,2,2
+LFM1,11,Salesperson,VERKF,salesperson2,salesperson,2,2
+LFM1,12,Telephone,TELF1,telephone2,telephone,2,2
+LFM1,13,Minimum order value,MINBW,minimum_order_value2,minimum_order_value,2,2
+LFM1,14,Incoterms (Part 2),INCO2,incoterms_part_22,incoterms_part_2,2,2
+LFM1,15,GR-Based Inv. Verif.,WEBRE,gr_based_inv_verif,,1,1
+LFM1,16,Acknowledgment Reqd,KZABS,acknowledgment_reqd,,1,1
+LFM1,17,"Schema Group, Vendor",KALSK,schema_group_vendor,,1,1
+LFM1,18,Automatic PO,KZAUT,automatic_po,,1,1
+LFM1,19,ModeOfTrnsprt-Border,EXPVZ,modeoftrnsprt_border,,1,1
+LFM1,20,Customs office,ZOLLA,customs_office,,1,1
+LFM1,21,Pricing Date Control,MEPRF,pricing_date_control,,1,1
+LFM1,22,Purchasing Group,EKGRP,purchasing_group,,1,1
+LFM1,23,Eval. receipt sett.,XERSY,eval_receipt_sett,,1,1
+LFM1,24,Planned Deliv. Time,PLIFZ,planned_deliv_time,,1,1
+LFM1,25,Planning calendar,MRPPP,planning_calendar,,1,1
+LFM1,26,Planning cycle,LFRHY,planning_cycle,,1,1
+LFM1,27,Order entry: vendor,LIBES,order_entry_vendor,,1,1
+LFM1,28,Vendor price marking,LIPRE,vendor_price_marking,,1,1
+LFM1,29,Rack jobbing,LISER,rack_jobbing,,1,1
+LFM1,30,Incoterms Version,INCOV,incoterms_version,,1,1
+LFM1,31,Incoterms Location 1,INCO2_L,incoterms_location_1,,1,1
+LFM1,32,Incoterms Location 2,INCO3_L,incoterms_location_2,,1,1
+LFM1,33,Price determination,PRFRE,price_determination,,1,1
+LFM1,34,Qualifying for DKd,NRGEW,qualifying_for_dkd,,1,1
+LFM1,35,Subseq. sett. index,BOIND,subseq_sett_index,,1,1
+LFM1,36,Doc. index active,BLIND,doc_index_active,,1,1
+LFM1,37,Returns vendor,KZRET,returns_vendor,,1,1
+LFM1,38,Sort criterion,SKRIT,sort_criterion,,1,1
+LFM1,39,Confirmation Control,BSTAE,confirmation_control,,1,1
+LFM1,40,Rounding Profile,RDPRF,rounding_profile,,1,1
+LFM1,41,Unit of Measure Grp,MEGRU,unit_of_measure_grp,,1,1
+LFM1,42,Vendor service level,VENSL,vendor_service_level,,1,1
+LFM1,43,LB restriction profile,BOPNR,lb_restriction_profile,,1,1
+LFM1,44,Aut. ev. GRSetmt.Ret,XERSR,aut_ev_grsetmt_ret,,1,1
+LFM1,45,Acc. with vendor,EIKTO,acc_with_vendor,,1,1
+LFM1,46,Release Creation Profile,ABUEB,release_creation_profile,,1,1
+LFM1,47,PROACT control prof.,PAPRF,proact_control_prof,,1,1
+LFM1,48,Agency business,AGREL,agency_business,,1,1
+LFM1,49,Revaluation,XNBWY,revaluation,,1,1
+LFM1,50,Shipping Conditions,VSBED,shipping_conditions,,1,1
+LFM1,51,Service-Based Invoice Verification,LEBRE,service_based_invoice_verification,,1,1
+LFM1,52,Subseq. settlement,BOLRE,subseq_settlement,,1,1
+LFM1,53,B.vol.comp./ag.nec.,UMSAE,b_vol_comp_ag_nec,,1,1
+LFM1,54,Vendor RMA Number Required,VENDOR_RMA_REQ,vendor_rma_number_required,,1,1
+LFM1,55,Exchange Key,J_1NBOESL,exchange_key,,1,1
+LFM1,56,Auto. debit creation,AUBEL,auto_debit_creation,,1,1
+LFM1,57,Settlement profile for automatic ERS,VALID_PRO,settlement_profile_for_automatic_ers,,1,1
+LFM1,58,Absolute surcharge,HSCABS,absolute_surcharge,,1,1
+LFM1,59,Percentage handling surcharge,HSCPE,percentage_handling_surcharge,,1,1
+LFM1,60,Minimum handling surcharge,HSCMIN,minimum_handling_surcharge,,1,1
+LFM1,61,Maximum handling surcharge,HSCMAX,maximum_handling_surcharge,,1,1
+LFM1,62,Pricing on sub-items,UPPRS,pricing_on_sub_items,,1,1
+LFM1,63,Activity Profile,ACTIVITY_PROFIL,activity_profile,,1,1
+LFM1,64,Transportation Chain,TRANSPORT_CHAIN,transportation_chain1,transportation_chain,2,1
+LFM1,65,Staging Time,STAGING_TIME,staging_time1,staging_time,2,1
+LFB1,1,Vendor,LIFNR,vendor3,vendor,4,3
+LFB1,2,Company Code,BUKRS,company_code,,1,1
+LFB1,3,Personnel Number,PERNR,personnel_number,,1,1
+LFB1,4,Created on,ERDAT,created_on2,created_on,3,2
+LFB1,5,Created by,ERNAM,created_by2,created_by,3,2
+LFB1,6,Posting block for company code,SPERR,posting_block_for_company_code,,1,1
+LFB1,7,Deletion flag for company code,LOEVM,deletion_flag_for_company_code,,1,1
+LFB1,8,Sort key,ZUAWA,sort_key,,1,1
+LFB1,9,Reconciliation acct,AKONT,reconciliation_acct,,1,1
+LFB1,10,Authorization Group,BEGRU,authorization_group1,authorization_group,2,1
+LFB1,11,Interest indicator,VZSKZ,interest_indicator,,1,1
+LFB1,12,Payment methods,ZWELS,payment_methods,,1,1
+LFB1,13,Clearing with cust.,XVERR,clearing_with_cust,,1,1
+LFB1,14,Payment block,ZAHLS,payment_block1,payment_block,2,1
+LFB1,15,Terms of Payment,ZTERM,terms_of_payment3,terms_of_payment,3,3
+LFB1,16,Account with vendor,EIKTO,account_with_vendor,,1,1
+LFB1,17,Clerk at vendor,ZSABE,clerk_at_vendor,,1,1
+LFB1,18,Account memo,KVERM,account_memo,,1,1
+LFB1,19,Planning group,FDGRV,planning_group,,1,1
+LFB1,20,Clerk Abbreviation,BUSAB,clerk_abbreviation,,1,1
+LFB1,21,Head office,LNRZE,head_office,,1,1
+LFB1,22,Alternative payee,LNRZB,alternative_payee1,alternative_payee,2,1
+LFB1,23,Key date of last int. calc.,ZINDT,key_date_of_last_int_calc,,1,1
+LFB1,24,Interest calc. frequency,ZINRT,interest_calc_frequency,,1,1
+LFB1,25,Date of last interest run,DATLZ,date_of_last_interest_run,,1,1
+LFB1,26,Local processing,XDEZV,local_processing,,1,1
+LFB1,27,B/exch.limit,WEBTR,b_exch_limit,,1,1
+LFB1,28,Check cashing time,KULTG,check_cashing_time,,1,1
+LFB1,29,Check double invoice,REPRF,check_double_invoice,,1,1
+LFB1,30,Tolerance group,TOGRU,tolerance_group,,1,1
+LFB1,31,House Bank,HBKID,house_bank,,1,1
+LFB1,32,Individual pmnt,XPORE,individual_pmnt,,1,1
+LFB1,33,Exemption number,QSZNR,exemption_number,,1,1
+LFB1,34,Valid  until,QSZDT,valid_until1,valid_until,2,1
+LFB1,35,Withholding Tax Code,QSSKZ,withholding_tax_code,,1,1
+LFB1,36,Subsidy indic.,BLNKZ,subsidy_indic,,1,1
+LFB1,37,Minority indicator,MINDK,minority_indicator,,1,1
+LFB1,38,Previous account no.,ALTKN,previous_account_no,,1,1
+LFB1,39,Grouping key,ZGRUP,grouping_key1,grouping_key,2,1
+LFB1,40,Grouping key,MGRUP,grouping_key2,grouping_key,2,2
+LFB1,41,Pmt meth. supplement,UZAWE,pmt_meth_supplement,,1,1
+LFB1,42,Recipient type,QSREC,recipient_type,,1,1
+LFB1,43,Exemption authority,QSBGR,exemption_authority,,1,1
+LFB1,44,WH Tax Country,QLAND,wh_tax_country,,1,1
+LFB1,45,Pmnt advice by EDI,XEDIP,pmnt_advice_by_edi,,1,1
+LFB1,46,Release group,FRGRP,release_group,,1,1
+LFB1,47,Del.tolerance grp,TOGRR,del_tolerance_grp,,1,1
+LFB1,48,Accounting clerk's fax,TLFXS,accounting_clerk_s_fax,,1,1
+LFB1,49,Clerk's internet address,INTAD,clerk_s_internet_address,,1,1
+LFB1,50,Accts for alt. payee,XLFZB,accts_for_alt_payee1,accts_for_alt_payee,2,1
+LFB1,51,Credit memo pyt term,GUZTE,credit_memo_pyt_term,,1,1
+LFB1,52,Activity Code GI Tax,GRICD,activity_code_gi_tax,,1,1
+LFB1,53,Distribution Type,GRIDT,distribution_type,,1,1
+LFB1,54,Account statement,XAUSZ,account_statement,,1,1
+LFB1,55,Certification Date,CERDT,certification_date,,1,1
+LFB1,56,Confirm.status f.CCd,CONFS,confirm_status_f_ccd,,1,1
+LFB1,57,Confirmation date,UPDAT,confirmation_date1,confirmation_date,2,1
+LFB1,58,Confirmation time,UPTIM,confirmation_time1,confirmation_time,2,1
+LFB1,59,CoCd deletion block,NODEL,cocd_deletion_block,,1,1
+LFB1,60,Accting clerk's telephone no.,TLFNS,accting_clerk_s_telephone_no,,1,1
+LFB1,61,Paymt Advice by XML,AVSND,paymt_advice_by_xml,,1,1
+LFB1,62,E-Mail for Avis,AD_HASH,e_mail_for_avis,,1,1
+LFB1,63,Business Purpose Completed Flag,CVP_XBLCK_B,business_purpose_completed_flag1,business_purpose_completed_flag,2,1
+LFB1,64,main economic activity per CIIU code,CIIUCODE,main_economic_activity_per_ciiu_code,,1,1
+LFB1,65,Ledger expiration date,ZBOKD,ledger_expiration_date,,1,1
+LFB1,66,Future Withholding tax code,ZQSSKZ,future_withholding_tax_code,,1,1
+LFB1,67,Valid  until,ZQSZDT,valid_until2,valid_until,2,2
+LFB1,68,Future Exemption number,ZQSZNR,future_exemption_number,,1,1
+LFB1,69,Certification date  minimum wage,ZMINDAT,certification_date_minimum_wage,,1,1
+LFB1,70,Subcontractor Type,J_SC_SUBCONTYPE,subcontractor_type,,1,1
+LFB1,71,Completion Date Of Inspection,J_SC_COMPDATE,completion_date_of_inspection,,1,1
+LFB1,72,Offset Method,J_SC_OFFSM,offset_method,,1,1
+LFB1,73,Offset Percentage,J_SC_OFFSR,offset_percentage,,1,1
+LFB1,74,Basis points,BASIS_PNT,basis_points,,1,1
+LFB1,75,Vendor in Execution,GMVKZK,vendor_in_execution,,1,1
+LFB1,76,Prepayment Relevance (Vendor Master),PREPAY_RELEVANT,prepayment_relevance_vendor_master,,1,1
+LFB1,77,Assignment Test Group,ASSIGN_TEST,assignment_test_group,,1,1
+LFB1,78,Group number,ZZGRUPO,group_number,,1,1
+LFB1,79,Condition,ZZCONDICION,condition,,1,1
+LFB1,80,Discount,ZZDESCUENTO,discount,,1,1
+LFB1,81,GST India - TAN,ZZGST_TAN,gst_india_tan,,1,1
+LFB1,82,GST India - CIN for vendors,ZZGST_CIN,gst_india_cin_for_vendors,,1,1
+LFB1,83,GST India - GSTN,ZZGST_GSTN,gst_india_gstn,,1,1
+LFA1,1,Vendor,LIFNR,vendor4,vendor,4,4
+LFA1,2,Country,LAND1,country2,country,2,2
+LFA1,3,Name 1,NAME1,name_11,name_1,3,1
+LFA1,4,Name 2,NAME2,name_21,name_2,3,1
+LFA1,5,Name 3,NAME3,name_31,name_3,2,1
+LFA1,6,Name 4,NAME4,name_4,,1,1
+LFA1,7,City,ORT01,city2,city,3,2
+LFA1,8,District,ORT02,district,,1,1
+LFA1,9,PO Box,PFACH,po_box,,1,1
+LFA1,10,P.O. Box Postal Code,PSTL2,p_o_box_postal_code,,1,1
+LFA1,11,Postal Code,PSTLZ,postal_code2,postal_code,2,2
+LFA1,12,Region,REGIO,region,,1,1
+LFA1,13,Search term,SORTL,search_term2,search_term,2,2
+LFA1,14,Street,STRAS,street2,street,3,2
+LFA1,15,Address,ADRNR,address,,1,1
+LFA1,16,Name 1,MCOD1,name_12,name_1,3,2
+LFA1,17,Name 2,MCOD2,name_22,name_2,3,2
+LFA1,18,City,MCOD3,city3,city,3,3
+LFA1,19,Title,ANRED,title1,title,2,1
+LFA1,20,Train station,BAHNS,train_station,,1,1
+LFA1,21,Int. location no. 1,BBBNR,int_location_no_1,,1,1
+LFA1,22,Int. location no. 2,BBSNR,int_location_no_2,,1,1
+LFA1,23,Authorization Group,BEGRU,authorization_group2,authorization_group,2,2
+LFA1,24,Industry,BRSCH,industry,,1,1
+LFA1,25,Check digit,BUBKZ,check_digit,,1,1
+LFA1,26,Data line,DATLT,data_line,,1,1
+LFA1,27,DME Indicator,DTAMS,dme_indicator,,1,1
+LFA1,28,Instruction key,DTAWS,instruction_key,,1,1
+LFA1,29,Created on,ERDAT,created_on3,created_on,3,3
+LFA1,30,Created by,ERNAM,created_by3,created_by,3,3
+LFA1,31,ISR Number,ESRNR,isr_number,,1,1
+LFA1,32,Corporate Group,KONZS,corporate_group,,1,1
+LFA1,33,Account group,KTOKK,account_group2,account_group,2,2
+LFA1,34,Customer,KUNNR,customer,,1,1
+LFA1,35,Alternative payee,LNRZA,alternative_payee2,alternative_payee,2,2
+LFA1,36,Central deletion flag,LOEVM,central_deletion_flag2,central_deletion_flag,2,2
+LFA1,37,Central posting block,SPERR,central_posting_block,,1,1
+LFA1,38,Central purchasing block,SPERM,central_purchasing_block2,central_purchasing_block,2,2
+LFA1,39,Language Key,SPRAS,language_key,,1,1
+LFA1,40,Tax Number 1,STCD1,tax_number_1,,1,1
+LFA1,41,Tax Number 2,STCD2,tax_number_2,,1,1
+LFA1,42,Sales equalizatn tax,STKZA,sales_equalizatn_tax,,1,1
+LFA1,43,Liable for VAT,STKZU,liable_for_vat,,1,1
+LFA1,44,Telebox number,TELBX,telebox_number,,1,1
+LFA1,45,Telephone 1,TELF1,telephone_1,,1,1
+LFA1,46,Telephone 2,TELF2,telephone_2,,1,1
+LFA1,47,Fax Number,TELFX,fax_number,,1,1
+LFA1,48,Teletex number,TELTX,teletex_number,,1,1
+LFA1,49,Telex number,TELX1,telex_number,,1,1
+LFA1,50,One-time account,XCPDK,one_time_account2,one_time_account,2,2
+LFA1,51,Payee in document,XZEMP,payee_in_document,,1,1
+LFA1,52,Trading Partner,VBUND,trading_partner,,1,1
+LFA1,53,Fiscal address,FISKN,fiscal_address,,1,1
+LFA1,54,VAT Registration No.,STCEG,vat_registration_no,,1,1
+LFA1,55,Natural Person,STKZN,natural_person,,1,1
+LFA1,56,Block function,SPERQ,block_function2,block_function,2,2
+LFA1,57,Place of birth,GBORT,place_of_birth,,1,1
+LFA1,58,Date of birth,GBDAT,date_of_birth,,1,1
+LFA1,59,Sex,SEXKZ,sex,,1,1
+LFA1,60,Credit information number,KRAUS,credit_information_number,,1,1
+LFA1,61,Last ext.review,REVDB,last_ext_review,,1,1
+LFA1,62,Actual QM system,QSSYS,actual_qm_system,,1,1
+LFA1,63,Reference acct group,KTOCK,reference_acct_group,,1,1
+LFA1,64,P.O. Box city,PFORT,p_o_box_city,,1,1
+LFA1,65,Plant,WERKS,plant,,1,1
+LFA1,66,Vendor sub-range relevant,LTSNA,vendor_sub_range_relevant,,1,1
+LFA1,67,Plant level relevant,WERKR,plant_level_relevant,,1,1
+LFA1,68,Factory calendar,PLKAL,factory_calendar,,1,1
+LFA1,69,Status of Data Transfer to Next Release,DUEFL,status_of_data_transfer_to_next_release,,1,1
+LFA1,70,Tax Jurisdiction,TXJCD,tax_jurisdiction,,1,1
+LFA1,71,Payment block,SPERZ,payment_block2,payment_block,2,2
+LFA1,72,SCAC,SCACD,scac,,1,1
+LFA1,73,Carrier freight grp,SFRGR,carrier_freight_grp,,1,1
+LFA1,74,Transportation zone,LZONE,transportation_zone,,1,1
+LFA1,75,Accts for alt. payee,XLFZA,accts_for_alt_payee2,accts_for_alt_payee,2,2
+LFA1,76,ServAgntProcGrp,DLGRP,servagntprocgrp,,1,1
+LFA1,77,Tax type,FITYP,tax_type,,1,1
+LFA1,78,Tax number type,STCDT,tax_number_type,,1,1
+LFA1,79,Social Insurance,REGSS,social_insurance,,1,1
+LFA1,80,Social Ins. Code,ACTSS,social_ins_code,,1,1
+LFA1,81,Tax Number 3,STCD3,tax_number_3,,1,1
+LFA1,82,Tax Number 4,STCD4,tax_number_4,,1,1
+LFA1,83,Tax Number 5,STCD5,tax_number_5,,1,1
+LFA1,84,Tax Number 6,STCD6,tax_number_6,,1,1
+LFA1,85,Tax split,IPISP,tax_split,,1,1
+LFA1,86,Tax base,TAXBS,tax_base,,1,1
+LFA1,87,Profession,PROFS,profession,,1,1
+LFA1,88,"Stat. grp, service agent",STGDL,stat_grp_service_agent,,1,1
+LFA1,89,Ext. manufacturer,EMNFR,ext_manufacturer,,1,1
+LFA1,90,URL,LFURL,url,,1,1
+LFA1,91,Name of Representative,J_1KFREPRE,name_of_representative,,1,1
+LFA1,92,Type of Business,J_1KFTBUS,type_of_business,,1,1
+LFA1,93,Type of Industry,J_1KFTIND,type_of_industry,,1,1
+LFA1,94,Confirmation status,CONFS,confirmation_status,,1,1
+LFA1,95,Confirmation date,UPDAT,confirmation_date2,confirmation_date,2,2
+LFA1,96,Confirmation time,UPTIM,confirmation_time2,confirmation_time,2,2
+LFA1,97,Central del.block,NODEL,central_del_block,,1,1
+LFA1,98,QM system valid to,QSSYSDAT,qm_system_valid_to,,1,1
+LFA1,99,Relevant for POD,PODKZB,relevant_for_pod,,1,1
+LFA1,100,Tax office responsible,FISKU,tax_office_responsible,,1,1
+LFA1,101,Tax Number at Responsible Tax Authority,STENR,tax_number_at_responsible_tax_authority,,1,1
+LFA1,102,Carrier confirmation expected,CARRIER_CONF,carrier_confirmation_expected,,1,1
+LFA1,103,Micro Company,MIN_COMP,micro_company,,1,1
+LFA1,104,Terms of Liability,TERM_LI,terms_of_liability,,1,1
+LFA1,105,CRC number,CRC_NUM,crc_number,,1,1
+LFA1,106,Business Purpose Completed Flag,CVP_XBLCK,business_purpose_completed_flag2,business_purpose_completed_flag,2,2
+LFA1,107,RG Number,RG,rg_number,,1,1
+LFA1,108,Issued by,EXP,issued_by,,1,1
+LFA1,109,State,UF,state,,1,1
+LFA1,110,RG Issuing Date,RGDATE,rg_issuing_date,,1,1
+LFA1,111,RIC Number,RIC,ric_number,,1,1
+LFA1,112,Foreign National Registration,RNE,foreign_national_registration,,1,1
+LFA1,113,RNE Issuing Date,RNEDATE,rne_issuing_date,,1,1
+LFA1,114,CNAE,CNAE,cnae,,1,1
+LFA1,115,Legal Nature,LEGALNAT,legal_nature,,1,1
+LFA1,116,CRT Number,CRTN,crt_number,,1,1
+LFA1,117,ICMS Taxpayer,ICMSTAXPAY,icms_taxpayer,,1,1
+LFA1,118,Industry Main Type,INDTYP,industry_main_type,,1,1
+LFA1,119,Tax Declaration Type,TDT,tax_declaration_type,,1,1
+LFA1,120,Company Size,COMSIZE,company_size,,1,1
+LFA1,121,Declaration Regimen for PIS/COFINS,DECREGPC,declaration_regimen_for_pis_cofins,,1,1
+LFA1,122,DUNS+4 (the last 4 digit),DUNSP4,duns_4_the_last_4_digit,,1,1
+LFA1,123,Capital Amount,J_SC_CAPITAL,capital_amount,,1,1
+LFA1,124,Currency,J_SC_CURRENCY,currency,,1,1
+LFA1,125,Agency Location Code,ALC,agency_location_code,,1,1
+LFA1,126,Payment Office,PMT_OFFICE,payment_office,,1,1
+LFA1,127,Processor group,PSOFG,processor_group,,1,1
+LFA1,128,SLAPrepr.Proced,PSOIS,slaprepr_proced,,1,1
+LFA1,129,Name 1,PSON1,name_13,name_1,3,3
+LFA1,130,Name 2,PSON2,name_23,name_2,3,3
+LFA1,131,Name 3,PSON3,name_32,name_3,2,2
+LFA1,132,First Name,PSOVN,first_name,,1,1
+LFA1,133,Title,PSOTL,title2,title,2,2
+LFA1,134,House number,PSOHS,house_number,,1,1
+LFA1,135,Street,PSOST,street3,street,3,3
+LFA1,136,Date limit: Ext. ID,BORGR_DATUN,date_limit_ext_id,,1,1
+LFA1,137,Annual repetition,BORGR_YEAUN,annual_repetition,,1,1
+LFA1,138,Transportation Chain,TRANSPORT_CHAIN,transportation_chain2,transportation_chain,2,2
+LFA1,139,Staging Time,STAGING_TIME,staging_time2,staging_time,2,2
+LFA1,140,Scheduling Procedure,SCHEDULING_TYPE,scheduling_procedure,,1,1
+LFA1,141,CD: Relevant for Collective Numbering,SUBMI_RELEVANT,cd_relevant_for_collective_numbering,,1,1
+LFA1,142,Type of contract,ZZTIPO_CONTRATO,type_of_contract,,1,1
+LFA1,143,Signed,ZZFIRMADO,signed,,1,1
+LFA1,144,Date of signature,ZZFECHA_FIRMA,date_of_signature,,1,1
+LFA1,145,Valid up to,ZZFECHA_VALIDA,valid_up_to,,1,1
+LFA1,146,Homologable vendor,ZZHOMOLOGABLE,homologable_vendor,,1,1
+LFA1,147,Full Name,ZZSQA_RESP,full_name,,1,1
+LFA1,148,Qualif. Date,ZZFECHA_CUALIF,qualif_date,,1,1
+LFA1,149,Remarks,ZZCOMENTARIO,remarks,,1,1
+LFA1,150,Validity area,ZZAREA_VALIDEZ,validity_area,,1,1
+LFA1,151,Raw Material Vendor,ZZDIRECTO,raw_material_vendor,,1,1
+LFA1,152,SQA Responsible 2,ZZSQA_RESP2,sqa_responsible_2,,1,1
+LFA1,153,Environment System,ZZSISTMA,environment_system,,1,1
+LFA1,154,Expiration date (MA),ZZFECHASISTMA,expiration_date_ma,,1,1
+LFA1,155,Health and Safety System,ZZSISTSS,health_and_safety_system,,1,1
+LFA1,156,Expiration date (HS),ZZFECHASISTSS,expiration_date_hs,,1,1
+LFA1,157,QualificationQuestionnaire,ZZCUESTCALIF,qualificationquestionnaire,,1,1
+LFA1,158,Comodity,ZZCOMODITY,comodity,,1,1
+LFA1,159,Global Vendor,ZZPROV_GLOBAL,global_vendor,,1,1
+LFA1,160,No Checked,ZZNO_REVISADO,no_checked,,1,1
+LFA1,161,Ability to Supply,ZZAPTO_SUMINIS,ability_to_supply,,1,1
+LFA1,162,Global Services Vendor,ZZFL_PROVSERV_GL,global_services_vendor,,1,1
+LFA1,163,CMD reserved 1,CMD_RES_1,cmd_reserved_1,,1,1
+LFA1,164,CMD reserved 2,CMD_RES_2,cmd_reserved_2,,1,1
+LFA1,165,CMD reserved 3,CMD_RES_3,cmd_reserved_3,,1,1
+LFA1,166,CMD reserved 4,CMD_RES_4,cmd_reserved_4,,1,1
+LFA1,167,CMD reserved 5,CMD_RES_5,cmd_reserved_5,,1,1
+LFA1,168,CMD reserved 6,CMD_RES_6,cmd_reserved_6,,1,1
+LFA1,169,CMD reserved 7,CMD_RES_7,cmd_reserved_7,,1,1
+LFA1,170,CMD reserved 8,CMD_RES_8,cmd_reserved_8,,1,1
+LFA1,171,CMD reserved 9,CMD_RES_9,cmd_reserved_9,,1,1
+LFA1,172,CMD reserved 10,CMD_RES_10,cmd_reserved_10,,1,1
+LFA1,173,CMD reserved 11,CMD_RES_11,cmd_reserved_11,,1,1
+LFA1,174,CMD reserved 12,CMD_RES_12,cmd_reserved_12,,1,1
+LFA1,175,CMD reserved 13,CMD_RES_13,cmd_reserved_13,,1,1
+LFA1,176,CMD reserved 14,CMD_RES_14,cmd_reserved_14,,1,1
+LFA1,177,CMD reserved 15,CMD_RES_15,cmd_reserved_15,,1,1
+LFA1,178,CMD reserved 16,CMD_RES_16,cmd_reserved_16,,1,1
+LFA1,179,CMD reserved 17,CMD_RES_17,cmd_reserved_17,,1,1
+LFA1,180,CMD reserved 18,CMD_RES_18,cmd_reserved_18,,1,1
+LFA1,181,CMD reserved 19,CMD_RES_19,cmd_reserved_19,,1,1
+LFA1,182,CMD reserved 20,CMD_RES_20,cmd_reserved_20,,1,1
+LFA1,183,CMD reserved 21,CMD_RES_21,cmd_reserved_21,,1,1
+LFA1,184,CMD reserved 22,CMD_RES_22,cmd_reserved_22,,1,1
+LFA1,185,CMD reserved 23,CMD_RES_23,cmd_reserved_23,,1,1
+LFA1,186,CMD reserved 24,CMD_RES_24,cmd_reserved_24,,1,1
+LFA1,187,CMD reserved 25,CMD_RES_25,cmd_reserved_25,,1,1

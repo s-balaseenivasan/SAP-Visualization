@@ -1,0 +1,472 @@
+list,position,source_heading,sap_technical_name,column_name,repeat_group,repeat_count,occurrence
+VCUST list,1,Customer,KUNNR,customer1,customer,4,1
+VCUST list,2,Sales Organization,VKORG,sales_organization1,sales_organization,2,1
+VCUST list,3,Distribution Channel,VTWEG,distribution_channel1,distribution_channel,2,1
+VCUST list,4,Division,SPART,division1,division,2,1
+VCUST list,5,Sales Office,VKBUR,sales_office1,sales_office,2,1
+VCUST list,6,Sales Group,VKGRP,sales_group1,sales_group,2,1
+VCUST list,7,Name 1,MCOD1,name_11,name_1,5,1
+VCUST list,8,City,MCOD3,city1,city,4,1
+VCUST list,9,Search term,SORTL,search_term1,search_term,2,1
+VCUST list,10,Name 1,NAME,name_12,name_1,5,2
+VCUST list,11,Street,STREET,street1,street,3,1
+VCUST list,12,House Number,STREET_NO,house_number1,house_number,2,1
+VCUST list,13,Postal Code,PCODE,postal_code1,postal_code,2,1
+VCUST list,14,City,CITY,city2,city,4,2
+VCUST list,15,Country,COUNTRY,country1,country,2,1
+VCUST list,16,Region,REGION,region1,region,2,1
+VCUST list,17,Telephone 1,TELF1,telephone_11,telephone_1,2,1
+VCUST list,18,Central order block,AUFSDZ,central_order_block1,central_order_block,2,1
+VCUST list,19,Order block for sales area,AUFSDV,order_block_for_sales_area1,order_block_for_sales_area,2,1
+VCUST list,20,Central delivery block,LIFSDZ,central_delivery_block1,central_delivery_block,2,1
+VCUST list,21,Delivery block for sales area,LIFSDV,delivery_block_for_sales_area1,delivery_block_for_sales_area,2,1
+VCUST list,22,Central billing block,FAKSDZ,central_billing_block1,central_billing_block,2,1
+VCUST list,23,Billing block for sales area,FAKSDV,billing_block_for_sales_area1,billing_block_for_sales_area,2,1
+VCUST list,24,Central deletion flag,LOEVMZ,central_deletion_flag1,central_deletion_flag,2,1
+VCUST list,25,Del. indicator for sales area,LOEVMV,del_indicator_for_sales_area1,del_indicator_for_sales_area,2,1
+VCUST list,26,Central del.block,NODEL,central_del_block1,central_del_block,2,1
+VCUST list,27,Name 2,NAME2,name_21,name_2,4,1
+VCUST list,28,Sales district,BZIRK,sales_district1,sales_district,2,1
+VCUST list,29,Price group,KONDA,price_group1,price_group,2,1
+VCUST list,30,Shipping Conditions,VSBED,shipping_conditions1,shipping_conditions,2,1
+VCUST list,31,Incoterms,INCO1,incoterms1,incoterms,2,1
+VCUST list,32,Incoterms (Part 2),INCO2,incoterms_part_21,incoterms_part_2,2,1
+VCUST list,33,Terms of Payment,ZTERM,terms_of_payment1,terms_of_payment,3,1
+VCUST list,34,Customer classific.,KUKLA,customer_classific1,customer_classific,2,1
+VCUST list,35,Industry,BRSCH,industry1,industry,2,1
+VCUST list,36,E-Mail Address,SMTP_ADDR,e_mail_address1,e_mail_address,3,1
+VCUST list,37,Incoterms Version,INCOV,incoterms_version1,incoterms_version,2,1
+VCUST list,38,Incoterms Location 1,INCO2_L,incoterms_location_11,incoterms_location_1,2,1
+VCUST list,39,Incoterms Location 2,INCO3_L,incoterms_location_21,incoterms_location_2,2,1
+VCUST list,40,Price List,PLTYP,price_list1,price_list,2,1
+VCUST list,41,Business Purpose Completed Flag,CVP_XBLCK,business_purpose_completed_flag1,business_purpose_completed_flag,4,1
+VCUST list,42,Authorization Group,BEGRU,authorization_group1,authorization_group,4,1
+KNA1,1,Customer,KUNNR,customer2,customer,4,2
+KNA1,2,Country,LAND1,country2,country,2,2
+KNA1,3,Name 1,NAME1,name_13,name_1,5,3
+KNA1,4,Name 2,NAME2,name_22,name_2,4,2
+KNA1,5,City,ORT01,city3,city,4,3
+KNA1,6,Postal Code,PSTLZ,postal_code2,postal_code,2,2
+KNA1,7,Region,REGIO,region2,region,2,2
+KNA1,8,Search term,SORTL,search_term2,search_term,2,2
+KNA1,9,Street,STRAS,street2,street,3,2
+KNA1,10,Telephone 1,TELF1,telephone_12,telephone_1,2,2
+KNA1,11,Fax Number,TELFX,fax_number,,1,1
+KNA1,12,One-time account,XCPDK,one_time_account,,1,1
+KNA1,13,Address,ADRNR,address,,1,1
+KNA1,14,Name 1,MCOD1,name_14,name_1,5,4
+KNA1,15,Name 2,MCOD2,name_23,name_2,4,3
+KNA1,16,City,MCOD3,city4,city,4,4
+KNA1,17,Title,ANRED,title1,title,2,1
+KNA1,18,Central order block,AUFSD,central_order_block2,central_order_block,2,2
+KNA1,19,Express station,BAHNE,express_station,,1,1
+KNA1,20,Train station,BAHNS,train_station,,1,1
+KNA1,21,Int. location no. 1,BBBNR,int_location_no_1,,1,1
+KNA1,22,Int. location no. 2,BBSNR,int_location_no_2,,1,1
+KNA1,23,Authorization Group,BEGRU,authorization_group2,authorization_group,4,2
+KNA1,24,Industry,BRSCH,industry2,industry,2,2
+KNA1,25,Check digit,BUBKZ,check_digit,,1,1
+KNA1,26,Data line,DATLT,data_line,,1,1
+KNA1,27,Created on,ERDAT,created_on1,created_on,3,1
+KNA1,28,Created by,ERNAM,created_by1,created_by,3,1
+KNA1,29,Unloading points,EXABL,unloading_points,,1,1
+KNA1,30,Central billing block,FAKSD,central_billing_block2,central_billing_block,2,2
+KNA1,31,Fiscal address,FISKN,fiscal_address,,1,1
+KNA1,32,Working time calendar,KNAZK,working_time_calendar,,1,1
+KNA1,33,Alternative payer,KNRZA,alternative_payer1,alternative_payer,2,1
+KNA1,34,Corporate Group,KONZS,corporate_group,,1,1
+KNA1,35,Account group,KTOKD,account_group,,1,1
+KNA1,36,Customer classific.,KUKLA,customer_classific2,customer_classific,2,2
+KNA1,37,Vendor,LIFNR,vendor,,1,1
+KNA1,38,Central delivery block,LIFSD,central_delivery_block2,central_delivery_block,2,2
+KNA1,39,Location code,LOCCO,location_code,,1,1
+KNA1,40,Central deletion flag,LOEVM,central_deletion_flag2,central_deletion_flag,2,2
+KNA1,41,Name 3,NAME3,name_31,name_3,2,1
+KNA1,42,Name 4,NAME4,name_4,,1,1
+KNA1,43,Nielsen indicator,NIELS,nielsen_indicator,,1,1
+KNA1,44,District,ORT02,district,,1,1
+KNA1,45,PO Box,PFACH,po_box,,1,1
+KNA1,46,P.O. Box Postal Code,PSTL2,p_o_box_postal_code,,1,1
+KNA1,47,County code,COUNC,county_code,,1,1
+KNA1,48,City code,CITYC,city_code,,1,1
+KNA1,49,Regional Market,RPMKR,regional_market,,1,1
+KNA1,50,Central posting block,SPERR,central_posting_block,,1,1
+KNA1,51,Language Key,SPRAS,language_key,,1,1
+KNA1,52,Tax Number 1,STCD1,tax_number_1,,1,1
+KNA1,53,Tax Number 2,STCD2,tax_number_2,,1,1
+KNA1,54,Sales equalizatn tax,STKZA,sales_equalizatn_tax,,1,1
+KNA1,55,Liable for VAT,STKZU,liable_for_vat,,1,1
+KNA1,56,Telebox number,TELBX,telebox_number,,1,1
+KNA1,57,Telephone 2,TELF2,telephone_2,,1,1
+KNA1,58,Teletex number,TELTX,teletex_number,,1,1
+KNA1,59,Telex number,TELX1,telex_number,,1,1
+KNA1,60,Transportation zone,LZONE,transportation_zone,,1,1
+KNA1,61,Alt.payer in doc?,XZEMP,alt_payer_in_doc,,1,1
+KNA1,62,Trading Partner,VBUND,trading_partner,,1,1
+KNA1,63,VAT Registration No.,STCEG,vat_registration_no,,1,1
+KNA1,64,Competitors,DEAR1,competitors,,1,1
+KNA1,65,Sales partners,DEAR2,sales_partners,,1,1
+KNA1,66,Prospect,DEAR3,prospect,,1,1
+KNA1,67,Customer type 4,DEAR4,customer_type_4,,1,1
+KNA1,68,Default sold-to pty,DEAR5,default_sold_to_pty,,1,1
+KNA1,69,Legal status,GFORM,legal_status,,1,1
+KNA1,70,Industry Code 1,BRAN1,industry_code_1,,1,1
+KNA1,71,Industry code 2,BRAN2,industry_code_2,,1,1
+KNA1,72,Industry code 3,BRAN3,industry_code_3,,1,1
+KNA1,73,Industry code 4,BRAN4,industry_code_4,,1,1
+KNA1,74,Industry code 5,BRAN5,industry_code_5,,1,1
+KNA1,75,Initial contact,EKONT,initial_contact,,1,1
+KNA1,76,Annual sales,UMSAT,annual_sales1,annual_sales,2,1
+KNA1,77,Sales year,UMJAH,sales_year,,1,1
+KNA1,78,Currency of sales,UWAER,currency_of_sales,,1,1
+KNA1,79,Employees,JMZAH,employees,,1,1
+KNA1,80,Year no. given for,JMJAH,year_no_given_for,,1,1
+KNA1,81,Attribute 1,KATR1,attribute_1,,1,1
+KNA1,82,Business Type,KATR2,business_type,,1,1
+KNA1,83,Attribute 3,KATR3,attribute_3,,1,1
+KNA1,84,Attribute 4,KATR4,attribute_4,,1,1
+KNA1,85,Attribute 5,KATR5,attribute_5,,1,1
+KNA1,86,Attribute 6,KATR6,attribute_6,,1,1
+KNA1,87,Attribute 7,KATR7,attribute_7,,1,1
+KNA1,88,Attribute 8,KATR8,attribute_8,,1,1
+KNA1,89,Attribute 9,KATR9,attribute_9,,1,1
+KNA1,90,Attribute 10,KATR10,attribute_10,,1,1
+KNA1,91,Natural Person,STKZN,natural_person,,1,1
+KNA1,92,Annual sales,UMSA1,annual_sales2,annual_sales,2,2
+KNA1,93,Tax Jurisdiction,TXJCD,tax_jurisdiction,,1,1
+KNA1,94,Fiscal Year Variant,PERIV,fiscal_year_variant,,1,1
+KNA1,95,Usage,ABRVW,usage,,1,1
+KNA1,96,By customer,INSPBYDEBI,by_customer,,1,1
+KNA1,97,After delivery,INSPATDEBI,after_delivery,,1,1
+KNA1,98,Reference acct group,KTOCD,reference_acct_group,,1,1
+KNA1,99,P.O. Box city,PFORT,p_o_box_city,,1,1
+KNA1,100,Plant,WERKS,plant,,1,1
+KNA1,101,DME Indicator,DTAMS,dme_indicator,,1,1
+KNA1,102,Instruction key,DTAWS,instruction_key,,1,1
+KNA1,103,Status of Data Transfer to Next Release,DUEFL,status_of_data_transfer_to_next_release,,1,1
+KNA1,104,Hierarchy Assignment,HZUOR,hierarchy_assignment,,1,1
+KNA1,105,Payment block,SPERZ,payment_block1,payment_block,2,1
+KNA1,106,Lab.customer group,ETIKG,lab_customer_group,,1,1
+KNA1,107,Non-milit. use,CIVVE,non_milit_use,,1,1
+KNA1,108,Military use,MILVE,military_use,,1,1
+KNA1,109,Condition group 1,KDKG1,condition_group_1,,1,1
+KNA1,110,Condition group 2,KDKG2,condition_group_2,,1,1
+KNA1,111,Condition group 3,KDKG3,condition_group_3,,1,1
+KNA1,112,Condition group 4,KDKG4,condition_group_4,,1,1
+KNA1,113,Condition group 5,KDKG5,condition_group_5,,1,1
+KNA1,114,Accts for alt. payer,XKNZA,accts_for_alt_payer1,accts_for_alt_payer,2,1
+KNA1,115,Tax type,FITYP,tax_type,,1,1
+KNA1,116,Tax number type,STCDT,tax_number_type,,1,1
+KNA1,117,Tax Number 3,STCD3,tax_number_3,,1,1
+KNA1,118,Tax Number 4,STCD4,tax_number_4,,1,1
+KNA1,119,Tax Number 5,STCD5,tax_number_5,,1,1
+KNA1,120,Tax Number 6,STCD6,tax_number_6,,1,1
+KNA1,121,ICMS-exempt,XICMS,icms_exempt,,1,1
+KNA1,122,IPI-exempt,XXIPI,ipi_exempt,,1,1
+KNA1,123,SubTrib group,XSUBT,subtrib_group,,1,1
+KNA1,124,Cust. CFOP category,CFOPC,cust_cfop_category,,1,1
+KNA1,125,ICMS text,TXLW1,icms_text,,1,1
+KNA1,126,IPI text,TXLW2,ipi_text,,1,1
+KNA1,127,Biochemical warfare,CCC01,biochemical_warfare,,1,1
+KNA1,128,Nuclear nonproliferation,CCC02,nuclear_nonproliferation,,1,1
+KNA1,129,National security,CCC03,national_security,,1,1
+KNA1,130,Missile technology,CCC04,missile_technology,,1,1
+KNA1,131,Central sales block,CASSD,central_sales_block,,1,1
+KNA1,132,URL,KNURL,url,,1,1
+KNA1,133,Name of Representative,J_1KFREPRE,name_of_representative,,1,1
+KNA1,134,Type of Business,J_1KFTBUS,type_of_business,,1,1
+KNA1,135,Type of Industry,J_1KFTIND,type_of_industry,,1,1
+KNA1,136,Confirmation status,CONFS,confirmation_status,,1,1
+KNA1,137,Confirmation date,UPDAT,confirmation_date1,confirmation_date,2,1
+KNA1,138,Confirmation time,UPTIM,confirmation_time1,confirmation_time,2,1
+KNA1,139,Central del.block,NODEL,central_del_block2,central_del_block,2,2
+KNA1,140,Consumer,DEAR6,consumer,,1,1
+KNA1,141,Business Purpose Completed Flag,CVP_XBLCK,business_purpose_completed_flag2,business_purpose_completed_flag,4,2
+KNA1,142,Suframa Code,SUFRAMA,suframa_code,,1,1
+KNA1,143,RG Number,RG,rg_number,,1,1
+KNA1,144,Issued by,EXP,issued_by,,1,1
+KNA1,145,State,UF,state,,1,1
+KNA1,146,RG Issuing Date,RGDATE,rg_issuing_date,,1,1
+KNA1,147,RIC Number,RIC,ric_number,,1,1
+KNA1,148,Foreign National Registration,RNE,foreign_national_registration,,1,1
+KNA1,149,RNE Issuing Date,RNEDATE,rne_issuing_date,,1,1
+KNA1,150,CNAE,CNAE,cnae,,1,1
+KNA1,151,Legal Nature,LEGALNAT,legal_nature,,1,1
+KNA1,152,CRT Number,CRTN,crt_number,,1,1
+KNA1,153,ICMS Taxpayer,ICMSTAXPAY,icms_taxpayer,,1,1
+KNA1,154,Industry Main Type,INDTYP,industry_main_type,,1,1
+KNA1,155,Tax Declaration Type,TDT,tax_declaration_type,,1,1
+KNA1,156,Company Size,COMSIZE,company_size,,1,1
+KNA1,157,Declaration Regimen for PIS/COFINS,DECREGPC,declaration_regimen_for_pis_cofins,,1,1
+KNA1,158,Max. Stacking Height,/VSO/R_PALHGT,max_stacking_height,,1,1
+KNA1,159,PKM Length Unit,/VSO/R_PAL_UL,pkm_length_unit,,1,1
+KNA1,160,Pack CustomerRelated,/VSO/R_PK_MAT,pack_customerrelated,,1,1
+KNA1,161,PackMat.Customer,/VSO/R_MATPAL,packmat_customer,,1,1
+KNA1,162,No.Layers Int.Pallet,/VSO/R_I_NO_LYR,no_layers_int_pallet,,1,1
+KNA1,163,Material-Spec. Pack.,/VSO/R_ONE_MAT,material_spec_pack,,1,1
+KNA1,164,Pack PckType Packing,/VSO/R_ONE_SORT,pack_pcktype_packing,,1,1
+KNA1,165,Side Preference,/VSO/R_ULD_SIDE,side_preference,,1,1
+KNA1,166,F/B Preference,/VSO/R_LOAD_PREF,f_b_preference,,1,1
+KNA1,167,Coll. Unload. Point,/VSO/R_DPOINT,coll_unload_point,,1,1
+KNA1,168,Agency Location Code,ALC,agency_location_code,,1,1
+KNA1,169,Payment Office,PMT_OFFICE,payment_office,,1,1
+KNA1,170,Processor group,PSOFG,processor_group,,1,1
+KNA1,171,SLAPrepr.Proced,PSOIS,slaprepr_proced,,1,1
+KNA1,172,Name 1,PSON1,name_15,name_1,5,5
+KNA1,173,Name 2,PSON2,name_24,name_2,4,4
+KNA1,174,Name 3,PSON3,name_32,name_3,2,2
+KNA1,175,First Name,PSOVN,first_name,,1,1
+KNA1,176,Title,PSOTL,title2,title,2,2
+KNA1,177,House number,PSOHS,house_number2,house_number,2,2
+KNA1,178,Street,PSOST,street3,street,3,3
+KNA1,179,Description,PSOO1,description1,description,5,1
+KNA1,180,Description,PSOO2,description2,description,5,2
+KNA1,181,Description,PSOO3,description3,description,5,3
+KNA1,182,Description,PSOO4,description4,description,5,4
+KNA1,183,Description,PSOO5,description5,description,5,5
+KNA1,184,Recipient type,J_3GETYP,recipient_type,,1,1
+KNA1,185,Reference type,J_3GREFTYP,reference_type,,1,1
+KNA1,186,WBS Element,PSPNR,wbs_element,,1,1
+KNA1,187,Order,COAUFNR,order,,1,1
+KNA1,188,Ext. sold-to party,J_3GAGEXT,ext_sold_to_party,,1,1
+KNA1,189,Cust. int. settlmnt,J_3GAGINT,cust_int_settlmnt,,1,1
+KNA1,190,Dummy recipient,J_3GAGDUMI,dummy_recipient,,1,1
+KNA1,191,Standard recipient,J_3GAGSTDI,standard_recipient1,standard_recipient,2,1
+KNA1,192,Storage Location,LGORT,storage_location,,1,1
+KNA1,193,Controlling Area,KOKRS,controlling_area,,1,1
+KNA1,194,Cost Center,KOSTL,cost_center,,1,1
+KNA1,195,RetireDate/Perf.BsdEqui.,J_3GABGLG,retiredate_perf_bsdequi,,1,1
+KNA1,196,RetireDate/TimeBsdEqui.,J_3GABGVG,retiredate_timebsdequi,,1,1
+KNA1,197,Settlement type,J_3GABRART,settlement_type,,1,1
+KNA1,198,Hours per month,J_3GSTDMON,hours_per_month,,1,1
+KNA1,199,Hours/days,J_3GSTDTAG,hours_days,,1,1
+KNA1,200,Number of days/month,J_3GTAGMON,number_of_days_month,,1,1
+KNA1,201,AcqDate/PBE,J_3GZUGTAG,acqdate_pbe,,1,1
+KNA1,202,Fill PBE document,J_3GMASCHB,fill_pbe_document,,1,1
+KNA1,203,Multiple usage periods,J_3GMEINSA,multiple_usage_periods,,1,1
+KNA1,204,Short op.,J_3GKEINSA,short_op,,1,1
+KNA1,205,BlockInd. doc. entry,J_3GBLSPER,blockind_doc_entry,,1,1
+KNA1,206,Calculate PBE as TBE,J_3GKLEIVO,calculate_pbe_as_tbe,,1,1
+KNA1,207,Calendar ID,J_3GCALID,calendar_id,,1,1
+KNA1,208,Complete month,J_3GVMONAT,complete_month,,1,1
+KNA1,209,Settlement indicator,J_3GABRKEN,settlement_indicator,,1,1
+KNA1,210,Last settlement,J_3GLABRECH,last_settlement,,1,1
+KNA1,211,Current settlement,J_3GAABRECH,current_settlement,,1,1
+KNA1,212,With acq. date,J_3GZUTVHLG,with_acq_date,,1,1
+KNA1,213,Neg. qty allowed,J_3GNEGMEN,neg_qty_allowed,,1,1
+KNA1,214,Deadline logic,J_3GFRISTLO,deadline_logic,,1,1
+KNA1,215,MinUsPeriod - rsctd,J_3GEMINBE,minusperiod_rsctd,,1,1
+KNA1,216,RelNotifAllowUnrUsge,J_3GFMGUE,relnotifallowunrusge,,1,1
+KNA1,217,SrchrgeUnrstrctdUse,J_3GZUSCHUE,srchrgeunrstrctduse,,1,1
+KNA1,218,Shift price,J_3GSCHPRS,shift_price,,1,1
+KNA1,219,Inv. status CS,J_3GINVSTA,inv_status_cs,,1,1
+KNA1,220,Planning area,/SAPCEM/DBER,planning_area,,1,1
+KNA1,221,SettlQtyEquiRel.,/SAPCEM/KVMEQ,settlqtyequirel,,1,1
+KNA1,222,CMD reserved 1,CMD_RES_1,cmd_reserved_1,,1,1
+KNA1,223,CMD reserved 2,CMD_RES_2,cmd_reserved_2,,1,1
+KNA1,224,CMD reserved 3,CMD_RES_3,cmd_reserved_3,,1,1
+KNA1,225,CMD reserved 4,CMD_RES_4,cmd_reserved_4,,1,1
+KNA1,226,CMD reserved 5,CMD_RES_5,cmd_reserved_5,,1,1
+KNA1,227,CMD reserved 6,CMD_RES_6,cmd_reserved_6,,1,1
+KNA1,228,CMD reserved 7,CMD_RES_7,cmd_reserved_7,,1,1
+KNA1,229,CMD reserved 8,CMD_RES_8,cmd_reserved_8,,1,1
+KNA1,230,CMD reserved 9,CMD_RES_9,cmd_reserved_9,,1,1
+KNA1,231,CMD reserved 10,CMD_RES_10,cmd_reserved_10,,1,1
+KNA1,232,CMD reserved 11,CMD_RES_11,cmd_reserved_11,,1,1
+KNA1,233,CMD reserved 12,CMD_RES_12,cmd_reserved_12,,1,1
+KNA1,234,CMD reserved 13,CMD_RES_13,cmd_reserved_13,,1,1
+KNA1,235,CMD reserved 14,CMD_RES_14,cmd_reserved_14,,1,1
+KNA1,236,CMD reserved 15,CMD_RES_15,cmd_reserved_15,,1,1
+KNA1,237,CMD reserved 16,CMD_RES_16,cmd_reserved_16,,1,1
+KNA1,238,CMD reserved 17,CMD_RES_17,cmd_reserved_17,,1,1
+KNA1,239,CMD reserved 18,CMD_RES_18,cmd_reserved_18,,1,1
+KNA1,240,CMD reserved 19,CMD_RES_19,cmd_reserved_19,,1,1
+KNA1,241,CMD reserved 20,CMD_RES_20,cmd_reserved_20,,1,1
+KNA1,242,CMD reserved 21,CMD_RES_21,cmd_reserved_21,,1,1
+KNA1,243,CMD reserved 22,CMD_RES_22,cmd_reserved_22,,1,1
+KNA1,244,CMD reserved 23,CMD_RES_23,cmd_reserved_23,,1,1
+KNA1,245,CMD reserved 24,CMD_RES_24,cmd_reserved_24,,1,1
+KNA1,246,CMD reserved 25,CMD_RES_25,cmd_reserved_25,,1,1
+KNA1,247,GST India - CIN for Customers,ZZGST_CIN,gst_india_cin_for_customers,,1,1
+KNA1,248,GST India - GST ARN,ZZGST_GSTARN,gst_india_gst_arn,,1,1
+KNA1,249,Supply Type,ZZSUPPLY_TYPE,supply_type,,1,1
+KNA1,250,Customer Turn Over,ZZCUST_TURNOVER,customer_turn_over,,1,1
+KNA1,251,Income tax status,ZZINCOMETAX_STATUS,income_tax_status,,1,1
+KNA1,252,TCS/TDS recovery,ZZTCS_TDS_RECOVERY,tcs_tds_recovery,,1,1
+KNB1,1,Customer,KUNNR,customer3,customer,4,3
+KNB1,2,Company Code,BUKRS,company_code,,1,1
+KNB1,3,Personnel Number,PERNR,personnel_number,,1,1
+KNB1,4,Created on,ERDAT,created_on2,created_on,3,2
+KNB1,5,Created by,ERNAM,created_by2,created_by,3,2
+KNB1,6,Posting block for company code,SPERR,posting_block_for_company_code,,1,1
+KNB1,7,Deletion flag for company code,LOEVM,deletion_flag_for_company_code,,1,1
+KNB1,8,Sort key,ZUAWA,sort_key,,1,1
+KNB1,9,Accounting clerk,BUSAB,accounting_clerk,,1,1
+KNB1,10,Reconciliation acct,AKONT,reconciliation_acct,,1,1
+KNB1,11,Authorization Group,BEGRU,authorization_group3,authorization_group,4,3
+KNB1,12,Head office,KNRZE,head_office,,1,1
+KNB1,13,Alternative payer,KNRZB,alternative_payer2,alternative_payer,2,2
+KNB1,14,Customer (with CI),ZAMIM,customer_with_ci,,1,1
+KNB1,15,Sales,ZAMIV,sales,,1,1
+KNB1,16,Legal department,ZAMIR,legal_department,,1,1
+KNB1,17,Accounting,ZAMIB,accounting,,1,1
+KNB1,18,Customer (w/o CI),ZAMIO,customer_w_o_ci,,1,1
+KNB1,19,Payment methods,ZWELS,payment_methods,,1,1
+KNB1,20,Clearing with vendor,XVERR,clearing_with_vendor,,1,1
+KNB1,21,Payment block,ZAHLS,payment_block2,payment_block,2,2
+KNB1,22,Terms of Payment,ZTERM,terms_of_payment2,terms_of_payment,3,2
+KNB1,23,B/exch.charges terms,WAKON,b_exch_charges_terms,,1,1
+KNB1,24,Interest indicator,VZSKZ,interest_indicator,,1,1
+KNB1,25,Key date of last int. calc.,ZINDT,key_date_of_last_int_calc,,1,1
+KNB1,26,Interest calc. frequency,ZINRT,interest_calc_frequency,,1,1
+KNB1,27,Account at customer,EIKTO,account_at_customer1,account_at_customer,2,1
+KNB1,28,User at customer,ZSABE,user_at_customer,,1,1
+KNB1,29,Account memo,KVERM,account_memo,,1,1
+KNB1,30,Planning group,FDGRV,planning_group,,1,1
+KNB1,31,Institution number,VRBKZ,institution_number,,1,1
+KNB1,32,Amount insured,VLIBB,amount_insured,,1,1
+KNB1,33,Lead months,VRSZL,lead_months,,1,1
+KNB1,34,Deductible,VRSPR,deductible,,1,1
+KNB1,35,Policy number,VRSNR,policy_number,,1,1
+KNB1,36,Valid To,VERDT,valid_to,,1,1
+KNB1,37,Coll.invoice variant,PERKZ,coll_invoice_variant,,1,1
+KNB1,38,Local processing,XDEZV,local_processing,,1,1
+KNB1,39,Account statement,XAUSZ,account_statement,,1,1
+KNB1,40,B/exch.limit,WEBTR,b_exch_limit,,1,1
+KNB1,41,Next payee,REMIT,next_payee,,1,1
+KNB1,42,Date of last interest run,DATLZ,date_of_last_interest_run,,1,1
+KNB1,43,Record pmnt history,XZVER,record_pmnt_history,,1,1
+KNB1,44,Tolerance group,TOGRU,tolerance_group,,1,1
+KNB1,45,Check cashing time,KULTG,check_cashing_time,,1,1
+KNB1,46,House Bank,HBKID,house_bank,,1,1
+KNB1,47,Individual pmnt,XPORE,individual_pmnt,,1,1
+KNB1,48,Subsidy indic.,BLNKZ,subsidy_indic,,1,1
+KNB1,49,Previous account no.,ALTKN,previous_account_no,,1,1
+KNB1,50,Grouping key,ZGRUP,grouping_key1,grouping_key,2,1
+KNB1,51,Knwn/negotiat.leave,URLID,knwn_negotiat_leave,,1,1
+KNB1,52,Grouping key,MGRUP,grouping_key2,grouping_key,2,2
+KNB1,53,Lockbox,LOCKB,lockbox,,1,1
+KNB1,54,Pmt meth. supplement,UZAWE,pmt_meth_supplement,,1,1
+KNB1,55,Buying Group,EKVBD,buying_group,,1,1
+KNB1,56,Selection rule,SREGL,selection_rule,,1,1
+KNB1,57,Pmnt advice by EDI,XEDIP,pmnt_advice_by_edi,,1,1
+KNB1,58,Release group,FRGRP,release_group,,1,1
+KNB1,59,Reason code conv.,VRSDG,reason_code_conv,,1,1
+KNB1,60,Accounting clerk's fax,TLFXS,accounting_clerk_s_fax,,1,1
+KNB1,61,Clerk's internet address,INTAD,clerk_s_internet_address,,1,1
+KNB1,62,Accts for alt. payer,XKNZB,accts_for_alt_payer2,accts_for_alt_payer,2,2
+KNB1,63,Credit memo pyt term,GUZTE,credit_memo_pyt_term,,1,1
+KNB1,64,Activity Code GI Tax,GRICD,activity_code_gi_tax,,1,1
+KNB1,65,Distribution Type,GRIDT,distribution_type,,1,1
+KNB1,66,Value adjustment,WBRSL,value_adjustment,,1,1
+KNB1,67,Confirm.status f.CCd,CONFS,confirm_status_f_ccd,,1,1
+KNB1,68,Confirmation date,UPDAT,confirmation_date2,confirmation_date,2,2
+KNB1,69,Confirmation time,UPTIM,confirmation_time2,confirmation_time,2,2
+KNB1,70,CoCd deletion block,NODEL,cocd_deletion_block,,1,1
+KNB1,71,Accting clerk's telephone no.,TLFNS,accting_clerk_s_telephone_no,,1,1
+KNB1,72,Accts rble pled.ind.,CESSION_KZ,accts_rble_pled_ind,,1,1
+KNB1,73,Paymt Advice by XML,AVSND,paymt_advice_by_xml,,1,1
+KNB1,74,E-Mail for Avis,AD_HASH,e_mail_for_avis,,1,1
+KNB1,75,WH Tax Country,QLAND,wh_tax_country,,1,1
+KNB1,76,Business Purpose Completed Flag,CVP_XBLCK_B,business_purpose_completed_flag3,business_purpose_completed_flag,4,3
+KNB1,77,main economic activity per CIIU code,CIIUCODE,main_economic_activity_per_ciiu_code,,1,1
+KNB1,78,Customer in execution,GMVKZD,customer_in_execution,,1,1
+KNB1,79,Outline agreement,ZZMARCO,outline_agreement,,1,1
+KNVV,1,Customer,KUNNR,customer4,customer,4,4
+KNVV,2,Sales Organization,VKORG,sales_organization2,sales_organization,2,2
+KNVV,3,Distribution Channel,VTWEG,distribution_channel2,distribution_channel,2,2
+KNVV,4,Division,SPART,division2,division,2,2
+KNVV,5,Created by,ERNAM,created_by3,created_by,3,3
+KNVV,6,Created on,ERDAT,created_on3,created_on,3,3
+KNVV,7,Authorization Group,BEGRU,authorization_group4,authorization_group,4,4
+KNVV,8,Del. indicator for sales area,LOEVM,del_indicator_for_sales_area2,del_indicator_for_sales_area,2,2
+KNVV,9,Customer Statistics Group,VERSG,customer_statistics_group,,1,1
+KNVV,10,Order block for sales area,AUFSD,order_block_for_sales_area2,order_block_for_sales_area,2,2
+KNVV,11,Cust.pric.procedure,KALKS,cust_pric_procedure,,1,1
+KNVV,12,Customer group,KDGRP,customer_group,,1,1
+KNVV,13,Sales district,BZIRK,sales_district2,sales_district,2,2
+KNVV,14,Price group,KONDA,price_group2,price_group,2,2
+KNVV,15,Price List,PLTYP,price_list2,price_list,2,2
+KNVV,16,Order probability,AWAHR,order_probability,,1,1
+KNVV,17,Incoterms,INCO1,incoterms2,incoterms,2,2
+KNVV,18,Incoterms (Part 2),INCO2,incoterms_part_22,incoterms_part_2,2,2
+KNVV,19,Delivery block for sales area,LIFSD,delivery_block_for_sales_area2,delivery_block_for_sales_area,2,2
+KNVV,20,Complete delivery,AUTLF,complete_delivery,,1,1
+KNVV,21,Max.Part.Deliveries,ANTLF,max_part_deliveries,,1,1
+KNVV,22,Part.dlv./item,KZTLF,part_dlv_item,,1,1
+KNVV,23,Order Combination,KZAZU,order_combination,,1,1
+KNVV,24,Batch split allowed,CHSPL,batch_split_allowed,,1,1
+KNVV,25,Delivery Priority,LPRIO,delivery_priority,,1,1
+KNVV,26,Account at customer,EIKTO,account_at_customer2,account_at_customer,2,2
+KNVV,27,Shipping Conditions,VSBED,shipping_conditions2,shipping_conditions,2,2
+KNVV,28,Billing block for sales area,FAKSD,billing_block_for_sales_area2,billing_block_for_sales_area,2,2
+KNVV,29,Man.invoice mainten.,MRNKZ,man_invoice_mainten,,1,1
+KNVV,30,Invoicing dates,PERFK,invoicing_dates,,1,1
+KNVV,31,Invoice list sched.,PERRL,invoice_list_sched,,1,1
+KNVV,32,Cost estimate,KVAKZ,cost_estimate,,1,1
+KNVV,33,Max. cost estimate,KVAWT,max_cost_estimate,,1,1
+KNVV,34,Currency,WAERS,currency,,1,1
+KNVV,35,ABC classification,KLABC,abc_classification,,1,1
+KNVV,36,Cust.Acct.Assg.Group,KTGRD,cust_acct_assg_group,,1,1
+KNVV,37,Terms of Payment,ZTERM,terms_of_payment3,terms_of_payment,3,3
+KNVV,38,Delivering Plant,VWERK,delivering_plant,,1,1
+KNVV,39,Sales Group,VKGRP,sales_group2,sales_group,2,2
+KNVV,40,Sales Office,VKBUR,sales_office2,sales_office,2,2
+KNVV,41,Item proposal,VSORT,item_proposal,,1,1
+KNVV,42,Main Billed Milest.,KVGR1,main_billed_milest,,1,1
+KNVV,43,Country of ZLP Order,KVGR2,country_of_zlp_order,,1,1
+KNVV,44,Type of Contract,KVGR3,type_of_contract,,1,1
+KNVV,45,Customer group 4,KVGR4,customer_group_4,,1,1
+KNVV,46,Category,KVGR5,category,,1,1
+KNVV,47,Rebate,BOKRE,rebate,,1,1
+KNVV,48,Rebate index,BOIDT,rebate_index,,1,1
+KNVV,49,Exchange Rate Type,KURST,exchange_rate_type,,1,1
+KNVV,50,Price determination,PRFRE,price_determination,,1,1
+KNVV,51,Product attribute 1,PRAT1,product_attribute_1,,1,1
+KNVV,52,Product attribute 2,PRAT2,product_attribute_2,,1,1
+KNVV,53,Product attribute 3,PRAT3,product_attribute_3,,1,1
+KNVV,54,Product attribute 4,PRAT4,product_attribute_4,,1,1
+KNVV,55,Product attribute 5,PRAT5,product_attribute_5,,1,1
+KNVV,56,Product attribute 6,PRAT6,product_attribute_6,,1,1
+KNVV,57,Product attribute 7,PRAT7,product_attribute_7,,1,1
+KNVV,58,Product attribute 8,PRAT8,product_attribute_8,,1,1
+KNVV,59,Product attribute 9,PRAT9,product_attribute_9,,1,1
+KNVV,60,Product attribute 10,PRATA,product_attribute_10,,1,1
+KNVV,61,Paymt guarant. proc.,KABSS,paymt_guarant_proc,,1,1
+KNVV,62,Credit Control Area,KKBER,credit_control_area,,1,1
+KNVV,63,Sales block for sales area,CASSD,sales_block_for_sales_area,,1,1
+KNVV,64,Switch off rounding,RDOFF,switch_off_rounding,,1,1
+KNVV,65,Agency business,AGREL,agency_business,,1,1
+KNVV,66,Unit of Measure Grp,MEGRU,unit_of_measure_grp,,1,1
+KNVV,67,Overdeliv. Tolerance,UEBTO,overdeliv_tolerance,,1,1
+KNVV,68,Underdel. Tolerance,UNTTO,underdel_tolerance,,1,1
+KNVV,69,Unlimited tolerance,UEBTK,unlimited_tolerance,,1,1
+KNVV,70,Prod.prop. customer proced.,PVKSM,prod_prop_customer_proced,,1,1
+KNVV,71,Relevant for POD,PODKZ,relevant_for_pod,,1,1
+KNVV,72,Timeframe for POD,PODTG,timeframe_for_pod,,1,1
+KNVV,73,Doc. Index Active,BLIND,doc_index_active,,1,1
+KNVV,74,Carrier is to be notified,CARRIER_NOTIF,carrier_is_to_be_notified,,1,1
+KNVV,75,Business Purpose Completed Flag,CVP_XBLCK_V,business_purpose_completed_flag4,business_purpose_completed_flag,4,4
+KNVV,76,Incoterms Version,INCOV,incoterms_version2,incoterms_version,2,2
+KNVV,77,Incoterms Location 1,INCO2_L,incoterms_location_12,incoterms_location_1,2,2
+KNVV,78,Incoterms Location 2,INCO3_L,incoterms_location_22,incoterms_location_2,2,2
+KNVV,79,Empties Deposits frm,/BEV1/EMLGPFAND,empties_deposits_frm,,1,1
+KNVV,80,Emp.Update Off,/BEV1/EMLGFORTS,emp_update_off,,1,1
+KNVV,81,Exchange Key,J_1NBOESL,exchange_key,,1,1
+KNVV,82,DRM Profile,PROFILE,drm_profile,,1,1
+KNVV,83,Billing Plan Type,FPART,billing_plan_type,,1,1
+ADR6,1,Address number,ADDRNUMBER,address_number,,1,1
+ADR6,2,Person number,PERSNUMBER,person_number,,1,1
+ADR6,3,from,DATE_FROM,from,,1,1
+ADR6,4,Sequence Number,CONSNUMBER,sequence_number,,1,1
+ADR6,5,Standard addr.,FLGDEFAULT,standard_addr,,1,1
+ADR6,6,Do Not Use Communication Number,FLG_NOUSE,do_not_use_communication_number,,1,1
+ADR6,7,Home address,HOME_FLAG,home_address,,1,1
+ADR6,8,E-Mail Address,SMTP_ADDR,e_mail_address2,e_mail_address,3,2
+ADR6,9,E-Mail Address,SMTP_SRCH,e_mail_address3,e_mail_address,3,3
+ADR6,10,Standard recipient,DFT_RECEIV,standard_recipient2,standard_recipient,2,2
+ADR6,11,Flag: SAP Connection,R3_USER,flag_sap_connection,,1,1
+ADR6,12,Coding,ENCODE,coding,,1,1
+ADR6,13,TNEF,TNEF,tnef,,1,1
+ADR6,14,Valid From,VALID_FROM,valid_from,,1,1
+ADR6,15,Valid Through,VALID_TO,valid_through,,1,1
