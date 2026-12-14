@@ -797,7 +797,7 @@ class _Prepared:
     #: Virtual filter fields defined by the report, not by a column: field
     #: -> value key -> condition groups (see `me2n_report.PO_STATUS_CONDITIONS`).
     #: Filtered with operator `in` on the keys; the conditions are code.
-    derived_filters: dict[str, dict[str, tuple[tuple[tuple[str, str, int], ...], ...]]] = (
+    derived_filters: dict[str, dict[str, tuple[tuple[tuple[str, str, int | Decimal | str], ...], ...]]] = (
         dataclasses.field(default_factory=dict)
     )
     #: NO DEFAULT, deliberately. This used to be `= True`, so a dataset
@@ -1178,6 +1178,15 @@ def _prepare(
         api_columns = (*api_columns, KEYSET_TIEBREAK_COLUMN)
     if selection_report is not None:
         report_order = (selection_report.order_column, *key_columns) if selection_report.order_column else key_columns
+        derived_filters = (
+            {
+                selection_reports.ZMM67_SERIAL_FORMAT_FIELD: dict(
+                    selection_reports.ZMM67_SERIAL_FORMAT_CONDITIONS
+                )
+            }
+            if entry.t_code == "ZMM67"
+            else {}
+        )
         return _Prepared(
             entry=entry, cfg=cfg, criteria=criteria, field_set=field_set,
             select_columns=physical, key_columns=report_order, api_columns=api_columns,
@@ -1186,6 +1195,7 @@ def _prepare(
             amount_column=selection_report.amount_column, currency_column=selection_report.currency_column,
             unit_column=selection_report.unit_column,
             quantity_columns=(selection_report.quantity_column,) if selection_report.quantity_column else (),
+            derived_filters=derived_filters,
             synthetic=False,
         )
     if logistics:
@@ -2677,7 +2687,7 @@ def _parse_filters(
 
 def _derived_filter(
     spec: FilterSpec,
-    derived: dict[str, tuple[tuple[tuple[str, str, int], ...], ...]],
+    derived: dict[str, tuple[tuple[tuple[str, str, int | Decimal | str], ...], ...]],
     physical_of: dict[str, str],
 ) -> ColumnFilter:
     """A report-defined status filter: `in` over FIXED status keys.

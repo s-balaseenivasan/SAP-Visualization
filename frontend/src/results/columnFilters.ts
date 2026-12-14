@@ -61,7 +61,7 @@ export function placeholderFor(type: string): string {
 }
 
 /** Tooltip on the filter box: the syntax for THIS column's kind. */
-export function helpFor(type: string): string {
+export function helpFor(type: string, isZmm67Serial = false): string {
   const any = '"=" alone: empty · "<>" alone: not empty';
   switch (valueKind(type)) {
     case 'date':
@@ -70,7 +70,10 @@ export function helpFor(type: string): string {
     case 'integer':
       return `A number for an exact match · >, >=, <, <=, <> to compare · 100..500 for a range · ${any}`;
     default:
-      return `Text: contains, any case · =value for exact · =A,B for any of several · value* for starts with · <>value to exclude · ${any}`;
+      return (
+        `Text: contains, any case · =value for exact · =A,B for any of several · value* for starts with · <>value to exclude · ${any}` +
+        (isZmm67Serial ? ' · 9digits for 9-digit serials only' : '')
+      );
   }
 }
 
@@ -121,10 +124,23 @@ function convert(
   return { value: text, shown: text };
 }
 
-export function parseColumnFilter(field: string, type: string, typed: string): ParsedFilter {
+export function parseColumnFilter(
+  field: string,
+  type: string,
+  typed: string,
+  tCode?: string,
+): ParsedFilter {
   const text = typed.trim();
   if (!text) return { kind: 'empty' };
   const kind = valueKind(type);
+
+  if (tCode === 'ZMM67' && field === 'serial_number' && /^9-?digits?$/i.test(text)) {
+    return {
+      kind: 'ok',
+      filters: [{ field: 'serial_number_format', operator: 'in', value: ['nine_digit_only'] }],
+      summary: '9-digit only',
+    };
+  }
 
   if (text === '=') {
     return { kind: 'ok', filters: [{ field, operator: 'is_null' }], summary: 'is empty' };

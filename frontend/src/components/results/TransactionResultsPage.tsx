@@ -185,6 +185,7 @@ export function TransactionResultsPage({
   const [filterText, setFilterText] = useState<Record<string, string>>({});
   const [committedText, setCommittedText] = useState<Record<string, string>>({});
 
+  const tcode = entry?.t_code ?? tcodeKey.split('@', 1)[0] ?? '';
   const serverColumns = gridColumns ?? undefined;
 
   const parsedFilters = useMemo((): Array<[OutputField, ParsedFilter]> => {
@@ -193,9 +194,9 @@ export function TransactionResultsPage({
       .filter((field) => field.filterable)
       .map((field): [OutputField, ParsedFilter] => [
         field,
-        parseColumnFilter(field.field, field.type, committedText[field.field] ?? ''),
+        parseColumnFilter(field.field, field.type, committedText[field.field] ?? '', tcode),
       ]);
-  }, [serverColumns, committedText]);
+  }, [serverColumns, committedText, tcode]);
 
   const columnFilters = useMemo(
     (): ExecuteFilter[] =>
@@ -564,10 +565,10 @@ export function TransactionResultsPage({
     });
   }
 
-  async function copyText(value: string): Promise<void> {
+  async function copyText(value: string, summary?: string): Promise<void> {
     try {
       await navigator.clipboard.writeText(value);
-      setCopied(`Copied "${value.length > 40 ? `${value.slice(0, 40)}…` : value}"`);
+      setCopied(summary ?? `Copied "${value.length > 40 ? `${value.slice(0, 40)}…` : value}"`);
     } catch {
       setCopied('Copy was refused by the browser');
     }
@@ -794,7 +795,6 @@ export function TransactionResultsPage({
   const totalRecords =
     result?.row_count ??
     (groups.length > 0 ? groups.reduce((sum, total) => sum + total.row_count, 0) : null);
-  const tcode = entry?.t_code ?? tcodeKey;
   const filterableColumns = useMemo(
     () => visibleColumns.filter((field) => field.filterable),
     [visibleColumns],
@@ -1012,6 +1012,7 @@ export function TransactionResultsPage({
           )}
 
           <EnterpriseDataGrid
+            tCode={tcode}
             gridColumns={gridColumns}
             visibleColumns={visibleColumns}
             rows={result?.rows ?? []}
@@ -1052,8 +1053,8 @@ export function TransactionResultsPage({
             onClearFilter={clearFilter}
             onClearAllFilters={clearFilters}
             onBackToSelection={onBack}
-            onCopyText={(val) => {
-              void copyText(val);
+            onCopyText={(val, summary) => {
+              void copyText(val, summary);
             }}
           />
 

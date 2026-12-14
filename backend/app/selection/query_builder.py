@@ -103,7 +103,7 @@ FILTER_OPERATORS: Final = frozenset({
 #: SQL shape, and every constant is bound.
 INTERNAL_FILTER_OPERATORS: Final = frozenset({"any_of"})
 
-_ANY_OF_COMPARATORS: Final = frozenset({"=", "<>", ">", ">=", "<", "<="})
+_ANY_OF_COMPARATORS: Final = frozenset({"=", "<>", ">", ">=", "<", "<=", "~"})
 
 #: Operators that take no value at all.
 _NULLARY_OPERATORS: Final = frozenset({"is_null", "is_not_null"})

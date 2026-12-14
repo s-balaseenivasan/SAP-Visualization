@@ -50,6 +50,7 @@ export interface SearchMatch {
 }
 
 interface EnterpriseDataGridProps {
+  tCode?: string;
   gridColumns: OutputField[];
   visibleColumns: OutputField[];
   rows: Array<Record<string, unknown>>;
@@ -85,10 +86,11 @@ interface EnterpriseDataGridProps {
   onClearFilter: (field: string) => void;
   onClearAllFilters: () => void;
   onBackToSelection: () => void;
-  onCopyText: (value: string) => void;
+  onCopyText: (value: string, summary?: string) => void;
 }
 
 export function EnterpriseDataGrid({
+  tCode,
   gridColumns,
   visibleColumns,
   rows,
@@ -162,8 +164,8 @@ export function EnterpriseDataGrid({
   const autoWidths = useMemo(() => {
     const map = new Map<string, number>();
     if (rows.length === 0) return map;
-    const sampleCell = tableRef.current?.querySelector('tbody td');
-    const sampleHeader = tableRef.current?.querySelector('thead th');
+    const sampleCell = tableRef.current?.querySelector('tbody td:not(.data-table__spacer)');
+    const sampleHeader = tableRef.current?.querySelector('thead th:not(.data-table__spacer)');
     const cellFont = sampleCell ? getComputedStyle(sampleCell).font : '12px sans-serif';
     const headerFont = sampleHeader
       ? getComputedStyle(sampleHeader).font
@@ -247,6 +249,10 @@ export function EnterpriseDataGrid({
   const virtualizeCols = orderedColumns.length > COL_VIRTUALIZE_THRESHOLD;
   const leftPinCount = pinned;
   const rightPinCount = rightPinnedSet.size;
+  const leftPinWidth = useMemo(
+    () => orderedColumns.slice(0, leftPinCount).reduce((sum, col) => sum + widthOf(col), 0),
+    [orderedColumns, leftPinCount, widthOf],
+  );
   const middleColumns = useMemo(
     () => orderedColumns.slice(leftPinCount, orderedColumns.length - rightPinCount),
     [orderedColumns, leftPinCount, rightPinCount],
@@ -256,41 +262,42 @@ export function EnterpriseDataGrid({
     horizontal: true,
     count: middleColumns.length,
     getScrollElement: () => gridScrollRef.current,
+    getItemKey: (index) => middleColumns[index]?.field ?? index,
     estimateSize: (index) => {
       const col = middleColumns[index];
       return col ? widthOf(col) : 140;
     },
+    scrollMargin: leftPinWidth,
     overscan: 6,
     enabled: virtualizeCols,
   });
 
-  const {
-    renderedColumns,
-    leftPadWidth,
-    rightPadWidth,
-    renderedIndices,
-  } = useMemo(() => {
-    if (!virtualizeCols) {
-      return {
-        renderedColumns: orderedColumns,
-        leftPadWidth: 0,
-        rightPadWidth: 0,
-        renderedIndices: orderedColumns.map((_, idx) => idx),
-      };
-    }
-    const items = colVirtualizer.getVirtualItems();
-    const startIdx = items[0]?.index ?? 0;
-    const endIdx = items[items.length - 1]?.index ?? Math.min(middleColumns.length - 1, 20);
+  // Re-measure virtualized column offsets whenever column widths or pin offsets change.
+  useLayoutEffect(() => {
+    if (virtualizeCols) colVirtualizer.measure();
+  }, [virtualizeCols, colVirtualizer, middleColumns, renderedWidths, leftPinWidth]);
 
-    let leftPad = 0;
+  // Compute virtualized slice directly on each render because colVirtualizer
+  // keeps the same object identity across scroll updates.
+  const virtualColItems = virtualizeCols ? colVirtualizer.getVirtualItems() : null;
+  let renderedColumns = orderedColumns;
+  let leftPadWidth = 0;
+  let rightPadWidth = 0;
+  let renderedIndices = orderedColumns.map((_, idx) => idx);
+  if (virtualizeCols) {
+    const startIdx = virtualColItems?.[0]?.index ?? 0;
+    const endIdx =
+      virtualColItems && virtualColItems.length > 0
+        ? (virtualColItems[virtualColItems.length - 1]?.index ?? 0)
+        : Math.min(middleColumns.length - 1, 20);
+
     for (let i = 0; i < startIdx; i += 1) {
       const col = middleColumns[i];
-      if (col) leftPad += widthOf(col);
+      if (col) leftPadWidth += widthOf(col);
     }
-    let rightPad = 0;
     for (let i = endIdx + 1; i < middleColumns.length; i += 1) {
       const col = middleColumns[i];
-      if (col) rightPad += widthOf(col);
+      if (col) rightPadWidth += widthOf(col);
     }
 
     const leftCols = orderedColumns.slice(0, leftPinCount);
@@ -298,30 +305,23 @@ export function EnterpriseDataGrid({
     const rightCols =
       rightPinCount > 0 ? orderedColumns.slice(orderedColumns.length - rightPinCount) : [];
 
-    const indices: number[] = [];
-    for (let i = 0; i < leftCols.length; i += 1) indices.push(i);
+    renderedColumns = [...leftCols, ...midCols, ...rightCols];
+    renderedIndices = [];
+    for (let i = 0; i < leftCols.length; i += 1) renderedIndices.push(i);
     for (let i = startIdx; i <= endIdx; i += 1) {
-      if (middleColumns[i]) indices.push(leftPinCount + i);
+      if (middleColumns[i]) renderedIndices.push(leftPinCount + i);
     }
     for (let i = 0; i < rightCols.length; i += 1) {
-      indices.push(orderedColumns.length - rightPinCount + i);
+      renderedIndices.push(orderedColumns.length - rightPinCount + i);
     }
+  }
 
-    return {
-      renderedColumns: [...leftCols, ...midCols, ...rightCols],
-      leftPadWidth: leftPad,
-      rightPadWidth: rightPad,
-      renderedIndices: indices,
-    };
-  }, [
-    virtualizeCols,
-    orderedColumns,
-    colVirtualizer,
-    middleColumns,
-    leftPinCount,
-    rightPinCount,
-    widthOf,
-  ]);
+  const leftSpacerAt = (renderIdx: number): boolean =>
+    virtualizeCols && leftPadWidth > 0 && renderIdx === leftPinCount;
+  const rightSpacerAt = (renderIdx: number): boolean =>
+    virtualizeCols &&
+    rightPadWidth > 0 &&
+    renderIdx === renderedColumns.length - rightPinCount - 1;
 
   // Keep search match scrolled into view.
   useEffect(() => {
@@ -386,8 +386,8 @@ export function EnterpriseDataGrid({
   }, [colMenu]);
 
   function fittedWidth(field: OutputField): number {
-    const sampleCell = tableRef.current?.querySelector('tbody td');
-    const sampleHeader = tableRef.current?.querySelector('thead th');
+    const sampleCell = tableRef.current?.querySelector('tbody td:not(.data-table__spacer)');
+    const sampleHeader = tableRef.current?.querySelector('thead th:not(.data-table__spacer)');
     const font = sampleCell ? getComputedStyle(sampleCell).font : '12px sans-serif';
     const headerFont = sampleHeader
       ? getComputedStyle(sampleHeader).font
@@ -499,10 +499,27 @@ export function EnterpriseDataGrid({
     field: OutputField,
     anchorRect: { right: number; bottom: number; left: number },
   ): void {
-    const width = 200;
+    const width = 220;
     const left = Math.max(8, Math.min(anchorRect.right - width, window.innerWidth - width - 8));
-    const top = Math.min(anchorRect.bottom + 4, window.innerHeight - 280);
+    const top = Math.min(anchorRect.bottom + 4, window.innerHeight - 360);
     setColMenu({ field, top, left });
+  }
+
+  function collectColumnValues(field: OutputField, unique: boolean): string[] {
+    const out: string[] = [];
+    const seen = unique ? new Set<string>() : null;
+    for (const row of rows) {
+      const raw = row[field.field];
+      if (raw === null || raw === undefined || raw === '') continue;
+      const text = renderCell(field, raw);
+      if (!text || text === '—') continue;
+      if (seen) {
+        if (seen.has(text)) continue;
+        seen.add(text);
+      }
+      out.push(text);
+    }
+    return out;
   }
 
   const totalWidth = orderedColumns.reduce((sum, field) => sum + widthOf(field), 0);
@@ -551,12 +568,8 @@ export function EnterpriseDataGrid({
       >
         <colgroup>
           {renderedColumns.map((field, renderIdx) => {
-            const insertLeft =
-              virtualizeCols && leftPadWidth > 0 && renderIdx === leftPinCount;
-            const insertRight =
-              virtualizeCols &&
-              rightPadWidth > 0 &&
-              renderIdx === renderedColumns.length - rightPinCount;
+            const insertLeft = leftSpacerAt(renderIdx);
+            const insertRight = rightSpacerAt(renderIdx);
             return (
               <Fragment key={field.field}>
                 {insertLeft && <col style={{ width: leftPadWidth }} />}
@@ -581,12 +594,8 @@ export function EnterpriseDataGrid({
                 isRightPinned ? 'is-pinned-right' : '',
               ].filter(Boolean);
 
-              const insertLeft =
-                virtualizeCols && leftPadWidth > 0 && renderIdx === leftPinCount;
-              const insertRight =
-                virtualizeCols &&
-                rightPadWidth > 0 &&
-                renderIdx === renderedColumns.length - rightPinCount;
+              const insertLeft = leftSpacerAt(renderIdx);
+              const insertRight = rightSpacerAt(renderIdx);
 
               return (
                 <Fragment key={field.field}>
@@ -691,12 +700,8 @@ export function EnterpriseDataGrid({
                 const committed = parsedFilters.find(([f]) => f.field === field.field)?.[1];
                 const isRightPinned = rightPinnedSet.has(field.field);
                 const rightOffset = rightStickyOffsets.get(field.field);
-                const insertLeft =
-                  virtualizeCols && leftPadWidth > 0 && renderIdx === leftPinCount;
-                const insertRight =
-                  virtualizeCols &&
-                  rightPadWidth > 0 &&
-                  renderIdx === renderedColumns.length - rightPinCount;
+                const insertLeft = leftSpacerAt(renderIdx);
+                const insertRight = rightSpacerAt(renderIdx);
                 return (
                   <Fragment key={field.field}>
                     {insertLeft && <td aria-hidden="true" className="data-table__spacer" />}
@@ -709,6 +714,7 @@ export function EnterpriseDataGrid({
                       }
                     >
                       <ColumnFilter
+                        tCode={tCode}
                         field={field}
                         typed={filterText[field.field] ?? ''}
                         committed={committed}
@@ -737,10 +743,14 @@ export function EnterpriseDataGrid({
           {loading && !hasResult && (
             Array.from({ length: 12 }).map((_, skeletonIdx) => (
               <tr key={`skeleton-${skeletonIdx}`} className="data-table__skeleton" aria-hidden="true">
-                {renderedColumns.map((field) => (
-                  <td key={field.field}>
-                    <span className="skeleton-bar" />
-                  </td>
+                {renderedColumns.map((field, renderIdx) => (
+                  <Fragment key={field.field}>
+                    {leftSpacerAt(renderIdx) && <td aria-hidden="true" className="data-table__spacer" />}
+                    <td>
+                      <span className="skeleton-bar" />
+                    </td>
+                    {rightSpacerAt(renderIdx) && <td aria-hidden="true" className="data-table__spacer" />}
+                  </Fragment>
                 ))}
               </tr>
             ))
@@ -825,12 +835,8 @@ export function EnterpriseDataGrid({
                     .filter(Boolean)
                     .join(' ');
 
-                  const insertLeft =
-                    virtualizeCols && leftPadWidth > 0 && renderIdx === leftPinCount;
-                  const insertRight =
-                    virtualizeCols &&
-                    rightPadWidth > 0 &&
-                    renderIdx === renderedColumns.length - rightPinCount;
+                  const insertLeft = leftSpacerAt(renderIdx);
+                  const insertRight = rightSpacerAt(renderIdx);
 
                   return (
                     <Fragment key={field.field}>
@@ -872,8 +878,10 @@ export function EnterpriseDataGrid({
         that column, Shift+Enter adds it to the sort, and Ctrl+Shift+Left or Right moves the column.
       </p>
 
-      {colMenu &&
-        createPortal(
+      {colMenu && (() => {
+        const colValues = collectColumnValues(colMenu.field, false);
+        const uniqueColValues = collectColumnValues(colMenu.field, true);
+        return createPortal(
           <div
             ref={colMenuRef}
             role="menu"
@@ -970,6 +978,38 @@ export function EnterpriseDataGrid({
             >
               Auto-fit width
             </button>
+            <div className="menu__group">
+              <button
+                type="button"
+                role="menuitem"
+                className="menu__item"
+                disabled={colValues.length === 0}
+                onClick={() => {
+                  onCopyText(
+                    colValues.join(','),
+                    `Copied ${colValues.length} ${colMenu.field.label} value${colValues.length === 1 ? '' : 's'}`,
+                  );
+                  setColMenu(null);
+                }}
+              >
+                Copy column values ({colValues.length})
+              </button>
+              <button
+                type="button"
+                role="menuitem"
+                className="menu__item"
+                disabled={uniqueColValues.length === 0}
+                onClick={() => {
+                  onCopyText(
+                    uniqueColValues.join(','),
+                    `Copied ${uniqueColValues.length} unique ${colMenu.field.label} value${uniqueColValues.length === 1 ? '' : 's'}`,
+                  );
+                  setColMenu(null);
+                }}
+              >
+                Copy unique values ({uniqueColValues.length})
+              </button>
+            </div>
             <button
               type="button"
               role="menuitem"
@@ -986,7 +1026,8 @@ export function EnterpriseDataGrid({
             </button>
           </div>,
           document.body,
-        )}
+        );
+      })()}
     </div>
   );
 }

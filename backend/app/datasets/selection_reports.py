@@ -1,6 +1,7 @@
 """Report projections for the archived datasets with new selection screens."""
 
 from dataclasses import dataclass, field, replace
+from typing import Final
 
 from app.columns.resolution import (
     BusinessColumn,
@@ -112,6 +113,14 @@ REPORTS = (
     ),
 )
 REPORT_OF = {dataset: report for report in REPORTS for dataset, _ in report.companies}
+
+#: Fixed serial-number format filter keys for ZMM67 (never raw user regex).
+ZMM67_SERIAL_FORMAT_FIELD: Final = "serial_number_format"
+ZMM67_SERIAL_FORMAT_CONDITIONS: Final[
+    dict[str, tuple[tuple[tuple[str, str, str], ...], ...]]
+] = {
+    "nine_digit_only": ((("serial_number", "~", "^[0-9]{9}$"),),),
+}
 
 # Business columns of the cleared report tables, in addition to the default
 # layouts above. Keep internal import and repair metadata out of the report.

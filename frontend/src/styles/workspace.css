@@ -1845,7 +1845,9 @@ body {
   0% { background-position: 100% 0; }
   100% { background-position: -100% 0; }
 }
-.data-table__spacer td { height: 0; padding: 0 !important; border: 0 !important; background: transparent !important; }
+th.data-table__spacer,
+td.data-table__spacer,
+.data-table__spacer td { padding: 0 !important; border: 0 !important; background: transparent !important; }
 .skeleton-bar {
   display: block;
   width: 78%;

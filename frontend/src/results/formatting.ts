@@ -114,8 +114,15 @@ export function describeCriteria(
       if (inList.value.length === 1 && inList.value[0] === ALL_VALUES) {
         parts.push(`${name} · all values`);
       } else {
-        const values = inList.value.slice(0, 3).join(', ');
-        const more = inList.value.length > 3 ? ` +${inList.value.length - 3} more` : '';
+        const optionMap = new Map(
+          (defs.find((def) => def.field === field)?.options ?? []).map((opt) => [
+            opt.value,
+            opt.summaryLabel ?? opt.label,
+          ]),
+        );
+        const displayValues = inList.value.map((value) => optionMap.get(String(value)) ?? String(value));
+        const values = displayValues.slice(0, 3).join(', ');
+        const more = displayValues.length > 3 ? ` +${displayValues.length - 3} more` : '';
         parts.push(
           `${name}${inList.operator === 'contains_any' ? ' contains any of' : ''} ${values}${more}`,
         );

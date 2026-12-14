@@ -10,6 +10,7 @@ import { Icon } from '../Icons';
 const FILTER_MENU_WIDTH = 224;
 
 interface ColumnFilterProps {
+  tCode?: string | undefined;
   field: OutputField;
   typed: string;
   committed: ParsedFilter | undefined;
@@ -30,6 +31,7 @@ interface OperatorOption {
 
 function stripLeadingOp(typed: string): string {
   const trimmed = typed.trim();
+  if (/^9-?digits?$/i.test(trimmed)) return '';
   for (const prefix of ['>=', '<=', '<>', '!=', '>', '<', '=']) {
     if (trimmed.startsWith(prefix)) return trimmed.slice(prefix.length).trim();
   }
@@ -37,7 +39,10 @@ function stripLeadingOp(typed: string): string {
   return trimmed;
 }
 
-function operatorOptionsFor(kind: ReturnType<typeof valueKind>): OperatorOption[] {
+function operatorOptionsFor(
+  kind: ReturnType<typeof valueKind>,
+  isZmm67Serial: boolean,
+): OperatorOption[] {
   if (kind === 'text') {
     return [
       {
@@ -73,6 +78,16 @@ function operatorOptionsFor(kind: ReturnType<typeof valueKind>): OperatorOption[
         hint: '=A,B',
         apply: (cur) => ({ text: `=${stripLeadingOp(cur)}`, immediate: false }),
       },
+      ...(isZmm67Serial
+        ? [
+            {
+              id: 'nine_digit_only',
+              label: '9-digit serial numbers only',
+              hint: '9digits',
+              apply: () => ({ text: '9digits', immediate: true }),
+            },
+          ]
+        : []),
       {
         id: 'is_null',
         label: 'Empty',
@@ -150,6 +165,7 @@ function operatorOptionsFor(kind: ReturnType<typeof valueKind>): OperatorOption[
 }
 
 export function ColumnFilter({
+  tCode,
   field,
   typed,
   committed,
@@ -173,7 +189,7 @@ export function ColumnFilter({
     if (!rect) return;
     const width = FILTER_MENU_WIDTH;
     const left = Math.max(6, Math.min(rect.right - width, window.innerWidth - width - 6));
-    const top = Math.min(rect.bottom + 4, window.innerHeight - 280);
+    const top = Math.min(rect.bottom + 4, window.innerHeight - 320);
     setPosition({ top, left });
   }, [menuOpen]);
 
@@ -224,7 +240,8 @@ export function ColumnFilter({
   const invalid = committed?.kind === 'error';
   const kind = valueKind(field.type);
   const isDate = kind === 'date';
-  const options = operatorOptionsFor(kind);
+  const isZmm67Serial = tCode === 'ZMM67' && field.field === 'serial_number';
+  const options = operatorOptionsFor(kind, isZmm67Serial);
 
   return (
     <span className={isDate ? 'filter-date' : 'filter-cell filter-cell--with-op'}>
@@ -237,7 +254,7 @@ export function ColumnFilter({
         aria-label={`Filter ${field.label}`}
         aria-invalid={invalid || undefined}
         aria-describedby={invalid ? `filter-error-${field.field}` : undefined}
-        title={invalid ? committed.message : helpFor(field.type)}
+        title={invalid ? committed.message : helpFor(field.type, isZmm67Serial)}
         placeholder={placeholderFor(field.type)}
         value={typed}
         spellCheck={false}
