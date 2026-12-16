@@ -411,6 +411,16 @@ def setup_database() -> dict[str, str]:
 
     print("  Applying cluster roles (00_roles.sql)...")
     run_psql("postgres", sql_file=ROOT / "db" / "bootstrap" / "00_roles.sql", su_pw=su_pw)
+    run_psql(
+        "postgres",
+        sql=(
+            "DO $$ BEGIN "
+            "CREATE ROLE sap_registry_approver NOLOGIN NOINHERIT NOSUPERUSER "
+            "NOCREATEDB NOCREATEROLE NOBYPASSRLS NOREPLICATION; "
+            "EXCEPTION WHEN duplicate_object THEN NULL; END $$;"
+        ),
+        su_pw=su_pw,
+    )
 
     print("  Applying login roles (10_login_roles.sql)...")
     run_psql(
@@ -490,16 +500,12 @@ def setup_database() -> dict[str, str]:
             raise SystemExit(f"Role membership not effective for {logins[k]} -> {grp}")
     posture = run_psql(
         DB_NAME,
-        sql=(
-            "SELECT unprotected_fact_tables, views_without_security_invoker, "
-            "matviews_exposed_to_app_roles, sap_roles_bypassing_rls "
-            "FROM sap_config.v_security_posture;"
-        ),
+        sql="SELECT finding || '=' || count FROM sap_config.v_security_posture WHERE count <> 0;",
         su_pw=su_pw,
     )
-    if posture != "0|0|0|0":
+    if posture:
         raise SystemExit(f"Security posture check failed: {posture}")
-    print("  PostgreSQL security posture PASS (0|0|0|0).")
+    print("  PostgreSQL security posture PASS.")
 
     return {"su_pw": su_pw, "app_user": logins["app_pw"]}
 
