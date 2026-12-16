@@ -93,15 +93,14 @@ def verify_csrf(request: Request) -> None:
 class Authenticated:
     user: UserAccount
     session: Session
+    settings: Settings | None = field(default=None, repr=False)
 
 
-def current_user(request: Request) -> Authenticated:
-    """Resolve the session cookie to an account, or refuse.
+def current_session_user(request: Request) -> Authenticated:
+    """Resolve the session cookie to an account, without policy-step gates.
 
-    Refuses with AUTHENTICATION_REQUIRED when no cookie is present and
-    lets SESSION_EXPIRED through when one is present but stale: the
-    frontend shows a different message for each, and collapsing them
-    would make a timed-out user think their password stopped working.
+    Used by `/auth/me`, `/auth/logout`, `/auth/change-password`, and `/auth/mfa/*`
+    so a user with a pending password-change or MFA step can complete it.
     """
     c = container(request)
     cookie_name = c.settings.security.session_cookie_name
@@ -112,7 +111,25 @@ def current_user(request: Request) -> Authenticated:
             context={"reason": "no_session_cookie"},
         )
     user, session = c.auth.authenticate_session(session_id, utcnow())
-    return Authenticated(user=user, session=session)
+    return Authenticated(user=user, session=session, settings=c.settings)
+
+
+def current_user(request: Request) -> Authenticated:
+    """Resolve the session cookie to an account and enforce auth policies."""
+    auth = current_session_user(request)
+    if not auth.session.mfa_verified:
+        raise AppError(
+            Category.AUTHORIZATION_DENIED,
+            detail="Multi-factor authentication is required before accessing the archive.",
+            context={"reason": "mfa_required"},
+        )
+    if auth.user.must_change_password:
+        raise AppError(
+            Category.AUTHORIZATION_DENIED,
+            detail="Password change is required before accessing the archive.",
+            context={"reason": "password_change_required"},
+        )
+    return auth
 
 
 def client_ip(request: Request) -> str:
@@ -128,3 +145,46 @@ def client_ip(request: Request) -> str:
     if request.client is None:  # pragma: no cover - ASGI always sets it
         return "unknown"
     return request.client.host
+
+
+#: Databases that hold REAL archived SAP records.
+PRODUCTION_DATABASES: frozenset[str] = frozenset({"historical_data"})
+
+
+def serves_real_archive(settings: Settings | None = None) -> bool:
+    """True when this process is connected to a real-archive database."""
+    from app.core.settings import get_settings
+
+    try:
+        resolved = settings if settings is not None else get_settings()
+        return resolved.database.database in PRODUCTION_DATABASES
+    except Exception:  # pragma: no cover - settings always load in practice
+        # Fail CLOSED: an unreadable configuration hides synthetic fixtures.
+        return True
+
+
+def require_authorized_entry(
+    auth: Authenticated, key: str, *, settings: Settings | None = None
+) -> Any:
+    """Resolve one catalogue entry and enforce synthetic-fixture + dataset auth."""
+    from app.auth.authorization import (
+        authorize_company,
+        authorize_dataset,
+        authorize_tcode,
+    )
+    from app.contract.catalogue import CATALOGUE
+    from app.datasets.execution_class import ExecutionClass, classify
+
+    entry = CATALOGUE.get(key)
+    if entry is None:
+        raise AppError(Category.TCODE_DENIED, context={"key": key})
+    resolved_settings = settings if settings is not None else auth.settings
+    if (
+        serves_real_archive(resolved_settings)
+        and classify(entry.dataset_id) is ExecutionClass.SYNTHETIC_FIXTURE
+    ):
+        raise AppError(Category.TCODE_DENIED, context={"key": key})
+    authorize_tcode(auth.user, entry.t_code)
+    authorize_company(auth.user, entry.company_code)
+    authorize_dataset(auth.user, entry.company_code, entry.t_code)
+    return entry

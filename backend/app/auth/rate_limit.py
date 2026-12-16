@@ -85,6 +85,11 @@ def _retry_after_seconds(now: datetime, until: datetime) -> int:
     return max(1, math.ceil(remaining))
 
 
+def _normalize_username(username: str) -> str:
+    """Normalize usernames consistently with user-store lookups."""
+    return username.strip().casefold()
+
+
 class LoginRateLimiter:
     """Fixed-window failure counting per username and per IP.
 
@@ -93,8 +98,16 @@ class LoginRateLimiter:
     workers multiply every threshold by N.
     """
 
-    def __init__(self, policy: RateLimitPolicy = DEFAULT_POLICY) -> None:
+    def __init__(
+        self,
+        policy: RateLimitPolicy = DEFAULT_POLICY,
+        *,
+        max_tracked_keys: int = 10_000,
+    ) -> None:
+        if max_tracked_keys < 1:
+            raise ValueError("max_tracked_keys must be >= 1")
         self._policy = policy
+        self._max_tracked_keys = max_tracked_keys
         self._users: dict[str, _Counter] = {}
         self._ips: dict[str, _Counter] = {}
 
@@ -106,6 +119,14 @@ class LoginRateLimiter:
     def _counter(self, bucket: dict[str, _Counter], key: str) -> _Counter:
         counter = bucket.get(key)
         if counter is None:
+            if len(bucket) >= self._max_tracked_keys:
+                # Prefer evicting an unlocked counter before a locked one so an
+                # attacker cannot push locked targets out of memory.
+                victim = next(
+                    (k for k, c in bucket.items() if c.blocked_until is None),
+                    next(iter(bucket)),
+                )
+                del bucket[victim]
             counter = _Counter()
             bucket[key] = counter
         return counter
@@ -127,7 +148,7 @@ class LoginRateLimiter:
 
     def locked_until(self, username: str, now: datetime) -> datetime | None:
         """The account lockout deadline, or None when not locked."""
-        counter = self._users.get(username)
+        counter = self._users.get(_normalize_username(username))
         if counter is None:
             return None
         self._clear_expired_block(counter, now)
@@ -137,7 +158,7 @@ class LoginRateLimiter:
         return self.locked_until(username, now) is not None
 
     def failure_count(self, username: str, now: datetime) -> int:
-        counter = self._users.get(username)
+        counter = self._users.get(_normalize_username(username))
         if counter is None:
             return 0
         self._clear_expired_block(counter, now)
@@ -170,7 +191,7 @@ class LoginRateLimiter:
                     context={"scope": "ip", "reason": "ip_blocked"},
                 )
 
-        user_counter = self._users.get(username)
+        user_counter = self._users.get(_normalize_username(username))
         if user_counter is not None:
             self._clear_expired_block(user_counter, now)
             if user_counter.blocked_until is not None:
@@ -192,7 +213,7 @@ class LoginRateLimiter:
         user_tripped: datetime | None = None
         ip_tripped: datetime | None = None
 
-        user_counter = self._counter(self._users, username)
+        user_counter = self._counter(self._users, _normalize_username(username))
         self._clear_expired_block(user_counter, now)
         self._expire_window(user_counter, now, self._policy.user_window)
         if user_counter.window_started_at is None:
@@ -232,11 +253,11 @@ class LoginRateLimiter:
         must not reset an attacker's spraying budget for every other
         account from the same source.
         """
-        self._users.pop(username, None)
+        self._users.pop(_normalize_username(username), None)
 
     def reset(self, username: str) -> None:
         """Administrative unlock of one account."""
-        self._users.pop(username, None)
+        self._users.pop(_normalize_username(username), None)
 
     def reset_ip(self, ip: str) -> None:
         """Administrative unblock of one source address."""

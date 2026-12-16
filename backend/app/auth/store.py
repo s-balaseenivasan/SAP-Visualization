@@ -13,6 +13,7 @@ provides `dummy_verify()` for exactly that.
 """
 from __future__ import annotations
 
+from dataclasses import replace
 from typing import Protocol
 
 from .models import Role, UserAccount
@@ -29,6 +30,14 @@ class UserStore(Protocol):
     def find_by_id(self, user_id: str) -> UserAccount | None: ...
 
     def replace(self, user: UserAccount) -> None: ...
+
+    def update_password(
+        self, user_id: str, password_hash: str, *, must_change_password: bool = False
+    ) -> None: ...
+
+    def update_mfa(
+        self, user_id: str, *, totp_secret: str | None, mfa_enabled: bool
+    ) -> None: ...
 
 
 class InMemoryUserStore:
@@ -49,6 +58,28 @@ class InMemoryUserStore:
     def replace(self, user: UserAccount) -> None:
         self._by_name[user.username.strip().casefold()] = user
         self._by_id[user.user_id] = user
+
+    def update_password(
+        self, user_id: str, password_hash: str, *, must_change_password: bool = False
+    ) -> None:
+        user = self._by_id.get(user_id)
+        if user is None:
+            raise KeyError(f"unknown user: {user_id}")
+        self.replace(replace(
+            user,
+            password_hash=password_hash,
+            must_change_password=must_change_password,
+            failed_attempts=0,
+            locked_until=None,
+        ))
+
+    def update_mfa(
+        self, user_id: str, *, totp_secret: str | None, mfa_enabled: bool
+    ) -> None:
+        user = self._by_id.get(user_id)
+        if user is None:
+            raise KeyError(f"unknown user: {user_id}")
+        self.replace(replace(user, totp_secret=totp_secret, mfa_enabled=mfa_enabled))
 
     def __len__(self) -> int:
         return len(self._by_name)

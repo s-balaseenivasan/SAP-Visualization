@@ -61,6 +61,15 @@ export interface SessionUser {
   session_expires_at: string;
   /** The server's idle window; absent from an older backend. */
   idle_timeout_seconds?: number;
+  must_change_password?: boolean;
+  mfa_required?: boolean;
+  mfa_verified?: boolean;
+  mfa_enrolled?: boolean;
+}
+
+export interface MfaSetup {
+  secret: string;
+  otpauth_uri: string;
 }
 
 /**

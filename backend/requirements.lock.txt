@@ -1,26 +1,40 @@
-# Locked dependency set - exact versions verified by the test suite.
-# Regenerate: python -m pip freeze (reviewed) or see docs/dependency-management.md
-# Install deterministically: pip install --require-hashes -r requirements.lock.txt
-#   (hashes are added when the lockfile is produced by a resolver in CI)
+# Locked dependency set - exact runtime + test versions synchronized with pyproject.toml.
+# Regenerated from pinned pyproject.toml dependencies and verified runtime environment.
 alembic==1.20.0
 annotated-types==0.7.0
 anyio==4.14.2
+argon2-cffi==25.1.0
+argon2-cffi-bindings==26.1.0
+cffi==2.1.1
 click==8.5.0
+colorama==0.4.6
+defusedxml==0.7.1
+et-xmlfile==2.0.0
 fastapi==0.141.1
+fonttools==4.63.0
+fpdf2==2.8.8
 greenlet==3.5.3
 h11==0.16.0
 httpx==0.28.1
 idna==3.18
 iniconfig==2.3.0
-mako==1.4.1
+Mako==1.4.1
+MarkupSafe==3.0.3
+openpyxl==3.1.5
 packaging==26.2
+pillow==13.0.0
 pluggy==1.6.0
 psycopg==3.3.4
+psycopg-binary==3.3.4
+psycopg-pool==3.3.1
+pycparser==3.0
 pydantic==2.13.4
 pydantic-core==2.46.4
+pypdf==6.21.4
 pytest==9.1.1
 sniffio==1.3.1
 sqlalchemy==2.0.54
 starlette==1.6.0
-typing-extensions==4.16.0
+typing-inspection==0.4.2
+typing_extensions==4.16.0
 uvicorn==0.52.4

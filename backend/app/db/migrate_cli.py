@@ -47,7 +47,7 @@ PSQL = r"C:\Program Files\PostgreSQL\18\bin\psql.exe"
 #: a new migration silently change what adoption asserts.
 #: test_baseline_revision_matches_alembic_head() exists to force this to be
 #: updated by hand - which is the point, not an inconvenience.
-BASELINE_REVISION = "0084"
+BASELINE_REVISION = "0085"
 
 
 def _q(db: str, sql: str, params: dict | None = None) -> list[tuple]:

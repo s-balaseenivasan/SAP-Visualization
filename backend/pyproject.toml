@@ -32,6 +32,9 @@ dependencies = [
     # Imported DIRECTLY by app/export/pdf_writer.py (glyph coverage), so
     # declared rather than left to arrive as fpdf2's dependency.
     "fonttools==4.63.0",
+    # Transitive dependency of fpdf2; pinned here so pip-audit always tracks
+    # it and avoids 12.3.0 CVEs fixed in 13.0.0.
+    "pillow==13.0.0",
     # Imported by app/api/main.py for the connection pool and found
     # UNDECLARED 2026-12-10 - invisible to every earlier pip-audit run.
     "psycopg-pool==3.3.1",

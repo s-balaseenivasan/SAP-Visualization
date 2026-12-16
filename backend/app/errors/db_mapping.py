@@ -41,6 +41,10 @@ SQLSTATE_MAP: dict[str, Category] = {
     "40001": Category.DEADLOCK_DETECTED,      # serialization_failure
     "40P01": Category.DEADLOCK_DETECTED,      # deadlock_detected
 
+    # Class 22 - data exception (malformed UUID, date, numeric literal, etc.)
+    "22P02": Category.SELECTION_INVALID,
+    "22007": Category.SELECTION_INVALID,
+
     # Class 23 - integrity constraint violation
     "23000": Category.INTEGRITY_VIOLATION,
     "23502": Category.INTEGRITY_VIOLATION,
@@ -126,6 +130,7 @@ def map_db_exception(exc: BaseException) -> AppError:
             "53": Category.DATABASE_UNAVAILABLE,
             "57": Category.DATABASE_UNAVAILABLE,
             "40": Category.DEADLOCK_DETECTED,
+            "22": Category.SELECTION_INVALID,
             "23": Category.INTEGRITY_VIOLATION,
         }.get(state[:2])
         if by_class:

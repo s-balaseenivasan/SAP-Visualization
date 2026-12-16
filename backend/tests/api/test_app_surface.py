@@ -40,10 +40,14 @@ APPLICATION_ROUTES = {
     ("GET", "/health/ready"),
     ("GET", "/api/v1/meta"),
     ("GET", "/api/v1/contract"),
-    # Authentication (B2).
+    # Authentication (B2) + password/MFA policy enforcement.
     ("POST", "/api/v1/auth/login"),
     ("POST", "/api/v1/auth/logout"),
     ("GET", "/api/v1/auth/me"),
+    ("POST", "/api/v1/auth/change-password"),
+    ("POST", "/api/v1/auth/mfa/setup"),
+    ("POST", "/api/v1/auth/mfa/confirm"),
+    ("POST", "/api/v1/auth/mfa/verify"),
     # Catalogue and registry-generated metadata.
     ("GET", "/api/v1/catalogue"),
     ("GET", "/api/v1/catalogue/{key}/selection"),
@@ -76,6 +80,9 @@ APPLICATION_ROUTES = {
     # AVAILABLE evidence and a re-measured SHA-256 must all pass
     # (tests/unit/test_attachment_serving.py).
     ("GET", "/api/v1/reports/{key}/attachments/{attachment_id}"),
+    ("GET", "/api/v1/reports/{key}/trace-attachments"),
+    ("GET", "/api/v1/reports/{key}/row-attachments/{record_id}"),
+    ("GET", "/api/v1/reports/{key}/row-attachments/{record_id}/{attachment_id}"),
     # Authorised export (Q21). Two-step: the first call reports the row
     # count and format, only an acknowledged call writes a file (or
     # schedules an asynchronous export job above SYNCHRONOUS_EXPORT_MAX_ROWS).

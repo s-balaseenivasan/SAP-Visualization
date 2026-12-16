@@ -37,6 +37,9 @@ class UserAccount:
     is_active: bool = True
     failed_attempts: int = 0
     locked_until: datetime | None = None
+    must_change_password: bool = False
+    mfa_enabled: bool = False
+    totp_secret: str | None = field(default=None, repr=False)
 
     @property
     def is_admin(self) -> bool:

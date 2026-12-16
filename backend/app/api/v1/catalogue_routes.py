@@ -11,7 +11,17 @@ from typing import Annotated, Any
 
 from fastapi import APIRouter, Depends
 
-from app.api.deps import AppContainer, Authenticated, container, current_user
+from app.api.deps import (
+    PRODUCTION_DATABASES as PRODUCTION_DATABASES,
+)
+from app.api.deps import (
+    AppContainer,
+    Authenticated,
+    container,
+    current_user,
+    require_authorized_entry,
+    serves_real_archive,
+)
 from app.api.v1.retrieval_routes import _wide_columns_if_loaded, wide_report_fields
 from app.auth.authorization import (
     authorize_company,
@@ -32,7 +42,6 @@ from app.contract.fields import (
     supported_modes_doc,
     unfilterable_columns,
 )
-from app.core.settings import get_settings
 from app.datasets import selection_reports
 from app.datasets.cji3_report import cji3_field_set, is_cji3_report
 from app.datasets.controlling_report import (
@@ -95,17 +104,9 @@ RESOLVER = synthetic_resolver()
 #: variable, and forgetting it shows fabricated records next to
 #: 1,392,252 reconciled ones. The database name is what the server is
 #: actually serving, and it cannot be forgotten into the wrong state.
-PRODUCTION_DATABASES: frozenset[str] = frozenset({"historical_data"})
-
-
-def _serves_real_archive() -> bool:
+def _serves_real_archive(settings: Any = None) -> bool:
     """True when this process is connected to a real-archive database."""
-    try:
-        return get_settings().database.database in PRODUCTION_DATABASES
-    except Exception:  # pragma: no cover - settings always load in practice
-        # Fail CLOSED: an unreadable configuration hides the fixture
-        # rather than risking it beside real financial records.
-        return True
+    return serves_real_archive(settings)
 
 
 def _is_authorized(auth: Authenticated, t_code: str, company: str) -> bool:
@@ -128,6 +129,7 @@ def _is_authorized(auth: Authenticated, t_code: str, company: str) -> bool:
 @router.get("/catalogue")
 def catalogue(
     auth: Annotated[Authenticated, Depends(current_user)],
+    c: Annotated[AppContainer, Depends(container)],
 ) -> dict[str, Any]:
     """Every T-Code this user may open, with coverage and completeness."""
     # Administrators see the evidence behind each completeness state;
@@ -135,7 +137,7 @@ def catalogue(
     include_evidence = auth.user.is_admin
 
     # Synthetic fixtures are never offered beside real archived records.
-    hide_synthetic = _serves_real_archive()
+    hide_synthetic = _serves_real_archive(c.settings)
 
     entries = []
     for key, entry in CATALOGUE.items():
@@ -163,37 +165,20 @@ def catalogue(
     )
 
 
-def _require_entry(auth: Authenticated, key: str) -> Any:
-    entry = CATALOGUE.get(key)
-    if entry is None:
-        # A T-Code that does not exist and one the user may not see return
-        # the SAME error. Distinguishing them would enumerate the archive.
-        raise AppError(Category.TCODE_DENIED, context={"key": key})
-    # A hidden fixture must be UNREACHABLE, not merely unlisted. Every
-    # per-dataset route resolves through here, so one check closes the
-    # selection screen, the column list and execution together - removing
-    # it from the menu alone would leave it fully usable by key, which is
-    # a cosmetic fix wearing the shape of a real one. Same error as an
-    # unknown key, so the response does not disclose that it exists.
-    if _serves_real_archive() and classify(
-        entry.dataset_id
-    ) is ExecutionClass.SYNTHETIC_FIXTURE:
-        raise AppError(Category.TCODE_DENIED, context={"key": key})
-    authorize_tcode(auth.user, entry.t_code)
-    authorize_company(auth.user, entry.company_code)
-    # The pair, as on execution: a selection screen for a combination
-    # nobody granted is the same leak as listing it.
-    authorize_dataset(auth.user, entry.company_code, entry.t_code)
-    return entry
+def _require_entry(
+    auth: Authenticated, key: str, *, settings: Any = None
+) -> Any:
+    return require_authorized_entry(auth, key, settings=settings)
 
 
 @router.get("/catalogue/{key}/selection")
 def selection_screen(
     key: str,
     auth: Annotated[Authenticated, Depends(current_user)],
+    c: Annotated[AppContainer, Depends(container)],
 ) -> dict[str, Any]:
     """The dynamic selection screen for one T-Code, from its configuration."""
-    entry = _require_entry(auth, key)
+    entry = _require_entry(auth, key, settings=c.settings)
     try:
         cfg = selection_registry.get(entry.t_code, entry.dataset_id)
     except KeyError as exc:
@@ -263,7 +248,7 @@ def output_columns(
     its own, which is what makes "one naming authority" true rather than
     merely intended.
     """
-    entry = _require_entry(auth, key)
+    entry = _require_entry(auth, key, settings=c.settings)
 
     # Dispatched on the dataset's EXECUTION CLASS, exactly as
     # `retrieval_routes._prepare` does - so what this endpoint

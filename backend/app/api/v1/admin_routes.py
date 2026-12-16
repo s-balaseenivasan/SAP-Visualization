@@ -23,11 +23,12 @@ What this surface deliberately does NOT do:
 """
 from __future__ import annotations
 
+import uuid
 from datetime import date
 from typing import Annotated, Any, Literal
 
 import psycopg
-from fastapi import APIRouter, Depends
+from fastapi import APIRouter, Depends, Query
 from pydantic import BaseModel, Field
 
 from app.api.deps import AppContainer, Authenticated, container, current_user, verify_csrf
@@ -109,6 +110,17 @@ def _validate_email(email: str | None) -> str | None:
     return cleaned
 
 
+def _validate_user_id(user_id: str) -> str:
+    try:
+        return str(uuid.UUID(user_id))
+    except ValueError as exc:
+        raise AppError(
+            Category.SELECTION_INVALID,
+            detail="Invalid user identifier.",
+            context={"reason": "invalid_user_id"},
+        ) from exc
+
+
 def _hash_or_refuse(password: str) -> str:
     """Hash a candidate; a policy breach is a 400 that never echoes it."""
     try:
@@ -126,7 +138,7 @@ def _hash_or_refuse(password: str) -> str:
 def users(
     auth: Annotated[Authenticated, Depends(current_user)],
     c: Annotated[AppContainer, Depends(container)],
-    search: str | None = None,
+    search: Annotated[str | None, Query(max_length=128)] = None,
     active_only: bool = False,
     page_size: int = 50,
     offset: int = 0,
@@ -234,8 +246,11 @@ def reset_password(
     """
     actor = _admin(auth)
     password_hash = _hash_or_refuse(body.password)
-    with _pool(c).connection() as conn, conn.cursor() as cur:
-        if user_summary(cur, user_id) is None:
+    pool = _pool(c)
+    user_id = _validate_user_id(user_id)
+    with pool.connection() as conn, conn.cursor() as cur:
+        summary = user_summary(cur, user_id)
+        if summary is None:
             raise AppError(Category.NOT_FOUND, context={"user_id": user_id})
         set_password(cur, user_id=user_id, password_hash=password_hash,
                      must_change_password=body.must_change_password)
@@ -248,6 +263,7 @@ def reset_password(
         conn.commit()
 
     revoked = c.auth.sessions.revoke_all_for_user(user_id)
+    c.auth.clear_user_lockout(summary.username)
     return ok({
         "user_id": user_id,
         "must_change_password": body.must_change_password,
@@ -271,7 +287,9 @@ def set_activation(
     """Activate or deactivate. Never deletes."""
     actor = _admin(auth)
     change = "USER_ACTIVATE" if body.is_active else "USER_DEACTIVATE"
-    with _pool(c).connection() as conn, conn.cursor() as cur:
+    pool = _pool(c)
+    user_id = _validate_user_id(user_id)
+    with pool.connection() as conn, conn.cursor() as cur:
         if not body.is_active and actor.user_id == user_id:
             record_change(
                 cur, actor_username=actor.username, actor_user_id=actor.user_id,
@@ -337,9 +355,9 @@ def log(
     offset: int = 0,
     date_from: date | None = None,
     date_to: date | None = None,
-    actor: str | None = None,
-    event: str | None = None,
-    subject: str | None = None,
+    actor: Annotated[str | None, Query(max_length=128)] = None,
+    event: Annotated[str | None, Query(max_length=64)] = None,
+    subject: Annotated[str | None, Query(max_length=128)] = None,
 ) -> dict:
     """User administration and sign-in activity, newest first."""
     _admin(auth)

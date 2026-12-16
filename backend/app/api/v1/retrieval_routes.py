@@ -23,7 +23,7 @@ import base64
 import dataclasses
 import json
 import re
-from collections.abc import Iterator
+from collections.abc import Iterator, Mapping
 from dataclasses import dataclass
 from datetime import date, datetime
 from decimal import Decimal
@@ -46,7 +46,6 @@ from app.columns.registry_seed import (
     SYNTHETIC_FBL1N_TABLE,
     synthetic_resolver,
 )
-from app.contract.catalogue import CATALOGUE
 from app.contract.envelope import CONTRACT_VERSION, ok
 from app.contract.fields import (
     FISCAL_FILTER_COLUMNS,
@@ -430,16 +429,19 @@ class FilterSpec(BaseModel):
     the projection's own vocabulary.
     """
 
-    field: str
-    operator: str = Field(description="eq, ne, gt, gte, lt, lte, contains, contains_any, "
-                                      "starts_with, in, is_null, is_not_null, "
-                                      "leading_code_in")
+    field: str = Field(min_length=1, max_length=64)
+    operator: str = Field(
+        min_length=1,
+        max_length=32,
+        description="eq, ne, gt, gte, lt, lte, contains, contains_any, "
+                    "starts_with, in, is_null, is_not_null, leading_code_in",
+    )
     value: Any = None
 
 
 class ExecuteRequest(BaseModel):
-    mode: str = Field(description="A, B, C, M or N")
-    notification_number: str | None = None
+    mode: str = Field(min_length=1, max_length=16, description="A, B, C, M or N")
+    notification_number: str | None = Field(default=None, max_length=32)
     start_date: date | None = None
     end_date: date | None = None
     fy_from: int | None = Field(default=None, ge=1990, le=2100)
@@ -447,11 +449,12 @@ class ExecuteRequest(BaseModel):
     fy_to: int | None = Field(default=None, ge=1990, le=2100)
     period_to: int | None = Field(default=None, ge=1, le=16)
     page_size: int = Field(default=DEFAULT_PAGE_SIZE, ge=1, le=1000)
-    cursor: str | None = None
-    sort: list[str] | None = None
-    filters: list[FilterSpec] | None = None
+    cursor: str | None = Field(default=None, max_length=4096)
+    sort: list[str] | None = Field(default=None, max_length=16)
+    filters: list[FilterSpec] | None = Field(default=None, max_length=20)
     attachments: list[str] | None = Field(
         default=None,
+        max_length=8,
         description=(
             "Restrict to documents in these attachment states: available, "
             "not_delivered, none_found, unknown. Offered only where the "
@@ -726,26 +729,9 @@ def _jsonable(value: Any) -> Any:
 
 
 def _require_entry(auth: Authenticated, key: str) -> Any:
-    from app.auth.authorization import (
-        authorize_company,
-        authorize_dataset,
-        authorize_tcode,
-    )
+    from app.api.deps import require_authorized_entry
 
-    entry = CATALOGUE.get(key)
-    if entry is None:
-        raise AppError(Category.TCODE_DENIED, context={"key": key})
-    authorize_tcode(auth.user, entry.t_code)
-    authorize_company(auth.user, entry.company_code)
-    # THE PAIR. The two checks above each pass on their own allow-list,
-    # and passing both is NOT passing the pair: measured 2026-12-06,
-    # `archive_analyst` holds 1885 for FBL3N/FBL5N and 6400 for FBL1N,
-    # so both single-dimension checks admitted 1885/FBL1N - a
-    # combination nobody granted. Kept in addition to, not instead of,
-    # the two above: they produce TCODE_DENIED for an unheld T-Code,
-    # which is the more accurate error for that case.
-    authorize_dataset(auth.user, entry.company_code, entry.t_code)
-    return entry
+    return require_authorized_entry(auth, key)
 
 
 #: The surrogate key appended to every keyset ordering.
@@ -797,7 +783,7 @@ class _Prepared:
     #: Virtual filter fields defined by the report, not by a column: field
     #: -> value key -> condition groups (see `me2n_report.PO_STATUS_CONDITIONS`).
     #: Filtered with operator `in` on the keys; the conditions are code.
-    derived_filters: dict[str, dict[str, tuple[tuple[tuple[str, str, int | Decimal | str], ...], ...]]] = (
+    derived_filters: Mapping[str, Mapping[str, tuple[tuple[tuple[str, str, int | Decimal | str], ...], ...]]] = (
         dataclasses.field(default_factory=dict)
     )
     #: NO DEFAULT, deliberately. This used to be `= True`, so a dataset
@@ -1464,6 +1450,7 @@ def execute(
     record_attachment_mode = supports_record_filter(entry.dataset_id, prepared.table)
     page_size = validate_page_size(body.page_size)
     cursor = _decode_cursor(body.cursor) if body.cursor else None
+    _validate_cursor_ordering(sort_columns, key_columns, cursor)
     attachments: dict[str, Any] = {}
 
     def build(cur: Any) -> tuple[Any, Any]:
@@ -1541,7 +1528,7 @@ def execute(
                 Category.FISCAL_MAPPING_UNVERIFIED, detail=str(exc),
                 context={"key": key},
             ) from exc
-        except FilterNotPermittedError as exc:
+        except (FilterNotPermittedError, ValueError) as exc:
             # `_parse_filters` already refused this, so reaching here
             # means the two checks disagree. Still a 400, not a 500: the
             # builder's own guard is the one that actually protects the
@@ -2687,7 +2674,7 @@ def _parse_filters(
 
 def _derived_filter(
     spec: FilterSpec,
-    derived: dict[str, tuple[tuple[tuple[str, str, int | Decimal | str], ...], ...]],
+    derived: Mapping[str, tuple[tuple[tuple[str, str, int | Decimal | str], ...], ...]],
     physical_of: dict[str, str],
 ) -> ColumnFilter:
     """A report-defined status filter: `in` over FIXED status keys.
@@ -2816,6 +2803,32 @@ def _bad_filter(spec: FilterSpec, problem: str) -> AppError:
         detail=f"filter on {spec.field!r} ({spec.operator}) {problem}.",
         context={"field": spec.field, "reason": "invalid_filter_value"},
     )
+
+
+def _validate_cursor_ordering(
+    sort_columns: tuple[tuple[str, str], ...],
+    key_columns: tuple[str, ...],
+    cursor: tuple[Any, ...] | None,
+) -> None:
+    """Validate cursor ordering and arity before hitting the database."""
+    if cursor is None:
+        return
+    if any(direction.lower() == "desc" for _, direction in sort_columns):
+        raise AppError(
+            Category.SELECTION_INVALID,
+            detail="Keyset pagination requires ascending sort order.",
+            context={"reason": "descending_sort_with_cursor"},
+        )
+    ordered_cols: list[str] = [col for col, _ in sort_columns]
+    for col in key_columns:
+        if col not in ordered_cols:
+            ordered_cols.append(col)
+    if len(cursor) != len(ordered_cols):
+        raise AppError(
+            Category.SELECTION_INVALID,
+            detail="Cursor arity does not match ordering columns.",
+            context={"reason": "cursor_arity_mismatch"},
+        )
 
 
 def _parse_sort(
@@ -2971,6 +2984,7 @@ class ExportRequest(ExecuteRequest):
     columns: list[str] | None = Field(
         default=None,
         min_length=1,
+        max_length=256,
         description="Visible report fields in display order. Omit for all report fields.",
     )
     format: Literal["auto", "xlsx", "csv", "pdf"] = Field(
@@ -2987,6 +3001,7 @@ class ExportRequest(ExecuteRequest):
     selected_indices: list[int] | None = Field(
         default=None,
         min_length=1,
+        max_length=1000,
         description="0-based row indices on the current page when scope is 'selected'.",
     )
     acknowledge_format: bool = Field(
@@ -3075,6 +3090,7 @@ def export_report(
         if body.scope in ("page", "selected"):
             page_size = validate_page_size(body.page_size)
             cursor = _decode_cursor(body.cursor) if body.cursor else None
+            _validate_cursor_ordering(sort_columns, prepared.key_columns, cursor)
             spec = QuerySpec(
                 table=prepared.table,
                 select_columns=prepared.select_columns,
@@ -3094,7 +3110,7 @@ def export_report(
                     Category.FISCAL_MAPPING_UNVERIFIED, detail=str(exc),
                     context={"key": key},
                 ) from exc
-            except FilterNotPermittedError as exc:
+            except (FilterNotPermittedError, ValueError) as exc:
                 raise AppError(
                     Category.SELECTION_INVALID, detail=str(exc),
                     context={"key": key},
@@ -3146,7 +3162,7 @@ def export_report(
                     Category.FISCAL_MAPPING_UNVERIFIED, detail=str(exc),
                     context={"key": key},
                 ) from exc
-            except FilterNotPermittedError as exc:
+            except (FilterNotPermittedError, ValueError) as exc:
                 raise AppError(
                     Category.SELECTION_INVALID, detail=str(exc),
                     context={"key": key},

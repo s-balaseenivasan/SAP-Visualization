@@ -61,6 +61,7 @@ class Session:
     expires_at: datetime
     ip_hash: str | None = None
     user_agent_hash: str | None = None
+    mfa_verified: bool = True
 
     def is_idle_expired(self, now: datetime, idle: timedelta) -> bool:
         return (now - self.last_seen_at) > idle
@@ -90,6 +91,10 @@ class SessionStore(Protocol):
     def delete(self, session_id: str) -> bool: ...
 
     def delete_for_user(self, user_id: str) -> int: ...
+
+    def delete_other_for_user(self, user_id: str, keep_session_id: str) -> int: ...
+
+    def mark_mfa_verified(self, session_id: str) -> bool: ...
 
 
 class InMemorySessionStore:
@@ -144,6 +149,25 @@ class InMemorySessionStore:
                 del self._sessions[sid]
             return len(doomed)
 
+    def delete_other_for_user(self, user_id: str, keep_session_id: str) -> int:
+        with self._lock:
+            doomed = [
+                sid for sid, s in self._sessions.items()
+                if hmac.compare_digest(s.user_id, user_id)
+                and not secrets.compare_digest(sid, keep_session_id)
+            ]
+            for sid in doomed:
+                del self._sessions[sid]
+            return len(doomed)
+
+    def mark_mfa_verified(self, session_id: str) -> bool:
+        with self._lock:
+            session = self._sessions.get(session_id)
+            if session is None:
+                return False
+            self._sessions[session_id] = replace(session, mfa_verified=True)
+            return True
+
     def __len__(self) -> int:
         with self._lock:
             return len(self._sessions)
@@ -187,6 +211,7 @@ class SessionManager:
         *,
         ip_hash: str | None = None,
         user_agent_hash: str | None = None,
+        mfa_verified: bool = True,
     ) -> Session:
         """Open a session for an account that has already authenticated.
 
@@ -212,6 +237,7 @@ class SessionManager:
             expires_at=now + self._absolute,
             ip_hash=ip_hash,
             user_agent_hash=user_agent_hash,
+            mfa_verified=mfa_verified,
         )
         self._store.put(session)
         return session
@@ -265,6 +291,20 @@ class SessionManager:
         """Drop one session. True when something was removed."""
         return self._store.delete(session_id)
 
+    def peek(self, session_id: str) -> Session | None:
+        """Return the stored session without sliding activity or raising on expiry."""
+        return self._store.get(session_id)
+
+    def mark_mfa_verified(self, session_id: str) -> Session | None:
+        """Upgrade a pending session after MFA verification."""
+        if not self._store.mark_mfa_verified(session_id):
+            return None
+        return self._store.get(session_id)
+
     def revoke_all_for_user(self, user_id: str) -> int:
         """Log the user out everywhere. Returns the number removed."""
         return self._store.delete_for_user(user_id)
+
+    def revoke_other_for_user(self, user_id: str, keep_session_id: str) -> int:
+        """Revoke all sessions for `user_id` except `keep_session_id`."""
+        return self._store.delete_other_for_user(user_id, keep_session_id)

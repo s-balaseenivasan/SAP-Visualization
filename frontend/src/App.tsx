@@ -43,6 +43,7 @@ import logo from './assets/login/logo-web.png';
 import { Icon } from './components/Icons';
 import { Sidebar, type SidebarSection } from './components/Sidebar';
 import { TcodeField } from './components/TcodeField';
+import { AuthPolicyGate } from './views/AuthPolicyGate';
 import { Landing } from './views/Landing';
 import { Login } from './views/Login';
 import { Results } from './views/Results';
@@ -251,18 +252,18 @@ export function App(): React.JSX.Element {
   }, [menuOpen]);
 
   useEffect(() => {
-    let cancelled = false;
+    const controller = new AbortController();
     setChecking(true);
     setStartupError(null);
     // `currentUser` answers null for "nobody is signed in" and THROWS for
     // anything else (a busy database, an unreachable server). Only the first
     // is a reason to show the sign-in form.
-    currentUser()
+    currentUser(controller.signal)
       .then((session) => {
-        if (!cancelled) setUser(session);
+        if (!controller.signal.aborted) setUser(session);
       })
       .catch((caught: unknown) => {
-        if (cancelled) return;
+        if (controller.signal.aborted) return;
         setUser(null);
         setStartupError(
           caught instanceof ApiError
@@ -271,10 +272,10 @@ export function App(): React.JSX.Element {
         );
       })
       .finally(() => {
-        if (!cancelled) setChecking(false);
+        if (!controller.signal.aborted) setChecking(false);
       });
     return () => {
-      cancelled = true;
+      controller.abort();
     };
   }, [bootAttempt]);
 
@@ -302,16 +303,22 @@ export function App(): React.JSX.Element {
     return () => window.removeEventListener(SESSION_EXPIRED_EVENT, onExpired);
   }, [endSession]);
 
+  const sessionBroadcastRef = useRef<BroadcastChannel | null>(null);
+
   // A sign-out in another tab ends this tab's session too.
   useEffect(() => {
     const channel = sessionChannel();
     if (!channel) return undefined;
+    sessionBroadcastRef.current = channel;
     channel.onmessage = (event: MessageEvent) => {
       if (event.data === SIGNED_OUT_MESSAGE) {
         endSession('You signed out in another tab.');
       }
     };
-    return () => channel.close();
+    return () => {
+      sessionBroadcastRef.current = null;
+      channel.close();
+    };
   }, [endSession]);
 
   // Warn before the session ends. The server enforces two limits: an IDLE
@@ -368,7 +375,7 @@ export function App(): React.JSX.Element {
   // The catalogue feeds the landing screen, the sidebar menu, the header
   // T-Code field and the selection-mode labels. One request, one snapshot.
   useEffect(() => {
-    if (!user) return;
+    if (!user || user.mfa_required || user.must_change_password) return;
     setRecent(readRecent(user));
     const controller = new AbortController();
     setCatalogueState({ entries: null, error: null });
@@ -461,15 +468,6 @@ export function App(): React.JSX.Element {
     );
   }
 
-  const isAdmin = user.is_admin;
-  // A transaction screen highlights its T-Code in the menu, not "Home".
-  const sidebarSection: SidebarSection =
-    route.name === 'selection' || route.name === 'results' ? null : route.name;
-  const activeKey =
-    route.name === 'selection' || route.name === 'results' ? route.key : null;
-  const activeEntry = activeKey ? entryByKey.get(activeKey) : undefined;
-  const roleLabel = isAdmin ? 'Administrator' : 'User';
-
   function signOut(): void {
     setSigningOut(true);
     setSignOutError(null);
@@ -481,7 +479,7 @@ export function App(): React.JSX.Element {
       .then((ended) => {
         if (ended) {
           endSession(null);
-          sessionChannel()?.postMessage(SIGNED_OUT_MESSAGE);
+          sessionBroadcastRef.current?.postMessage(SIGNED_OUT_MESSAGE);
           navigate('#/');
         } else {
           setSignOutError(
@@ -492,6 +490,27 @@ export function App(): React.JSX.Element {
       })
       .finally(() => setSigningOut(false));
   }
+
+  if (user.mfa_required || user.must_change_password) {
+    return (
+      <AuthPolicyGate
+        user={user}
+        onUpdated={setUser}
+        onSignOut={signOut}
+        signingOut={signingOut}
+        signOutError={signOutError}
+      />
+    );
+  }
+
+  const isAdmin = user.is_admin;
+  // A transaction screen highlights its T-Code in the menu, not "Home".
+  const sidebarSection: SidebarSection =
+    route.name === 'selection' || route.name === 'results' ? null : route.name;
+  const activeKey =
+    route.name === 'selection' || route.name === 'results' ? route.key : null;
+  const activeEntry = activeKey ? entryByKey.get(activeKey) : undefined;
+  const roleLabel = isAdmin ? 'Administrator' : 'User';
 
   return (
     <div className={`shell${collapsed ? ' shell--collapsed' : ''}`}>

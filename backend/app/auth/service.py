@@ -27,8 +27,14 @@ from typing import Any
 
 from app.errors.taxonomy import AppError, Category
 
+from .mfa import generate_totp_secret, provisioning_uri, verify_totp_code
 from .models import UserAccount
-from .passwords import dummy_verify, verify_password
+from .passwords import (
+    PasswordPolicyError,
+    dummy_verify,
+    hash_password,
+    verify_password,
+)
 from .rate_limit import LoginRateLimiter
 from .sessions import Session, SessionManager, hash_client_value
 from .store import UserStore
@@ -146,7 +152,20 @@ class AuthService:
         ip: str,
         user_agent: str | None,
         now: datetime,
+        totp_code: str | None = None,
+        require_mfa: bool = False,
+        local_auth_allowed: bool = True,
     ) -> LoginResult:
+        if not local_auth_allowed:
+            self._audit.record(AuditEvent(
+                event_type="LOGIN", outcome="DENIED",
+                username=username, detail="local_auth_disabled",
+            ))
+            raise AppError(
+                Category.AUTHENTICATION_FAILED,
+                context={"username": username, "reason": "local_auth_disabled"},
+            )
+
         # 1. Rate limit before any expensive work.
         try:
             self._limiter.check(username, ip, now)
@@ -180,25 +199,168 @@ class AuthService:
         if user.is_locked(now):
             raise self._fail(username, ip, now, "account_locked")
 
-        # 5. Session.
+        # 5. MFA check when enrolled or mandated by policy.
+        mfa_needed = require_mfa or user.mfa_enabled
+        if mfa_needed and user.mfa_enabled and totp_code is not None:
+            if not user.totp_secret or not verify_totp_code(user.totp_secret, totp_code):
+                raise self._fail(username, ip, now, "invalid_mfa_code")
+            mfa_verified = True
+        else:
+            mfa_verified = not mfa_needed
+
+        # 6. Session.
         session = self._sessions.create(
             user, now,
             ip_hash=hash_client_value(ip),
             user_agent_hash=hash_client_value(user_agent),
+            mfa_verified=mfa_verified,
         )
         self._limiter.record_success(username, ip)
         self._audit.record(AuditEvent(
             event_type="LOGIN", outcome="SUCCESS",
             username=user.username, user_id=user.user_id,
+            detail=None if mfa_verified else "mfa_pending",
         ))
         return LoginResult(user=user, session=session)
 
-    def logout(self, session_id: str, *, user_id: str | None = None) -> bool:
+    def change_password(
+        self,
+        *,
+        user: UserAccount,
+        current_password: str,
+        new_password: str,
+        current_session_id: str,
+    ) -> UserAccount:
+        if not verify_password(user.password_hash, current_password):
+            self._audit.record(AuditEvent(
+                event_type="PASSWORD_CHANGE", outcome="FAILURE",
+                username=user.username, user_id=user.user_id,
+                detail="bad_current_password",
+            ))
+            raise AppError(
+                Category.AUTHENTICATION_FAILED,
+                detail="Current password is incorrect.",
+                context={"reason": "bad_current_password"},
+            )
+        if new_password == current_password:
+            raise AppError(
+                Category.SELECTION_INVALID,
+                detail="New password must differ from the current password.",
+                context={"reason": "password_reused"},
+            )
+        if new_password.strip().casefold() == user.username.strip().casefold():
+            raise AppError(
+                Category.SELECTION_INVALID,
+                detail="Password cannot match your username.",
+                context={"reason": "password_matches_username"},
+            )
+        try:
+            new_hash = hash_password(new_password)
+        except PasswordPolicyError as exc:
+            raise AppError(
+                Category.SELECTION_INVALID,
+                detail=str(exc),
+                context={"reason": "password_policy"},
+            ) from exc
+
+        self._users.update_password(
+            user.user_id, new_hash, must_change_password=False
+        )
+        updated = self._users.find_by_id(user.user_id)
+        if updated is None:  # pragma: no cover
+            raise AppError(Category.NOT_FOUND)
+        self._audit.record(AuditEvent(
+            event_type="PASSWORD_CHANGE", outcome="SUCCESS",
+            username=user.username, user_id=user.user_id,
+        ))
+        # Revoke any other sessions while keeping this session active.
+        self._sessions.revoke_other_for_user(user.user_id, current_session_id)
+        return updated
+
+    def begin_mfa_setup(self, *, user: UserAccount) -> tuple[str, str]:
+        secret = generate_totp_secret()
+        self._users.update_mfa(
+            user.user_id, totp_secret=secret, mfa_enabled=False
+        )
+        return secret, provisioning_uri(secret, user.username)
+
+    def confirm_mfa_setup(
+        self,
+        *,
+        user: UserAccount,
+        session_id: str,
+        totp_code: str,
+        ip: str,
+        now: datetime,
+    ) -> tuple[UserAccount, Session]:
+        self._limiter.check(user.username, ip, now)
+        if not user.totp_secret or not verify_totp_code(user.totp_secret, totp_code):
+            raise self._fail(user.username, ip, now, "invalid_mfa_code")
+        self._users.update_mfa(
+            user.user_id, totp_secret=user.totp_secret, mfa_enabled=True
+        )
+        self._limiter.record_success(user.username, ip)
+        session = self._sessions.mark_mfa_verified(session_id)
+        updated = self._users.find_by_id(user.user_id)
+        if session is None or updated is None:  # pragma: no cover
+            raise AppError(Category.AUTHENTICATION_REQUIRED)
+        self._audit.record(AuditEvent(
+            event_type="MFA_ENABLE", outcome="SUCCESS",
+            username=user.username, user_id=user.user_id,
+        ))
+        return updated, session
+
+    def verify_mfa(
+        self,
+        *,
+        user: UserAccount,
+        session_id: str,
+        totp_code: str,
+        ip: str,
+        now: datetime,
+    ) -> Session:
+        self._limiter.check(user.username, ip, now)
+        if not user.mfa_enabled or not user.totp_secret or not verify_totp_code(
+            user.totp_secret, totp_code
+        ):
+            raise self._fail(user.username, ip, now, "invalid_mfa_code")
+        self._limiter.record_success(user.username, ip)
+        session = self._sessions.mark_mfa_verified(session_id)
+        if session is None:  # pragma: no cover
+            raise AppError(Category.AUTHENTICATION_REQUIRED)
+        self._audit.record(AuditEvent(
+            event_type="MFA_VERIFY", outcome="SUCCESS",
+            username=user.username, user_id=user.user_id,
+        ))
+        return session
+
+    def clear_user_lockout(self, username: str) -> None:
+        """Synchronize the in-memory limiter after an administrative unlock."""
+        self._limiter.reset(username)
+
+    def logout(
+        self,
+        session_id: str,
+        *,
+        user_id: str | None = None,
+        username: str | None = None,
+    ) -> bool:
+        resolved_user_id = user_id
+        resolved_username = username
+        if resolved_user_id is None or resolved_username is None:
+            session = self._sessions.peek(session_id)
+            if session is not None:
+                resolved_user_id = resolved_user_id or session.user_id
+                if resolved_username is None and resolved_user_id:
+                    account = self._users.find_by_id(resolved_user_id)
+                    if account is not None:
+                        resolved_username = account.username
         revoked = self._sessions.revoke(session_id)
         self._audit.record(AuditEvent(
             event_type="LOGOUT",
             outcome="SUCCESS" if revoked else "FAILURE",
-            user_id=user_id,
+            username=resolved_username,
+            user_id=resolved_user_id,
         ))
         return revoked
 

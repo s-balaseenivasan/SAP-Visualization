@@ -20,6 +20,7 @@ import type {
   ExportCriteria,
   ExportJob,
   ExportPreview,
+  MfaSetup,
   OutputField,
   OutlookMessagePreview,
   ProblemDocument,
@@ -283,15 +284,47 @@ export async function logout(): Promise<boolean> {
  * suppresses the session-expired event, which would otherwise fire on every
  * first visit.
  */
-export async function currentUser(): Promise<SessionUser | null> {
+export async function currentUser(signal?: AbortSignal): Promise<SessionUser | null> {
   try {
     return await request<SessionUser>('GET', '/auth/me', {
       suppressSessionEvent: true,
+      ...(signal ? { signal } : {}),
     });
   } catch (error) {
+    if (error instanceof DOMException && error.name === 'AbortError') return null;
     if (error instanceof ApiError && error.isAuthFailure) return null;
     throw error;
   }
+}
+
+export async function changePassword(
+  currentPassword: string,
+  newPassword: string,
+): Promise<SessionUser> {
+  return request<SessionUser>('POST', '/auth/change-password', {
+    body: { current_password: currentPassword, new_password: newPassword },
+    suppressSessionEvent: true,
+  });
+}
+
+export async function mfaSetup(): Promise<MfaSetup> {
+  return request<MfaSetup>('POST', '/auth/mfa/setup', {
+    suppressSessionEvent: true,
+  });
+}
+
+export async function mfaConfirm(totpCode: string): Promise<SessionUser> {
+  return request<SessionUser>('POST', '/auth/mfa/confirm', {
+    body: { totp_code: totpCode },
+    suppressSessionEvent: true,
+  });
+}
+
+export async function mfaVerify(totpCode: string): Promise<SessionUser> {
+  return request<SessionUser>('POST', '/auth/mfa/verify', {
+    body: { totp_code: totpCode },
+    suppressSessionEvent: true,
+  });
 }
 
 /* ---------------------------------------------------------------------
