@@ -551,11 +551,16 @@ SEED: dict[str, TCodeSelectionConfig] = {
 SEED["KSB1@6400"] = replace(
     SEED["KSB1@1885"], dataset_id="KSB1_6400", coverage_from=date(2009, 7, 1),
 )
+_REPORT_COVERAGE: Final[dict[str, tuple[date, date]]] = {
+    "ZMM67@6400": (date(2009, 7, 30), date(2024, 3, 31)),
+}
 SEED.update({
     f"{report.t_code}@{company}": TCodeSelectionConfig(
         t_code=report.t_code, dataset_id=dataset,
         supported_modes=(SelectionMode.MASTER_DATA,), default_mode=SelectionMode.MASTER_DATA,
         user_selectable_mode=False, date_field_state=FieldState.HIDDEN, fiscal_field_state=FieldState.HIDDEN,
+        coverage_from=_REPORT_COVERAGE.get(f"{report.t_code}@{company}", (None, None))[0],
+        coverage_to=_REPORT_COVERAGE.get(f"{report.t_code}@{company}", (None, None))[1],
     )
     for report in REPORTS if report.t_code != "KE5Z" for dataset, company in report.companies
 })
