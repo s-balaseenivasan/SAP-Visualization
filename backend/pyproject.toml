@@ -73,6 +73,9 @@ security = [
     "pip-audit==2.10.1",
 ]
 
+[tool.setuptools.packages.find]
+include = ["app*"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 # Markers are declared so an unknown marker is an ERROR, not a warning -

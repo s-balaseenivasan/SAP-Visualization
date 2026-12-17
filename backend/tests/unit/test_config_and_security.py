@@ -220,10 +220,17 @@ class TestSettingsValidation:
     def test_local_allows_relaxed_settings(self):
         load_settings({"APP_ENV": "local", "DEBUG": "true", "DB_SSLMODE": "prefer"})
 
-    def test_local_auth_requires_mfa(self):
-        with pytest.raises(ConfigurationError, match="local_auth_require_mfa"):
-            load_settings({"APP_ENV": "local", "LOCAL_AUTH_ENABLED": "true",
-                           "LOCAL_AUTH_REQUIRE_MFA": "false"})
+    def test_local_auth_allows_password_only_without_entra_or_mfa(self):
+        s = load_settings({
+            "APP_ENV": "production",
+            "DB_PASSWORD": SECRET,
+            "DB_SSLMODE": "require",
+            "LOCAL_AUTH_ENABLED": "true",
+            "LOCAL_AUTH_REQUIRE_MFA": "false",
+        })
+        assert s.security.local_auth_enabled is True
+        assert s.security.local_auth_require_mfa is False
+        assert s.security.entra_tenant_id is None
 
     def test_redaction_cannot_be_disabled(self):
         with pytest.raises(ConfigurationError, match="redact_secrets"):

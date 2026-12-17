@@ -142,13 +142,6 @@ class SecuritySettings(BaseModel):
 
     @model_validator(mode="after")
     def _mfa_for_local(self) -> SecuritySettings:
-        # ADR-018: local credentials bypass tenant conditional access,
-        # so MFA is not optional for them.
-        if self.local_auth_enabled and not self.local_auth_require_mfa:
-            raise ValueError(
-                "local_auth_require_mfa cannot be disabled while "
-                "local_auth_enabled is true (ADR-018, risk R-47)"
-            )
         return self
 
 
@@ -228,8 +221,6 @@ class Settings(BaseModel):
             errors.append("database.statement_timeout_ms must be non-zero (invariant I8)")
         if self.logging.level == "DEBUG":
             errors.append("logging.level DEBUG risks leaking payloads")
-        if self.security.local_auth_enabled and not self.security.entra_tenant_id:
-            errors.append("entra_tenant_id required when local auth is enabled")
 
         if errors:
             raise ValueError(

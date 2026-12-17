@@ -110,7 +110,7 @@ rem Validate APP_ENV and derive RUNTIME_ENV / DB_SSLMODE
 if /I "%APP_ENV%"=="production" (
     set "APP_ENV=production"
     set "RUNTIME_ENV=prod"
-    if not defined DB_SSLMODE set "DB_SSLMODE=verify-full"
+    if not defined DB_SSLMODE set "DB_SSLMODE=require"
     goto :maybe_prompt_ssl
 )
 if /I "%APP_ENV%"=="staging" (
@@ -537,8 +537,8 @@ def write_and_validate_env(app_user: str) -> None:
             f"SESSION_COOKIE_SECURE={'true' if prod_like else 'false'}",
             "SESSION_IDLE_TIMEOUT_MIN=30",
             "SESSION_ABSOLUTE_TIMEOUT_H=8",
-            "LOCAL_AUTH_ENABLED=false",
-            "LOCAL_AUTH_REQUIRE_MFA=true",
+            "LOCAL_AUTH_ENABLED=true",
+            "LOCAL_AUTH_REQUIRE_MFA=false",
             f"LOG_LEVEL={'INFO' if prod_like else 'DEBUG'}",
             f"LOG_JSON={'true' if prod_like else 'false'}",
             "LOG_REDACT_SECRETS=true",

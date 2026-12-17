@@ -178,3 +178,32 @@ class TestLocalAuthRequireMfaPolicy:
         assert verify.status_code == 200
         assert verify.json()["data"]["mfa_verified"] is True
         assert client.get("/api/v1/catalogue").status_code == 200
+
+    def test_local_auth_without_mfa_signs_in_with_password_only(self) -> None:
+        settings = load_settings({
+            "APP_ENV": "production",
+            "DB_PASSWORD": "test-only-db-password",
+            "DB_SSLMODE": "require",
+            "LOCAL_AUTH_ENABLED": "true",
+            "LOCAL_AUTH_REQUIRE_MFA": "false",
+        })
+        app = create_app(settings, pool=None)
+        app.state.container.auth._users = InMemoryUserStore([
+            UserAccount(
+                user_id="66666666-6666-6666-6666-666666666666",
+                username="pw_only_user",
+                password_hash=hash_password(DEV_PASSWORD),
+                display_name="Password Only User",
+                roles=(Role.USER,),
+            ),
+        ])
+        client = TestClient(app, base_url="https://testserver")
+        login = client.post(
+            "/api/v1/auth/login",
+            json={"username": "pw_only_user", "password": DEV_PASSWORD},
+        )
+        assert login.status_code == 200, login.text
+        data = login.json()["data"]
+        assert data["mfa_required"] is False
+        assert data["mfa_verified"] is True
+        assert client.get("/api/v1/catalogue").status_code == 200
